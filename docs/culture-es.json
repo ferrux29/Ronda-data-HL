@@ -24,8 +24,8 @@
   {
     "kind": "challenge",
     "id": "challenge-animales",
-    "eyebrow": "ANIMALES",
-    "prompt": "Nombrá un animal. Sigan con otro, sin repetir."
+    "eyebrow": "MIGI",
+    "prompt": "Nombrá un MIGI. Sigan con otro, sin repetir."
   },
   {
     "kind": "general",

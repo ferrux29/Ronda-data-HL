@@ -4,315 +4,292 @@
     "id": "general-marte",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué planeta es conocido como el planeta rojo?",
-    "hint": "Baña la costa oeste de América.",
     "answer": "Marte"
   },
   {
     "kind": "challenge",
     "id": "challenge-tema",
     "eyebrow": "TEMA",
-    "prompt": "Nombrá un tema y digan cosas que pertenezcan a él."
+    "prompt": "Nombrá un tema. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-pacifico",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el océano más grande del mundo?",
-    "hint": "Baña la costa oeste de América.",
     "answer": "El océano Pacífico"
   },
   {
     "kind": "challenge",
     "id": "challenge-animales",
     "eyebrow": "MIGI",
-    "prompt": "Nombrá un MIGI. Sigan con otro, sin repetir."
+    "prompt": "Nombrá un MIGI. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-triangulo",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos lados tiene un triángulo?",
-    "hint": "Su nombre empieza con «tri».",
     "answer": "Tres"
   },
   {
     "kind": "challenge",
     "id": "challenge-frutas",
     "eyebrow": "FRUTAS",
-    "prompt": "Nombrá una fruta. Sigan con una distinta."
+    "prompt": "Nombrá una fruta. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-tokio",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Japón?",
-    "hint": "Su nombre empieza con T.",
     "answer": "Tokio"
   },
   {
     "kind": "challenge",
     "id": "challenge-paises",
     "eyebrow": "PAISES",
-    "prompt": "Nombrá un país. Sigan la ronda sin repetir ninguno."
+    "prompt": "Nombrá un país. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-luna",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama el satélite natural de la Tierra?",
-    "hint": "Puede verse llena, creciente o menguante.",
     "answer": "La Luna"
   },
   {
     "kind": "challenge",
     "id": "challenge-ciudades",
     "eyebrow": "CIUDADES",
-    "prompt": "Nombrá una ciudad. Sigan con una diferente."
+    "prompt": "Nombrá una ciudad. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-minutos",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos minutos tiene una hora?",
-    "hint": "Es la misma cantidad de segundos que tiene un minuto.",
     "answer": "Sesenta"
   },
   {
     "kind": "challenge",
     "id": "challenge-deportes",
     "eyebrow": "DEPORTES",
-    "prompt": "Nombrá un deporte. Los demás deberán continuar sin repetir."
+    "prompt": "Nombrá un deporte. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-agua",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la fórmula química del agua?",
-    "hint": "Tiene dos átomos de hidrógeno y uno de oxígeno.",
     "answer": "H₂O"
   },
   {
     "kind": "challenge",
     "id": "challenge-instrumentos",
     "eyebrow": "INSTRUMENTOS",
-    "prompt": "Nombrá un instrumento musical. Sigan con otro."
+    "prompt": "Nombrá un instrumento musical. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-jupiter",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el planeta más grande del sistema solar?",
-    "hint": "Es un gigante gaseoso y tiene una Gran Mancha Roja.",
     "answer": "Júpiter"
   },
   {
     "kind": "challenge",
     "id": "challenge-profesiones",
     "eyebrow": "PROFESIONES",
-    "prompt": "Nombrá una profesión. Sigan nombrando profesiones sin repetir."
+    "prompt": "Nombrá una profesión. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-fotosintesis",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama el proceso por el que las plantas usan la luz para producir su alimento?",
-    "hint": "Su nombre empieza con «foto».",
     "answer": "Fotosíntesis"
   },
   {
     "kind": "challenge",
     "id": "challenge-colores",
     "eyebrow": "COLORES",
-    "prompt": "Nombrá un color. Sigan con colores sin repetir."
+    "prompt": "Nombrá un color. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-hexagono",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos lados tiene un hexágono?",
-    "hint": "Es uno más que un pentágono.",
     "answer": "Seis"
   },
   {
     "kind": "challenge",
     "id": "challenge-peliculas",
     "eyebrow": "PELICULAS",
-    "prompt": "Nombrá una película. Sigan con títulos diferentes."
+    "prompt": "Nombrá una película. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-bisiesto",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos días tiene un año bisiesto?",
-    "hint": "Febrero tiene un día más que de costumbre.",
     "answer": "366 días"
   },
   {
     "kind": "challenge",
     "id": "challenge-comidas",
     "eyebrow": "COMIDAS",
-    "prompt": "Nombrá una comida. Sigan la ronda con un plato distinto cada uno."
+    "prompt": "Nombrá una comida. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-mercurio",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué planeta está más cerca del Sol?",
-    "hint": "Comparte nombre con un elemento químico.",
     "answer": "Mercurio"
   },
   {
     "kind": "challenge",
     "id": "challenge-ropa",
     "eyebrow": "ROPA",
-    "prompt": "Nombrá una prenda de vestir. Los demás deberán seguir sin repetir."
+    "prompt": "Nombrá una prenda de vestir. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-ballena-azul",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el animal más grande que vive en la Tierra?",
-    "hint": "Es un mamífero marino y su nombre incluye un color.",
     "answer": "La ballena azul"
   },
   {
     "kind": "challenge",
     "id": "challenge-transporte",
     "eyebrow": "TRANSPORTE",
-    "prompt": "Nombrá un medio de transporte. Sigan con otro."
+    "prompt": "Nombrá un medio de transporte. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-corazon",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué órgano bombea la sangre por el cuerpo?",
-    "hint": "Podés sentir sus latidos.",
     "answer": "El corazón"
   },
   {
     "kind": "challenge",
     "id": "challenge-cocina",
     "eyebrow": "COCINA",
-    "prompt": "Nombrá un objeto de cocina. Sigan con uno distinto."
+    "prompt": "Nombrá un objeto de cocina. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-nueve-por-nueve",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuánto es nueve por nueve?",
-    "hint": "Es uno más que ochenta.",
     "answer": "81"
   },
   {
     "kind": "challenge",
     "id": "challenge-personajes",
     "eyebrow": "PERSONAJES",
-    "prompt": "Nombrá un personaje de ficción. Sigan sin repetir personajes."
+    "prompt": "Nombrá un personaje de ficción. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-capital-bolivia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital constitucional de Bolivia?",
-    "hint": "Allí se encuentra la Casa de la Libertad.",
     "answer": "Sucre"
   },
   {
     "kind": "challenge",
     "id": "challenge-lugares-scz",
     "eyebrow": "LUGARES SCZ",
-    "prompt": "Nombrá un lugar conocido de Santa Cruz de la Sierra. Sigan sin repetir."
+    "prompt": "Nombrá un lugar conocido de Santa Cruz de la Sierra. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-sede-gobierno-bolivia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué ciudad está la sede del gobierno de Bolivia?",
-    "hint": "Es una ciudad situada a gran altura en los Andes.",
     "answer": "La Paz"
   },
   {
     "kind": "challenge",
     "id": "challenge-barrios-scz",
     "eyebrow": "BARRIOS SCZ",
-    "prompt": "Nombrá un barrio o zona de Santa Cruz. Cada persona agrega uno distinto."
+    "prompt": "Nombrá un barrio o zona de Santa Cruz. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-departamentos-bolivia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos departamentos tiene Bolivia?",
-    "hint": "Santa Cruz es uno de ellos.",
     "answer": "Nueve"
   },
   {
     "kind": "challenge",
     "id": "challenge-municipios-scz",
     "eyebrow": "MUNICIPIOS SCZ",
-    "prompt": "Nombrá un municipio del departamento de Santa Cruz. No vale repetir."
+    "prompt": "Nombrá un municipio del departamento de Santa Cruz. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-moneda-bolivia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama la moneda oficial de Bolivia?",
-    "hint": "Su nombre también aparece en el gentilicio de sus habitantes.",
     "answer": "El boliviano"
   },
   {
     "kind": "challenge",
     "id": "challenge-comida-cruceña",
     "eyebrow": "COMIDA CRUCEÑA",
-    "prompt": "Nombrá una comida típica cruceña. Sigan con otra distinta."
+    "prompt": "Nombrá una comida típica cruceña. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-capital-santa-cruz",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital del departamento de Santa Cruz?",
-    "hint": "También se la conoce como la capital oriental de Bolivia.",
     "answer": "Santa Cruz de la Sierra"
   },
   {
     "kind": "challenge",
     "id": "challenge-frutas-oriente",
     "eyebrow": "FRUTAS ORIENTE",
-    "prompt": "Nombrá una fruta que se consiga en el oriente boliviano. Sigan sin repetir."
+    "prompt": "Nombrá una fruta que se consiga en el oriente boliviano. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-samaipata",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué sitio arqueológico de Santa Cruz es Patrimonio Mundial de la UNESCO?",
-    "hint": "Está en los valles cruceños, cerca del municipio de Samaipata.",
     "answer": "El Fuerte de Samaipata"
   },
   {
     "kind": "challenge",
     "id": "challenge-rios-bolivia",
     "eyebrow": "RIOS BOLIVIA",
-    "prompt": "Nombrá un río de Bolivia. Cada persona dice uno diferente."
+    "prompt": "Nombrá un río de Bolivia. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-misiones-chiquitos",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué conjunto patrimonial del oriente boliviano conserva templos de madera y música barroca?",
-    "hint": "Seis poblaciones forman parte de este patrimonio vivo.",
     "answer": "Las Misiones Jesuíticas de Chiquitos"
   },
   {
     "kind": "challenge",
     "id": "challenge-departamentos-bo",
     "eyebrow": "DEPARTAMENTOS BO",
-    "prompt": "Nombrá uno de los departamentos de Bolivia. No repitan."
+    "prompt": "Nombrá uno de los departamentos de Bolivia. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-parque-noel-kempff",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué parque nacional cruceño fue declarado Patrimonio Mundial natural?",
-    "hint": "Está en el noreste del departamento de Santa Cruz.",
     "answer": "El Parque Nacional Noel Kempff Mercado"
   },
   {
@@ -326,7 +303,6 @@
     "id": "general-rio-pirai",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué río pasa junto a Santa Cruz de la Sierra?",
-    "hint": "Su nombre también identifica una provincia cruceña.",
     "answer": "El río Piraí"
   },
   {
@@ -340,7 +316,6 @@
     "id": "general-plaza-24-septiembre",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama la plaza principal del centro de Santa Cruz de la Sierra?",
-    "hint": "Su nombre recuerda una fecha clave de la historia cruceña.",
     "answer": "Plaza 24 de Septiembre"
   },
   {
@@ -354,7 +329,6 @@
     "id": "general-camba",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué palabra se usa comúnmente para referirse a una persona del oriente boliviano?",
-    "hint": "Es una identidad regional muy asociada a Santa Cruz.",
     "answer": "Camba"
   },
   {
@@ -368,7 +342,6 @@
     "id": "general-majao",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama el plato cruceño de arroz con charque, acompañado a menudo con huevo y plátano?",
-    "hint": "Su nombre suele escribirse también «majau».",
     "answer": "Majao"
   },
   {
@@ -382,7 +355,6 @@
     "id": "general-sonso",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué comida típica cruceña se prepara con yuca y queso?",
-    "hint": "Se asa en palo o se cocina al horno.",
     "answer": "Sonso"
   },
   {
@@ -396,7 +368,6 @@
     "id": "general-cuñape",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama el panecillo oriental boliviano hecho principalmente con almidón de yuca y queso?",
-    "hint": "Es pequeño, redondo y muy popular en Santa Cruz.",
     "answer": "Cuñapé"
   },
   {
@@ -410,7 +381,6 @@
     "id": "general-tajibo",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué árbol de flores vistosas es uno de los símbolos naturales más conocidos de Santa Cruz?",
-    "hint": "Florece en tonos como amarillo, rosado y morado.",
     "answer": "El tajibo"
   },
   {
@@ -424,7 +394,6 @@
     "id": "general-salar-uyuni",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué departamento boliviano se encuentra el mayor salar del mundo?",
-    "hint": "Está en el departamento de Potosí.",
     "answer": "Potosí"
   },
   {
@@ -438,7 +407,6 @@
     "id": "general-lago-titicaca",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué lago comparten Bolivia y Perú?",
-    "hint": "Es uno de los lagos navegables más altos del mundo.",
     "answer": "El lago Titicaca"
   },
   {
@@ -452,7 +420,6 @@
     "id": "general-carnaval-oruro",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué celebración boliviana es famosa por la Diablada y está reconocida por la UNESCO?",
-    "hint": "Se celebra en una ciudad minera del altiplano.",
     "answer": "El Carnaval de Oruro"
   },
   {
@@ -466,7 +433,6 @@
     "id": "general-alasita",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué fiesta boliviana se compran miniaturas para pedir prosperidad?",
-    "hint": "El Ekeko es una figura central de esta tradición paceña.",
     "answer": "La Alasita"
   },
   {
@@ -480,7 +446,6 @@
     "id": "general-tiwanaku",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué antiguo centro arqueológico está cerca del lago Titicaca, en Bolivia?",
-    "hint": "Su Puerta del Sol es muy conocida.",
     "answer": "Tiwanaku"
   },
   {
@@ -494,7 +459,6 @@
     "id": "general-salteña",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama la empanada boliviana jugosa que suele comerse a media mañana?",
-    "hint": "Puede tener carne o pollo y un relleno caldoso.",
     "answer": "Salteña"
   },
   {
@@ -508,7 +472,6 @@
     "id": "general-capital-argentina",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Argentina?",
-    "hint": "Es conocida por el tango y el Obelisco.",
     "answer": "Buenos Aires"
   },
   {
@@ -522,7 +485,6 @@
     "id": "general-capital-brasil",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Brasil?",
-    "hint": "Fue construida y planificada como nueva capital en el siglo XX.",
     "answer": "Brasilia"
   },
   {
@@ -536,7 +498,6 @@
     "id": "general-idioma-brasil",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el idioma oficial de Brasil?",
-    "hint": "Es una lengua romance, pero no es el español.",
     "answer": "Portugués"
   },
   {
@@ -550,7 +511,6 @@
     "id": "general-capital-chile",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Chile?",
-    "hint": "Está en un valle rodeado por la cordillera de los Andes.",
     "answer": "Santiago"
   },
   {
@@ -564,7 +524,6 @@
     "id": "general-capital-peru",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Perú?",
-    "hint": "Es una ciudad costera frente al océano Pacífico.",
     "answer": "Lima"
   },
   {
@@ -578,7 +537,6 @@
     "id": "general-machu-picchu",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué país se encuentra Machu Picchu?",
-    "hint": "La antigua ciudad inca está en la región de Cusco.",
     "answer": "Perú"
   },
   {
@@ -592,7 +550,6 @@
     "id": "general-iguazu",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué famosas cataratas se encuentran entre Argentina y Brasil?",
-    "hint": "El río que les da nombre forma parte de la frontera.",
     "answer": "Las cataratas del Iguazú"
   },
   {
@@ -606,7 +563,6 @@
     "id": "general-galapagos",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿A qué país pertenecen las islas Galápagos?",
-    "hint": "Su territorio continental está sobre la línea ecuatorial.",
     "answer": "Ecuador"
   },
   {
@@ -620,7 +576,6 @@
     "id": "general-atacama",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué país se encuentra el desierto de Atacama?",
-    "hint": "Es un territorio muy árido junto al océano Pacífico.",
     "answer": "Chile"
   },
   {
@@ -634,7 +589,6 @@
     "id": "general-canal-panama",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué canal conecta el océano Atlántico con el Pacífico a través de Centroamérica?",
-    "hint": "Cruza el país que lleva su nombre.",
     "answer": "El canal de Panamá"
   },
   {
@@ -648,7 +602,6 @@
     "id": "general-capital-colombia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Colombia?",
-    "hint": "Está en una meseta de la cordillera Oriental.",
     "answer": "Bogotá"
   },
   {
@@ -662,7 +615,6 @@
     "id": "general-capital-mexico",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de México?",
-    "hint": "Es una de las ciudades más pobladas de América.",
     "answer": "Ciudad de México"
   },
   {
@@ -676,7 +628,6 @@
     "id": "general-capital-uruguay",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Uruguay?",
-    "hint": "Se encuentra a orillas del Río de la Plata.",
     "answer": "Montevideo"
   },
   {
@@ -690,7 +641,6 @@
     "id": "general-capital-paraguay",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Paraguay?",
-    "hint": "Está junto al río Paraguay.",
     "answer": "Asunción"
   },
   {
@@ -704,7 +654,6 @@
     "id": "general-tango",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué género musical y baile rioplatense se asocia especialmente con Argentina y Uruguay?",
-    "hint": "Carlos Gardel es una de sus figuras históricas más conocidas.",
     "answer": "El tango"
   },
   {
@@ -718,7 +667,6 @@
     "id": "general-cumbia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué país nació la cumbia?",
-    "hint": "Surgió en la región caribeña de este país sudamericano.",
     "answer": "Colombia"
   },
   {
@@ -732,7 +680,6 @@
     "id": "general-frida-kahlo",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿De qué país era la pintora Frida Kahlo?",
-    "hint": "Su Casa Azul está en Coyoacán.",
     "answer": "México"
   },
   {
@@ -746,7 +693,6 @@
     "id": "general-garcia-marquez",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Quién escribió Cien años de soledad?",
-    "hint": "Fue un escritor colombiano y ganó el Nobel de Literatura.",
     "answer": "Gabriel García Márquez"
   },
   {
@@ -760,7 +706,6 @@
     "id": "general-pablo-neruda",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué poeta chileno recibió el Nobel de Literatura en 1971?",
-    "hint": "Escribió Veinte poemas de amor y una canción desesperada.",
     "answer": "Pablo Neruda"
   },
   {
@@ -774,7 +719,6 @@
     "id": "general-capital-costa-rica",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Costa Rica?",
-    "hint": "Está en el Valle Central.",
     "answer": "San José"
   },
   {
@@ -788,7 +732,6 @@
     "id": "general-isla-pascua",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿A qué país pertenece la isla de Rapa Nui, famosa por sus moáis?",
-    "hint": "Es una isla del Pacífico administrada por un país sudamericano.",
     "answer": "Chile"
   },
   {
@@ -802,7 +745,6 @@
     "id": "general-amazonas",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué río sudamericano tiene el mayor caudal del mundo?",
-    "hint": "Atraviesa la selva tropical más extensa del planeta.",
     "answer": "El río Amazonas"
   },
   {
@@ -816,7 +758,6 @@
     "id": "general-andes",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama la gran cordillera que recorre el oeste de Sudamérica?",
-    "hint": "Pasa por países como Bolivia, Perú y Chile.",
     "answer": "La cordillera de los Andes"
   },
   {
@@ -830,7 +771,6 @@
     "id": "general-capital-espana",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de España?",
-    "hint": "Allí se encuentra el Museo del Prado.",
     "answer": "Madrid"
   },
   {
@@ -844,7 +784,6 @@
     "id": "general-capital-francia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Francia?",
-    "hint": "La Torre Eiffel está en esta ciudad.",
     "answer": "París"
   },
   {
@@ -858,7 +797,6 @@
     "id": "general-capital-italia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Italia?",
-    "hint": "En su centro se encuentra el Coliseo.",
     "answer": "Roma"
   },
   {
@@ -872,7 +810,6 @@
     "id": "general-capital-egipto",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Egipto?",
-    "hint": "Está cerca de las pirámides de Guiza.",
     "answer": "El Cairo"
   },
   {
@@ -886,7 +823,6 @@
     "id": "general-capital-australia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Australia?",
-    "hint": "No es Sídney ni Melbourne.",
     "answer": "Canberra"
   },
   {
@@ -900,7 +836,6 @@
     "id": "general-capital-canada",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Canadá?",
-    "hint": "Está en la provincia de Ontario.",
     "answer": "Ottawa"
   },
   {
@@ -914,7 +849,6 @@
     "id": "general-muralla-china",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué país se encuentra la Gran Muralla?",
-    "hint": "Es una construcción defensiva de Asia oriental.",
     "answer": "China"
   },
   {
@@ -928,7 +862,6 @@
     "id": "general-taj-mahal",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué país está el Taj Mahal?",
-    "hint": "Este mausoleo de mármol blanco está en Agra.",
     "answer": "India"
   },
   {
@@ -942,7 +875,6 @@
     "id": "general-torre-pisa",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué país está la famosa torre inclinada de Pisa?",
-    "hint": "La ciudad de Pisa pertenece a este país europeo.",
     "answer": "Italia"
   },
   {
@@ -956,7 +888,6 @@
     "id": "general-nilo",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué río atraviesa Egipto y desemboca en el mar Mediterráneo?",
-    "hint": "Fue fundamental para el desarrollo del antiguo Egipto.",
     "answer": "El Nilo"
   },
   {
@@ -970,7 +901,6 @@
     "id": "general-sahara",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama el desierto cálido más grande del mundo?",
-    "hint": "Se extiende por gran parte del norte de África.",
     "answer": "El Sahara"
   },
   {
@@ -984,7 +914,6 @@
     "id": "general-everest",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
-    "hint": "Está en la cordillera del Himalaya.",
     "answer": "El Everest"
   },
   {
@@ -998,7 +927,6 @@
     "id": "general-oceano-atlantico",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué océano separa principalmente América de Europa y África?",
-    "hint": "Es el segundo más grande del planeta.",
     "answer": "El océano Atlántico"
   },
   {
@@ -1012,7 +940,6 @@
     "id": "general-antartida",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿En qué continente está el Polo Sur?",
-    "hint": "Es el continente más frío y tiene población permanente muy reducida.",
     "answer": "La Antártida"
   },
   {
@@ -1026,7 +953,6 @@
     "id": "general-idioma-mandarin",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la lengua con más hablantes nativos del mundo?",
-    "hint": "Es la variedad principal del idioma oficial de China.",
     "answer": "El chino mandarín"
   },
   {
@@ -1040,7 +966,6 @@
     "id": "general-monalisa",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Quién pintó La Mona Lisa?",
-    "hint": "Fue un artista italiano del Renacimiento.",
     "answer": "Leonardo da Vinci"
   },
   {
@@ -1054,7 +979,6 @@
     "id": "general-noche-estrellada",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Quién pintó La noche estrellada?",
-    "hint": "El artista neerlandés la pintó durante su estancia en Francia.",
     "answer": "Vincent van Gogh"
   },
   {
@@ -1068,7 +992,6 @@
     "id": "general-hamlet",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Quién escribió la tragedia Hamlet?",
-    "hint": "Fue un dramaturgo inglés de la época isabelina.",
     "answer": "William Shakespeare"
   },
   {
@@ -1082,7 +1005,6 @@
     "id": "general-don-quijote",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Quién escribió Don Quijote de la Mancha?",
-    "hint": "Su autor fue un escritor español del Siglo de Oro.",
     "answer": "Miguel de Cervantes"
   },
   {
@@ -1096,7 +1018,6 @@
     "id": "general-nobel-marie-curie",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué científica fue la primera mujer en ganar un Premio Nobel?",
-    "hint": "Investigó la radiactividad y ganó dos Nobel en distintas disciplinas.",
     "answer": "Marie Curie"
   },
   {
@@ -1110,7 +1031,6 @@
     "id": "general-gravedad-newton",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿A qué científico se asocia la ley de gravitación universal?",
-    "hint": "Una famosa anécdota lo relaciona con una manzana.",
     "answer": "Isaac Newton"
   },
   {
@@ -1124,7 +1044,6 @@
     "id": "general-tabla-periodica",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué elemento químico tiene el símbolo O?",
-    "hint": "Es esencial para la respiración de muchos seres vivos.",
     "answer": "Oxígeno"
   },
   {
@@ -1138,7 +1057,6 @@
     "id": "general-simbolo-oro",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el símbolo químico del oro?",
-    "hint": "Son las dos primeras letras de su nombre en latín, aurum.",
     "answer": "Au"
   },
   {
@@ -1152,7 +1070,6 @@
     "id": "general-pH-neutro",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué valor de pH se considera neutro en una solución acuosa a temperatura ambiente?",
-    "hint": "Está justo entre ácido y alcalino en la escala habitual.",
     "answer": "7"
   },
   {
@@ -1166,7 +1083,6 @@
     "id": "general-continentes",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos continentes se suelen contar en el modelo escolar usado en Latinoamérica?",
-    "hint": "América se cuenta como un solo continente en este modelo.",
     "answer": "Seis"
   },
   {
@@ -1180,7 +1096,6 @@
     "id": "general-arcoiris",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos colores se suelen distinguir tradicionalmente en el arcoíris?",
-    "hint": "La lista tradicional empieza con rojo y termina con violeta.",
     "answer": "Siete"
   },
   {
@@ -1194,7 +1109,6 @@
     "id": "general-abejas",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué insecto produce miel?",
-    "hint": "Vive en colonias y visita flores para recolectar néctar.",
     "answer": "La abeja"
   },
   {
@@ -1208,7 +1122,6 @@
     "id": "general-pulpo-corazones",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos corazones tiene un pulpo?",
-    "hint": "Dos ayudan a las branquias y uno al resto del cuerpo.",
     "answer": "Tres"
   },
   {
@@ -1222,7 +1135,6 @@
     "id": "general-jirafa",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el animal terrestre más alto?",
-    "hint": "Su cuello largo le permite alcanzar hojas de árboles.",
     "answer": "La jirafa"
   },
   {
@@ -1236,7 +1148,6 @@
     "id": "general-murcielago",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué único grupo de mamíferos puede volar de manera sostenida?",
-    "hint": "Se orienta con ecolocalización en muchas especies.",
     "answer": "Los murciélagos"
   },
   {
@@ -1250,7 +1161,6 @@
     "id": "general-olimpiadas-anillos",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos anillos tiene el símbolo olímpico?",
-    "hint": "Representan la unión de los continentes en el movimiento olímpico.",
     "answer": "Cinco"
   },
   {
@@ -1264,7 +1174,6 @@
     "id": "general-ajedrez-casillas",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántas casillas tiene un tablero de ajedrez?",
-    "hint": "Tiene ocho filas y ocho columnas.",
     "answer": "64"
   },
   {
@@ -1278,7 +1187,6 @@
     "id": "general-futbol-jugadores",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántos jugadores por equipo hay en cancha al inicio de un partido de fútbol tradicional?",
-    "hint": "El arquero está incluido en el total.",
     "answer": "Once"
   },
   {
@@ -1292,7 +1200,6 @@
     "id": "general-tenis-grand-slam",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué torneo de tenis sobre césped se juega en Londres?",
-    "hint": "Es uno de los cuatro torneos de Grand Slam.",
     "answer": "Wimbledon"
   },
   {
@@ -1306,7 +1213,6 @@
     "id": "general-primer-hombre-luna",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Quién fue la primera persona en caminar sobre la Luna?",
-    "hint": "Fue astronauta de la misión Apollo 11.",
     "answer": "Neil Armstrong"
   },
   {
@@ -1320,7 +1226,6 @@
     "id": "general-primer-satelite",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llamó el primer satélite artificial puesto en órbita?",
-    "hint": "La Unión Soviética lo lanzó en 1957.",
     "answer": "Sputnik 1"
   },
   {
@@ -1334,7 +1239,6 @@
     "id": "general-celula",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la unidad básica de los seres vivos?",
-    "hint": "Es la estructura mínima con funciones vitales.",
     "answer": "La célula"
   },
   {
@@ -1348,7 +1252,6 @@
     "id": "general-adn",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué molécula contiene gran parte de la información genética de los seres vivos?",
-    "hint": "Su estructura suele representarse como una doble hélice.",
     "answer": "El ADN"
   },
   {
@@ -1362,7 +1265,6 @@
     "id": "general-dinosaurios-extincion",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué grupo de animales desapareció hace unos 66 millones de años?",
-    "hint": "Un gran impacto es una de las causas asociadas a su extinción.",
     "answer": "Los dinosaurios no avianos"
   },
   {
@@ -1376,7 +1278,6 @@
     "id": "general-temperatura-agua",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿A cuántos grados Celsius hierve el agua pura al nivel del mar?",
-    "hint": "La presión atmosférica puede cambiar este valor.",
     "answer": "100 °C"
   },
   {
@@ -1390,7 +1291,6 @@
     "id": "general-planeta-anillos",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué planeta es famoso por sus grandes anillos visibles?",
-    "hint": "Es el sexto planeta desde el Sol.",
     "answer": "Saturno"
   },
   {
@@ -1404,7 +1304,6 @@
     "id": "general-via-lactea",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cómo se llama la galaxia donde está nuestro sistema solar?",
-    "hint": "Su nombre evoca una franja blanquecina en el cielo nocturno.",
     "answer": "La Vía Láctea"
   },
   {
@@ -1418,7 +1317,6 @@
     "id": "general-vocales",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuántas vocales tiene el alfabeto español?",
-    "hint": "Son a, e, i, o y u.",
     "answer": "Cinco"
   },
   {
@@ -1432,21 +1330,19 @@
     "id": "general-forma-italia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿A qué país europeo suelen comparar con una bota por la forma de su territorio?",
-    "hint": "Su capital es Roma.",
     "answer": "Italia"
   },
   {
     "kind": "challenge",
     "id": "challenge-palabras-tres-silabas",
     "eyebrow": "PALABRAS TRES SILABAS",
-    "prompt": "Digan una palabra de tres sílabas. El resto propone otra."
+    "prompt": "Digan una palabra de tres sílabas. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
     "id": "general-cero-romanos",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué número no tenía un símbolo propio en la numeración romana clásica?",
-    "hint": "Es el número que representa la ausencia de cantidad.",
     "answer": "El cero"
   },
   {
@@ -1460,7 +1356,6 @@
     "id": "general-diamante",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es el material natural más duro en la escala de Mohs?",
-    "hint": "Es una forma cristalina del carbono.",
     "answer": "El diamante"
   },
   {
@@ -1474,7 +1369,6 @@
     "id": "general-fotosintesis-gas",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué gas absorben principalmente las plantas durante la fotosíntesis?",
-    "hint": "Su fórmula química es CO₂.",
     "answer": "Dióxido de carbono"
   },
   {
@@ -1488,7 +1382,6 @@
     "id": "general-instrumento-bandoneon",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué instrumento de fuelle se asocia fuertemente con el tango?",
-    "hint": "Tiene botones y un sonido muy reconocible.",
     "answer": "El bandoneón"
   },
   {
@@ -1502,7 +1395,6 @@
     "id": "general-capital-portugal",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Portugal?",
-    "hint": "Se encuentra junto al río Tajo.",
     "answer": "Lisboa"
   },
   {
@@ -1516,7 +1408,6 @@
     "id": "general-capital-corea-sur",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Corea del Sur?",
-    "hint": "Es una gran metrópolis atravesada por el río Han.",
     "answer": "Seúl"
   },
   {
@@ -1530,7 +1421,6 @@
     "id": "general-capital-grecia",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Cuál es la capital de Grecia?",
-    "hint": "La Acrópolis domina parte de esta ciudad.",
     "answer": "Atenas"
   },
   {
@@ -1544,7 +1434,6 @@
     "id": "general-bateria-organismo",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
     "prompt": "¿Qué órgano del cuerpo humano filtra la sangre y produce orina?",
-    "hint": "Tenemos dos, uno a cada lado de la columna.",
     "answer": "Los riñones"
   },
   {

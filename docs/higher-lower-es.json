@@ -1,193 +1,351 @@
 [
   {
-    "id": "instagram-cristiano-ronaldo-lionel-messi",
+    "id": "caffeine-espresso-red-bull",
     "first": {
-      "name": "Cristiano Ronaldo",
-      "imageKey": "cristiano-ronaldo",
-      "value": 600000000
+      "name": "Shot de espresso (30 ml)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg/960px-Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 63
     },
     "second": {
-      "name": "Lionel Messi",
-      "imageKey": "lionel-messi",
-      "value": 482000000
+      "name": "Lata de Red Bull (250 ml)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/RedBullEnergyDrink.svg/960px-RedBullEnergyDrink.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 80
     },
-    "topic": "Seguidores en Instagram",
-    "unit": "seguidores en Instagram",
-    "question": "¿Lionel Messi tiene más o menos seguidores en Instagram que Cristiano Ronaldo?",
-    "source": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "secondSource": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "asOf": "2023-08-11"
+    "topic": "Contenido de cafeína por porción",
+    "unit": "mg de cafeína",
+    "question": "¿Una lata de Red Bull (250 ml) tiene más o menos cafeína que un shot de espresso?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://www.redbull.com/int-en/energydrink/red-bull-energy-drink-ingredients-list"
   },
   {
-    "id": "instagram-cristiano-ronaldo-neymar",
+    "id": "height-taj-mahal-big-ben",
     "first": {
-      "name": "Cristiano Ronaldo",
-      "imageKey": "cristiano-ronaldo",
-      "value": 600000000
+      "name": "Taj Mahal",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 73
     },
     "second": {
-      "name": "Neymar",
-      "imageKey": "neymar",
-      "value": 211000000
+      "name": "Big Ben (Torre Elizabeth)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg/960px-Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 96
     },
-    "topic": "Seguidores en Instagram",
-    "unit": "seguidores en Instagram",
-    "question": "¿Neymar tiene más o menos seguidores en Instagram que Cristiano Ronaldo?",
-    "source": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "secondSource": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "asOf": "2023-08-11"
+    "topic": "Altura",
+    "unit": "metros de altura",
+    "question": "¿La torre del Big Ben mide más o menos que el Taj Mahal?",
+    "source": "https://whc.unesco.org/en/list/",
+    "secondSource": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/"
   },
   {
-    "id": "instagram-cristiano-ronaldo-kylian-mbappe",
+    "id": "history-year-harvard-taj-mahal",
     "first": {
-      "name": "Cristiano Ronaldo",
-      "imageKey": "cristiano-ronaldo",
-      "value": 600000000
+      "name": "Inicio de construcción del Taj Mahal",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1632
     },
     "second": {
-      "name": "Kylian Mbappé",
-      "imageKey": "kylian-mbappe",
-      "value": 107000000
+      "name": "Fundación de la Universidad de Harvard",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Harvard_University_coat_of_arms.svg/960px-Harvard_University_coat_of_arms.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1636
     },
-    "topic": "Seguidores en Instagram",
-    "unit": "seguidores en Instagram",
-    "question": "¿Kylian Mbappé tiene más o menos seguidores en Instagram que Cristiano Ronaldo?",
-    "source": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "secondSource": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "asOf": "2023-08-11"
+    "topic": "Año histórico",
+    "unit": "año",
+    "question": "¿La Universidad de Harvard se fundó en un año más reciente o más antiguo que el inicio del Taj Mahal?",
+    "source": "https://whc.unesco.org/en/list/",
+    "secondSource": "https://www.harvard.edu/about/history/"
   },
   {
-    "id": "instagram-lionel-messi-neymar",
+    "id": "grand-slams-serena-federer",
     "first": {
-      "name": "Lionel Messi",
-      "imageKey": "lionel-messi",
-      "value": 482000000
+      "name": "Serena Williams",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Serena-Smiling-2020.png/960px-Serena-Smiling-2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 23
     },
     "second": {
-      "name": "Neymar",
-      "imageKey": "neymar",
-      "value": 211000000
+      "name": "Roger Federer",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/960px-Roger_Federer_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 20
     },
-    "topic": "Seguidores en Instagram",
-    "unit": "seguidores en Instagram",
-    "question": "¿Neymar tiene más o menos seguidores en Instagram que Lionel Messi?",
-    "source": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "secondSource": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "asOf": "2023-08-11"
+    "topic": "Títulos de Grand Slam individuales",
+    "unit": "Grand Slams",
+    "question": "¿Roger Federer ganó más o menos Grand Slams individuales que Serena Williams?",
+    "source": "https://www.wtatennis.com/",
+    "secondSource": "https://www.atptour.com/es/news/grand-slams-tournaments-records-stats",
+    "asOf": "2026-09"
   },
   {
-    "id": "instagram-lionel-messi-kylian-mbappe",
+    "id": "calories-apple-watermelon",
     "first": {
-      "name": "Lionel Messi",
-      "imageKey": "lionel-messi",
-      "value": 482000000
+      "name": "Manzana con cáscara (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/960px-Pink_lady_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 52
     },
     "second": {
-      "name": "Kylian Mbappé",
-      "imageKey": "kylian-mbappe",
-      "value": 107000000
+      "name": "Sandía (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/960px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 30
     },
-    "topic": "Seguidores en Instagram",
-    "unit": "seguidores en Instagram",
-    "question": "¿Kylian Mbappé tiene más o menos seguidores en Instagram que Lionel Messi?",
-    "source": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "secondSource": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "asOf": "2023-08-11"
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de sandía tienen más o menos calorías que 100 g de manzana?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
   },
   {
-    "id": "instagram-neymar-kylian-mbappe",
+    "id": "music-song-length-bohemian-rhapsody-stairway-to-heaven",
     "first": {
-      "name": "Neymar",
-      "imageKey": "neymar",
-      "value": 211000000
+      "name": "Bohemian Rhapsody (Queen)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/960px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 355
     },
     "second": {
-      "name": "Kylian Mbappé",
-      "imageKey": "kylian-mbappe",
-      "value": 107000000
+      "name": "Stairway to Heaven (Led Zeppelin)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Led_Zeppelin_-_promotional_image_%281971%29.jpg/960px-Led_Zeppelin_-_promotional_image_%281971%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 482
     },
-    "topic": "Seguidores en Instagram",
-    "unit": "seguidores en Instagram",
-    "question": "¿Kylian Mbappé tiene más o menos seguidores en Instagram que Neymar?",
-    "source": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "secondSource": "https://as.com/us/futbol/cristiano-ronaldo-alcanza-los-600-millones-de-seguidores-en-instagram-n/",
-    "asOf": "2023-08-11"
+    "topic": "Duración de canciones clásicas",
+    "unit": "segundos de duración",
+    "question": "¿«Stairway to Heaven» dura más o menos segundos que «Bohemian Rhapsody»?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "switch-sales-mario-kart-animal-crossing",
+    "id": "calories-almonds-milk-chocolate",
     "first": {
-      "name": "Mario Kart 8 Deluxe",
-      "imageKey": "mario-kart",
-      "value": 68200000
+      "name": "Chocolate con leche (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Milka_Alpine_Milk_Chocolate_bar_100g_with_chunks_broken_off.jpg/960px-Milka_Alpine_Milk_Chocolate_bar_100g_with_chunks_broken_off.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 535
     },
     "second": {
-      "name": "Animal Crossing: New Horizons",
-      "imageKey": "animal-crossing",
-      "value": 47820000
+      "name": "Almendras crudas (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg/960px-Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 579
     },
-    "topic": "Copias vendidas en Nintendo Switch",
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de almendras tienen más o menos calorías que 100 g de chocolate con leche?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
+  },
+  {
+    "id": "grammys-michael-jackson-eminem",
+    "first": {
+      "name": "Michael Jackson",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/960px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 13
+    },
+    "second": {
+      "name": "Eminem",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eminem_2021_Color_Corrected.jpg/960px-Eminem_2021_Color_Corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 15
+    },
+    "topic": "Premios Grammy ganados",
+    "unit": "premios Grammy",
+    "question": "¿Eminem ganó más o menos premios Grammy que Michael Jackson?",
+    "source": "https://www.grammy.com/artists/michael-jackson/13202/",
+    "secondSource": "https://www.grammy.com/artists/eminem/1055/",
+    "asOf": "2026-02-01"
+  },
+  {
+    "id": "history-year-fax-telephone",
+    "first": {
+      "name": "Patente del teléfono (Bell)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/960px-Telefon_BW_2012-02-18_13-44-32.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1876
+    },
+    "second": {
+      "name": "Patente del primer fax eléctrico (Bain)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Samsung_SF-3100_Inkjet_Fax_Machine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1843
+    },
+    "topic": "Año de patente",
+    "unit": "año",
+    "question": "¿El primer fax se patentó en un año más reciente o más antiguo que el teléfono?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "game-sales-elden-ring-gta-san-andreas",
+    "first": {
+      "name": "Elden Ring",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 30000000
+    },
+    "second": {
+      "name": "Grand Theft Auto: San Andreas",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 27500000
+    },
+    "topic": "Copias vendidas de videojuegos",
     "unit": "copias vendidas",
-    "question": "¿Animal Crossing: New Horizons vendió más o menos copias en Nintendo Switch que Mario Kart 8 Deluxe?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "question": "¿GTA: San Andreas vendió más o menos copias que Elden Ring?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "asOf": "2026"
   },
   {
-    "id": "switch-sales-mario-kart-smash-bros",
+    "id": "animal-speed-hippo-elephant",
     "first": {
-      "name": "Mario Kart 8 Deluxe",
-      "imageKey": "mario-kart",
-      "value": 68200000
+      "name": "Elefante africano",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 40
     },
     "second": {
-      "name": "Super Smash Bros. Ultimate",
-      "imageKey": "smash-bros",
-      "value": 36240000
+      "name": "Hipopótamo",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/960px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 30
     },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Super Smash Bros. Ultimate vendió más o menos copias en Nintendo Switch que Mario Kart 8 Deluxe?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "topic": "Velocidad máxima en tierra",
+    "unit": "km/h",
+    "question": "¿Un hipopótamo corre más rápido o más lento que un elefante africano?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
   },
   {
-    "id": "switch-sales-mario-kart-mario-wonder",
+    "id": "pokemon-height-charizard-gengar",
     "first": {
-      "name": "Mario Kart 8 Deluxe",
-      "imageKey": "mario-kart",
-      "value": 68200000
+      "name": "Charizard",
+      "imageKey": "charizard",
+      "value": 170
     },
     "second": {
-      "name": "Super Mario Bros. Wonder",
-      "imageKey": "mario-wonder",
-      "value": 16030000
+      "name": "Gengar",
+      "imageKey": "gengar",
+      "value": 150
     },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Super Mario Bros. Wonder vendió más o menos copias en Nintendo Switch que Mario Kart 8 Deluxe?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "topic": "Altura según la Pokédex",
+    "unit": "cm según la Pokédex",
+    "question": "¿Gengar mide más o menos que Charizard?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0094/"
   },
   {
-    "id": "switch-sales-mario-kart-switch-sports",
+    "id": "box-office-inside-out-2-jurassic-world",
     "first": {
-      "name": "Mario Kart 8 Deluxe",
-      "imageKey": "mario-kart",
-      "value": 68200000
+      "name": "Jurassic World",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/6/6e/Jurassic_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1671537444
     },
     "second": {
-      "name": "Nintendo Switch Sports",
-      "imageKey": "switch-sports",
-      "value": 16270000
+      "name": "Intensamente 2",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1698863816
     },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Nintendo Switch Sports vendió más o menos copias en Nintendo Switch que Mario Kart 8 Deluxe?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "topic": "Recaudación mundial en taquilla",
+    "unit": "dólares en taquilla",
+    "question": "¿«Intensamente 2» recaudó más o menos en taquilla que «Jurassic World»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "history-year-adidas-nike",
+    "first": {
+      "name": "Fundación de Adidas",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/960px-Adidas_2022_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1949
+    },
+    "second": {
+      "name": "Fundación de Nike (Blue Ribbon Sports)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nike_Campus%2C_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg/960px-Nike_Campus%2C_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1964
+    },
+    "topic": "Año de fundación",
+    "unit": "año",
+    "question": "¿Nike se fundó en un año más reciente o más antiguo que Adidas?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "pokemon-weight-snorlax-cosmoem",
+    "first": {
+      "name": "Snorlax",
+      "imageKey": "snorlax",
+      "value": 460
+    },
+    "second": {
+      "name": "Cosmoem (mide 10 cm)",
+      "imageKey": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/790.png",
+      "value": 999.9
+    },
+    "topic": "Peso según la Pokédex",
+    "unit": "kg según la Pokédex",
+    "question": "¿Cosmoem pesa más o menos que Snorlax?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0143/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0790/"
+  },
+  {
+    "id": "pokemon-height-dragonite-snorlax",
+    "first": {
+      "name": "Dragonite",
+      "imageKey": "dragonite",
+      "value": 220
+    },
+    "second": {
+      "name": "Snorlax",
+      "imageKey": "snorlax",
+      "value": 210
+    },
+    "topic": "Altura según la Pokédex",
+    "unit": "cm según la Pokédex",
+    "question": "¿Snorlax mide más o menos que Dragonite?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0149/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
+  },
+  {
+    "id": "area-india-argentina",
+    "first": {
+      "name": "India",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/960px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 3287263
+    },
+    "second": {
+      "name": "Argentina",
+      "imageKey": "argentina",
+      "value": 2780400
+    },
+    "topic": "Superficie territorial",
+    "unit": "km²",
+    "question": "¿Argentina tiene más o menos superficie territorial que India?",
+    "source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+    "secondSource": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+    "asOf": "2024"
+  },
+  {
+    "id": "pokemon-weight-charizard-mewtwo",
+    "first": {
+      "name": "Charizard",
+      "imageKey": "charizard",
+      "value": 90.5
+    },
+    "second": {
+      "name": "Mewtwo",
+      "imageKey": "mewtwo",
+      "value": 122
+    },
+    "topic": "Peso según la Pokédex",
+    "unit": "kg según la Pokédex",
+    "question": "¿Mewtwo pesa más o menos que Charizard?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
+  },
+  {
+    "id": "youtube-justin-bieber-mark-rober",
+    "first": {
+      "name": "Justin Bieber",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 79800000
+    },
+    "second": {
+      "name": "Mark Rober",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Mark_Rober-_Close.png/960px-Mark_Rober-_Close.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 89300000
+    },
+    "topic": "Suscriptores en YouTube",
+    "unit": "suscriptores en YouTube",
+    "question": "¿Mark Rober tiene más o menos suscriptores en YouTube que Justin Bieber?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "asOf": "2026-12"
   },
   {
     "id": "switch-sales-animal-crossing-smash-bros",
@@ -209,289 +367,96 @@
     "asOf": "2025-03-31"
   },
   {
-    "id": "switch-sales-animal-crossing-mario-wonder",
+    "id": "animal-weight-white-rhino-hippo",
     "first": {
-      "name": "Animal Crossing: New Horizons",
-      "imageKey": "animal-crossing",
-      "value": 47820000
+      "name": "Hipopótamo",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/960px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1500
     },
     "second": {
-      "name": "Super Mario Bros. Wonder",
-      "imageKey": "mario-wonder",
-      "value": 16030000
+      "name": "Rinoceronte blanco",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/960px-109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2300
     },
-    "topic": "Copias vendidas en Nintendo Switch",
+    "topic": "Peso promedio adulto",
+    "unit": "kg promedio",
+    "question": "¿Un rinoceronte blanco pesa más o menos en promedio que un hipopótamo?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "game-sales-mario-kart-8-pubg",
+    "first": {
+      "name": "Mario Kart 8 / Deluxe",
+      "imageKey": "mario-kart",
+      "value": 80460000
+    },
+    "second": {
+      "name": "PUBG: Battlegrounds",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/9/9f/Pubgbattlegrounds.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 80000000
+    },
+    "topic": "Copias vendidas de videojuegos",
     "unit": "copias vendidas",
-    "question": "¿Super Mario Bros. Wonder vendió más o menos copias en Nintendo Switch que Animal Crossing: New Horizons?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "question": "¿PUBG: Battlegrounds vendió más o menos copias que Mario Kart 8 / Deluxe?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "asOf": "2026"
   },
   {
-    "id": "switch-sales-animal-crossing-switch-sports",
+    "id": "console-sales-game-boy-ps4",
     "first": {
-      "name": "Animal Crossing: New Horizons",
-      "imageKey": "animal-crossing",
-      "value": 47820000
+      "name": "PlayStation 4",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/PS4_consoles_montage.jpg/960px-PS4_consoles_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 117200000
     },
     "second": {
-      "name": "Nintendo Switch Sports",
-      "imageKey": "switch-sports",
-      "value": 16270000
+      "name": "Game Boy y Game Boy Color",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 118690000
     },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Nintendo Switch Sports vendió más o menos copias en Nintendo Switch que Animal Crossing: New Horizons?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "topic": "Unidades vendidas de consolas",
+    "unit": "consolas vendidas",
+    "question": "¿Game Boy (y Color) vendió más o menos unidades que PlayStation 4?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "asOf": "2026-09"
   },
   {
-    "id": "switch-sales-smash-bros-mario-wonder",
+    "id": "history-year-whatsapp-instagram",
     "first": {
-      "name": "Super Smash Bros. Ultimate",
-      "imageKey": "smash-bros",
-      "value": 36240000
+      "name": "Lanzamiento de Instagram",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png/960px-Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2010
     },
     "second": {
-      "name": "Super Mario Bros. Wonder",
-      "imageKey": "mario-wonder",
-      "value": 16030000
+      "name": "Lanzamiento de WhatsApp",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/960px-WhatsApp_Logo_green.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2009
     },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Super Mario Bros. Wonder vendió más o menos copias en Nintendo Switch que Super Smash Bros. Ultimate?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
+    "topic": "Año de lanzamiento",
+    "unit": "año",
+    "question": "¿WhatsApp se lanzó en un año más reciente o más antiguo que Instagram?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "switch-sales-smash-bros-switch-sports",
+    "id": "history-year-gutenberg-machu-picchu",
     "first": {
-      "name": "Super Smash Bros. Ultimate",
-      "imageKey": "smash-bros",
-      "value": 36240000
+      "name": "Imprenta de Gutenberg",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gutenberg_press.png/960px-Gutenberg_press.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1440
     },
     "second": {
-      "name": "Nintendo Switch Sports",
-      "imageKey": "switch-sports",
-      "value": 16270000
+      "name": "Construcción de Machu Picchu",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/960px-Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1450
     },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Nintendo Switch Sports vendió más o menos copias en Nintendo Switch que Super Smash Bros. Ultimate?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
-  },
-  {
-    "id": "switch-sales-mario-wonder-switch-sports",
-    "first": {
-      "name": "Super Mario Bros. Wonder",
-      "imageKey": "mario-wonder",
-      "value": 16030000
-    },
-    "second": {
-      "name": "Nintendo Switch Sports",
-      "imageKey": "switch-sports",
-      "value": 16270000
-    },
-    "topic": "Copias vendidas en Nintendo Switch",
-    "unit": "copias vendidas",
-    "question": "¿Nintendo Switch Sports vendió más o menos copias en Nintendo Switch que Super Mario Bros. Wonder?",
-    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
-    "asOf": "2025-03-31"
-  },
-  {
-    "id": "world-cup-titles-brazil-argentina",
-    "first": {
-      "name": "Brasil",
-      "imageKey": "brazil",
-      "value": 5
-    },
-    "second": {
-      "name": "Argentina",
-      "imageKey": "argentina",
-      "value": 3
-    },
-    "topic": "Copas Mundiales masculinas ganadas",
-    "unit": "Mundiales ganados",
-    "question": "¿Argentina ganó más o menos Copas Mundiales masculinas que Brasil?",
-    "source": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "secondSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "asOf": "2022-12-18"
-  },
-  {
-    "id": "world-cup-titles-brazil-germany",
-    "first": {
-      "name": "Brasil",
-      "imageKey": "brazil",
-      "value": 5
-    },
-    "second": {
-      "name": "Alemania",
-      "imageKey": "germany",
-      "value": 4
-    },
-    "topic": "Copas Mundiales masculinas ganadas",
-    "unit": "Mundiales ganados",
-    "question": "¿Alemania ganó más o menos Copas Mundiales masculinas que Brasil?",
-    "source": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "secondSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "asOf": "2022-12-18"
-  },
-  {
-    "id": "world-cup-titles-brazil-france",
-    "first": {
-      "name": "Brasil",
-      "imageKey": "brazil",
-      "value": 5
-    },
-    "second": {
-      "name": "Francia",
-      "imageKey": "france",
-      "value": 2
-    },
-    "topic": "Copas Mundiales masculinas ganadas",
-    "unit": "Mundiales ganados",
-    "question": "¿Francia ganó más o menos Copas Mundiales masculinas que Brasil?",
-    "source": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "secondSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "asOf": "2022-12-18"
-  },
-  {
-    "id": "world-cup-titles-argentina-germany",
-    "first": {
-      "name": "Argentina",
-      "imageKey": "argentina",
-      "value": 3
-    },
-    "second": {
-      "name": "Alemania",
-      "imageKey": "germany",
-      "value": 4
-    },
-    "topic": "Copas Mundiales masculinas ganadas",
-    "unit": "Mundiales ganados",
-    "question": "¿Alemania ganó más o menos Copas Mundiales masculinas que Argentina?",
-    "source": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "secondSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "asOf": "2022-12-18"
-  },
-  {
-    "id": "world-cup-titles-argentina-france",
-    "first": {
-      "name": "Argentina",
-      "imageKey": "argentina",
-      "value": 3
-    },
-    "second": {
-      "name": "Francia",
-      "imageKey": "france",
-      "value": 2
-    },
-    "topic": "Copas Mundiales masculinas ganadas",
-    "unit": "Mundiales ganados",
-    "question": "¿Francia ganó más o menos Copas Mundiales masculinas que Argentina?",
-    "source": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "secondSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "asOf": "2022-12-18"
-  },
-  {
-    "id": "world-cup-titles-germany-france",
-    "first": {
-      "name": "Alemania",
-      "imageKey": "germany",
-      "value": 4
-    },
-    "second": {
-      "name": "Francia",
-      "imageKey": "france",
-      "value": 2
-    },
-    "topic": "Copas Mundiales masculinas ganadas",
-    "unit": "Mundiales ganados",
-    "question": "¿Francia ganó más o menos Copas Mundiales masculinas que Alemania?",
-    "source": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "secondSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/equipos-con-mas-copas-mundiales",
-    "asOf": "2022-12-18"
-  },
-  {
-    "id": "oscar-wins-oppenheimer-barbie",
-    "first": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 7
-    },
-    "second": {
-      "name": "Barbie",
-      "imageKey": "barbie",
-      "value": 1
-    },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Barbie» ganó más o menos premios Óscar que «Oppenheimer»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-wins-oppenheimer-the-zone-of-interest",
-    "first": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 7
-    },
-    "second": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 2
-    },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Zona de interés» ganó más o menos premios Óscar que «Oppenheimer»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-wins-oppenheimer-poor-things",
-    "first": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 7
-    },
-    "second": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
-      "value": 4
-    },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Pobres criaturas» ganó más o menos premios Óscar que «Oppenheimer»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-wins-oppenheimer-the-holdovers",
-    "first": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 7
-    },
-    "second": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 1
-    },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Los que se quedan» ganó más o menos premios Óscar que «Oppenheimer»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
+    "topic": "Año aproximado de creación",
+    "unit": "año",
+    "question": "¿Machu Picchu se construyó en un año más reciente o más antiguo que la imprenta de Gutenberg?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://whc.unesco.org/en/list/"
   },
   {
     "id": "oscar-wins-barbie-the-zone-of-interest",
@@ -513,99 +478,701 @@
     "asOf": "2024"
   },
   {
-    "id": "oscar-wins-barbie-poor-things",
+    "id": "movie-runtime-oppenheimer-endgame",
     "first": {
-      "name": "Barbie",
-      "imageKey": "barbie",
-      "value": 1
+      "name": "Oppenheimer",
+      "imageKey": "oppenheimer",
+      "value": 180
     },
     "second": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
+      "name": "Avengers: Endgame",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 181
+    },
+    "topic": "Duración de películas",
+    "unit": "minutos de duración",
+    "question": "¿«Avengers: Endgame» dura más o menos minutos que «Oppenheimer»?",
+    "source": "https://www.imdb.com/",
+    "secondSource": "https://www.imdb.com/"
+  },
+  {
+    "id": "height-christ-redeemer-colosseum",
+    "first": {
+      "name": "Cristo Redentor (con pedestal)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 38
+    },
+    "second": {
+      "name": "Coliseo de Roma",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 48
+    },
+    "topic": "Altura",
+    "unit": "metros de altura",
+    "question": "¿El Coliseo de Roma es más alto o más bajo que el Cristo Redentor?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://whc.unesco.org/en/list/"
+  },
+  {
+    "id": "space-diameter-mercury-ganymede",
+    "first": {
+      "name": "Mercurio",
+      "imageKey": "planet-mercury",
+      "value": 4880
+    },
+    "second": {
+      "name": "Ganímedes (luna de Júpiter)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ganymede_-_Perijove_34_Composite.png/960px-Ganymede_-_Perijove_34_Composite.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 5268
+    },
+    "topic": "Diámetro de astros",
+    "unit": "km de diámetro",
+    "question": "¿Ganímedes (una luna de Júpiter) tiene un diámetro mayor o menor que el planeta Mercurio?",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "secondSource": "https://science.nasa.gov/solar-system/moons/",
+    "asOf": "2025"
+  },
+  {
+    "id": "animal-lifespan-african-elephant-macaw",
+    "first": {
+      "name": "Elefante africano",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 65
+    },
+    "second": {
+      "name": "Guacamayo rojo",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/960px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 50
+    },
+    "topic": "Esperanza de vida promedio",
+    "unit": "años de vida",
+    "question": "¿Un guacamayo rojo vive más o menos años en promedio que un elefante africano?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "geo-pyramids-egypt-sudan",
+    "first": {
+      "name": "Egipto",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/960px-Flag_of_Egypt.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 118
+    },
+    "second": {
+      "name": "Sudán",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/960px-Flag_of_Sudan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 255
+    },
+    "topic": "Pirámides antiguas construidas",
+    "unit": "pirámides antiguas",
+    "question": "¿Sudán tiene más o menos pirámides antiguas que Egipto?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "olympic-medals-usain-bolt-simone-biles",
+    "first": {
+      "name": "Usain Bolt",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 8
+    },
+    "second": {
+      "name": "Simone Biles",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/960px-Simone_Biles_National_Team_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 11
+    },
+    "topic": "Medallas olímpicas totales",
+    "unit": "medallas olímpicas",
+    "question": "¿Simone Biles ganó más o menos medallas olímpicas que Usain Bolt?",
+    "source": "https://olympics.com/en/athletes/",
+    "secondSource": "https://olympics.com/en/athletes/",
+    "asOf": "2025"
+  },
+  {
+    "id": "population-chile-netherlands",
+    "first": {
+      "name": "Chile",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/960px-Flag_of_Chile.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 19765000
+    },
+    "second": {
+      "name": "Países Bajos",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/960px-Flag_of_the_Netherlands.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 17994000
+    },
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Países Bajos tiene más o menos habitantes que Chile?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2024"
+  },
+  {
+    "id": "science-river-length-nile-amazon",
+    "first": {
+      "name": "Río Nilo",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Beautiful_nature_along_Nile_River_01.jpg/960px-Beautiful_nature_along_Nile_River_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 6650
+    },
+    "second": {
+      "name": "Río Amazonas",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Amazon_River_ESA387332.jpg/960px-Amazon_River_ESA387332.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 6400
+    },
+    "topic": "Longitud de ríos (estimación estándar)",
+    "unit": "km de longitud",
+    "question": "¿El río Amazonas es más largo o más corto que el río Nilo según la medición tradicional?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "movie-runtime-titanic-lotr-return-king",
+    "first": {
+      "name": "El Señor de los Anillos: El retorno del rey",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/4/48/Lord_Rings_Return_King.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 201
+    },
+    "second": {
+      "name": "Titanic",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 195
+    },
+    "topic": "Duración de películas",
+    "unit": "minutos de duración",
+    "question": "¿«Titanic» dura más o menos minutos que «El Señor de los Anillos: El retorno del rey»?",
+    "source": "https://www.imdb.com/",
+    "secondSource": "https://www.imdb.com/"
+  },
+  {
+    "id": "geo-timezones-france-russia",
+    "first": {
+      "name": "Rusia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/960px-Flag_of_Russia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 11
+    },
+    "second": {
+      "name": "Francia (incluyendo territorios de ultramar)",
+      "imageKey": "france",
+      "value": 12
+    },
+    "topic": "Husos horarios totales",
+    "unit": "husos horarios",
+    "question": "¿Francia abarca más o menos husos horarios que Rusia?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "calories-olive-oil-butter",
+    "first": {
+      "name": "Mantequilla (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG/960px-%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 717
+    },
+    "second": {
+      "name": "Aceite de oliva (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Oliven_V1.jpg/960px-Oliven_V1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 884
+    },
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de aceite de oliva tienen más o menos calorías que 100 g de mantequilla?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
+  },
+  {
+    "id": "games-chess-pieces-checkers-pieces",
+    "first": {
+      "name": "Ajedrez (ambos jugadores)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/6/6f/ChessSet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 32
+    },
+    "second": {
+      "name": "Damas internacionales (ambos jugadores)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/3/30/International_draughts.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 40
+    },
+    "topic": "Piezas al inicio de la partida",
+    "unit": "piezas iniciales",
+    "question": "¿Las damas internacionales empiezan con más o menos piezas que el ajedrez?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "calories-honey-white-sugar",
+    "first": {
+      "name": "Azúcar blanca (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Saccharose2.svg/960px-Saccharose2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 387
+    },
+    "second": {
+      "name": "Miel de abeja (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Runny_hunny.jpg/960px-Runny_hunny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 304
+    },
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de miel tienen más o menos calorías que 100 g de azúcar blanca?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
+  },
+  {
+    "id": "world-cup-titles-italy-argentina",
+    "first": {
+      "name": "Italia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/960px-Flag_of_Italy.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "value": 4
     },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Pobres criaturas» ganó más o menos premios Óscar que «Barbie»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
+    "second": {
+      "name": "Argentina",
+      "imageKey": "argentina",
+      "value": 3
+    },
+    "topic": "Copas Mundiales masculinas ganadas",
+    "unit": "Mundiales ganados",
+    "question": "¿Argentina ganó más o menos Copas Mundiales masculinas que Italia?",
+    "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies",
+    "secondSource": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies",
+    "asOf": "2026-07-19"
+  },
+  {
+    "id": "space-temp-mercury-venus",
+    "first": {
+      "name": "Mercurio",
+      "imageKey": "planet-mercury",
+      "value": 167
+    },
+    "second": {
+      "name": "Venus",
+      "imageKey": "planet-venus",
+      "value": 464
+    },
+    "topic": "Temperatura media superficial",
+    "unit": "°C promedio",
+    "question": "¿Venus tiene una temperatura media más alta o más baja que Mercurio?",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "secondSource": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "asOf": "2025"
+  },
+  {
+    "id": "grammys-bruno-mars-billie-eilish",
+    "first": {
+      "name": "Bruno Mars",
+      "imageKey": "bruno-mars",
+      "value": 16
+    },
+    "second": {
+      "name": "Billie Eilish",
+      "imageKey": "billie-eilish",
+      "value": 10
+    },
+    "topic": "Premios Grammy ganados",
+    "unit": "premios Grammy",
+    "question": "¿Billie Eilish ganó más o menos premios Grammy que Bruno Mars?",
+    "source": "https://www.grammy.com/artists/bruno-mars/5082/",
+    "secondSource": "https://www.grammy.com/artists/billie-eilish/251741/",
+    "asOf": "2026-02-01"
+  },
+  {
+    "id": "history-year-coca-cola-nintendo",
+    "first": {
+      "name": "Fundación de Coca-Cola",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Coca_Cola_Flasche_-_Original_Taste.jpg/960px-Coca_Cola_Flasche_-_Original_Taste.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1886
+    },
+    "second": {
+      "name": "Fundación de Nintendo",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Headquarters_of_Nintendo_Co.%2C_Ltd.jpg/960px-Headquarters_of_Nintendo_Co.%2C_Ltd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1889
+    },
+    "topic": "Año de fundación",
+    "unit": "año",
+    "question": "¿Nintendo se fundó en un año más reciente o más antiguo que Coca-Cola?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.nintendo.co.jp/corporate/en/history/"
+  },
+  {
+    "id": "space-diameter-moon-pluto",
+    "first": {
+      "name": "La Luna",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/960px-FullMoon2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 3474
+    },
+    "second": {
+      "name": "Plutón",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/960px-Pluto_in_True_Color_-_High-Res.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2377
+    },
+    "topic": "Diámetro de astros",
+    "unit": "km de diámetro",
+    "question": "¿Plutón tiene un diámetro mayor o menor que la Luna?",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "secondSource": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "asOf": "2025"
+  },
+  {
+    "id": "elevation-machu-picchu-mexico-city",
+    "first": {
+      "name": "Machu Picchu",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/960px-Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2430
+    },
+    "second": {
+      "name": "Ciudad de México",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/960px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2240
+    },
+    "topic": "Altitud sobre el nivel del mar",
+    "unit": "metros sobre el nivel del mar",
+    "question": "¿La Ciudad de México está a mayor o menor altitud que Machu Picchu?",
+    "source": "https://whc.unesco.org/en/list/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "history-year-lighter-matches",
+    "first": {
+      "name": "Invención del fósforo de fricción",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Friction_d%27une_allumette.jpg/960px-Friction_d%27une_allumette.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1826
+    },
+    "second": {
+      "name": "Invención del encendedor (lámpara de Döbereiner)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/White_lighter_with_flame.JPG/960px-White_lighter_with_flame.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1823
+    },
+    "topic": "Año de invención",
+    "unit": "año",
+    "question": "¿El encendedor se inventó en un año más reciente o más antiguo que los fósforos de fricción?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "languages-native-portuguese-french",
+    "first": {
+      "name": "Portugués",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/960px-Flag_of_Portugal_%28official%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 250000000
+    },
+    "second": {
+      "name": "Francés",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/960px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 74000000
+    },
+    "topic": "Hablantes nativos en el mundo",
+    "unit": "hablantes nativos",
+    "question": "¿El francés tiene más o menos hablantes nativos que el portugués?",
+    "source": "https://www.ethnologue.com/",
+    "secondSource": "https://www.ethnologue.com/",
+    "asOf": "2025"
+  },
+  {
+    "id": "animal-gestation-elephant-blue-whale",
+    "first": {
+      "name": "Ballena azul",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 335
+    },
+    "second": {
+      "name": "Elefante africano",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 660
+    },
+    "topic": "Periodo de gestación",
+    "unit": "días de gestación",
+    "question": "¿El embarazo de un elefante africano dura más o menos días que el de una ballena azul?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "area-japan-germany",
+    "first": {
+      "name": "Alemania",
+      "imageKey": "germany",
+      "value": 357592
+    },
+    "second": {
+      "name": "Japón",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Flag_of_Japan.svg/960px-Flag_of_Japan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 377975
+    },
+    "topic": "Superficie territorial",
+    "unit": "km²",
+    "question": "¿Japón tiene más o menos superficie territorial que Alemania?",
+    "source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+    "secondSource": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
     "asOf": "2024"
   },
   {
-    "id": "oscar-wins-barbie-the-holdovers",
+    "id": "pokemon-weight-wailord-groudon",
     "first": {
-      "name": "Barbie",
-      "imageKey": "barbie",
-      "value": 1
+      "name": "Wailord (ballena de 14.5 m)",
+      "imageKey": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/321.png",
+      "value": 398
     },
     "second": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 1
+      "name": "Groudon",
+      "imageKey": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png",
+      "value": 950
     },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Los que se quedan» ganó más o menos premios Óscar que «Barbie»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
+    "topic": "Peso según la Pokédex",
+    "unit": "kg según la Pokédex",
+    "question": "¿Groudon pesa más o menos que Wailord?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0321/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0383/"
   },
   {
-    "id": "oscar-wins-the-zone-of-interest-poor-things",
+    "id": "geo-islands-sweden-indonesia",
     "first": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 2
+      "name": "Indonesia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/960px-Flag_of_Indonesia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 17500
     },
     "second": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
-      "value": 4
+      "name": "Suecia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Flag_of_Sweden.svg/960px-Flag_of_Sweden.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 267570
     },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Pobres criaturas» ganó más o menos premios Óscar que «Zona de interés»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
+    "topic": "Cantidad de islas registradas",
+    "unit": "islas",
+    "question": "¿Suecia tiene más o menos islas registradas que Indonesia?",
+    "source": "https://www.scb.se/en/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "oscar-wins-the-zone-of-interest-the-holdovers",
+    "id": "game-sales-stardew-valley-pokemon-red",
     "first": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 2
+      "name": "Pokémon Rojo / Azul / Amarillo",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 47440000
     },
     "second": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 1
+      "name": "Stardew Valley",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/f/fd/Logo_of_Stardew_Valley.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 50000000
     },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Los que se quedan» ganó más o menos premios Óscar que «Zona de interés»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
+    "topic": "Copias vendidas de videojuegos",
+    "unit": "copias vendidas",
+    "question": "¿Stardew Valley vendió más o menos copias que Pokémon Rojo / Azul / Amarillo?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "asOf": "2026"
   },
   {
-    "id": "oscar-wins-poor-things-the-holdovers",
+    "id": "calories-potato-chips-croissant",
     "first": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
-      "value": 4
+      "name": "Papas fritas de bolsa (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Potato-Chips.jpg/960px-Potato-Chips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 536
     },
     "second": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 1
+      "name": "Croissant (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Croissant-Petr_Kratochvil.jpg/960px-Croissant-Petr_Kratochvil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 406
     },
-    "topic": "Premios Óscar ganados en 2024",
-    "unit": "premios Óscar en 2024",
-    "question": "¿«Los que se quedan» ganó más o menos premios Óscar que «Pobres criaturas»?",
-    "source": "https://www.oscars.org/oscars/ceremonies/2024",
-    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
-    "asOf": "2024"
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de croissant tienen más o menos calorías que 100 g de papas fritas de bolsa?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
+  },
+  {
+    "id": "tv-episodes-friends-the-office",
+    "first": {
+      "name": "Friends",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/1/16/JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 236
+    },
+    "second": {
+      "name": "The Office (EE. UU.)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Office_-_Dunder_Mifflin_%2848472735581%29.jpg/960px-The_Office_-_Dunder_Mifflin_%2848472735581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "value": 201
+    },
+    "topic": "Episodios totales de series",
+    "unit": "episodios",
+    "question": "¿«The Office» (EE. UU.) tiene más o menos episodios totales que «Friends»?",
+    "source": "https://www.imdb.com/",
+    "secondSource": "https://www.imdb.com/"
+  },
+  {
+    "id": "science-river-length-yangtze-mississippi",
+    "first": {
+      "name": "Río Yangtsé (China)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Dusk_on_the_Yangtze_River.jpg/960px-Dusk_on_the_Yangtze_River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 6300
+    },
+    "second": {
+      "name": "Río Misisipi-Misuri (EE. UU.)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Efmo_View_from_Fire_Point.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 6275
+    },
+    "topic": "Longitud de ríos",
+    "unit": "km de longitud",
+    "question": "¿El sistema fluvial Misisipi-Misuri es más largo o más corto que el río Yangtsé?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.usgs.gov/"
+  },
+  {
+    "id": "planet-diameter-planet-saturn-planet-jupiter",
+    "first": {
+      "name": "Júpiter",
+      "imageKey": "planet-jupiter",
+      "value": 142984
+    },
+    "second": {
+      "name": "Saturno",
+      "imageKey": "planet-saturn",
+      "value": 120536
+    },
+    "topic": "Diámetro ecuatorial de los planetas",
+    "unit": "km de diámetro ecuatorial",
+    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Júpiter?",
+    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "asOf": "2025-04-22"
+  },
+  {
+    "id": "history-year-facebook-youtube",
+    "first": {
+      "name": "Lanzamiento de Facebook",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/6/64/Facebook_user_page.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 2004
+    },
+    "second": {
+      "name": "Lanzamiento de YouTube",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png/960px-Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2005
+    },
+    "topic": "Año de lanzamiento",
+    "unit": "año",
+    "question": "¿YouTube se lanzó en un año más reciente o más antiguo que Facebook?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "science-oceans-area-atlantic-indian",
+    "first": {
+      "name": "Océano Atlántico",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/4/47/Atlantic_Ocean_-_en.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 85133000
+    },
+    "second": {
+      "name": "Océano Índico",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Indian_Ocean-CIA_WFB_Map.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 70560000
+    },
+    "topic": "Superficie de océanos",
+    "unit": "km²",
+    "question": "¿El océano Índico tiene más o menos superficie que el océano Atlántico?",
+    "source": "https://www.noaa.gov/",
+    "secondSource": "https://www.noaa.gov/"
+  },
+  {
+    "id": "animal-lifespan-bowhead-whale-galapagos-tortoise",
+    "first": {
+      "name": "Tortuga gigante de Galápagos",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Galapagos_giant_tortoise_Geochelone_elephantopus.jpg/960px-Galapagos_giant_tortoise_Geochelone_elephantopus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 150
+    },
+    "second": {
+      "name": "Ballena de Groenlandia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bowhead_Whale_NOAA.jpg/960px-Bowhead_Whale_NOAA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 200
+    },
+    "topic": "Esperanza de vida máxima",
+    "unit": "años de vida",
+    "question": "¿Una ballena de Groenlandia puede vivir más o menos años que una tortuga gigante de Galápagos?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.noaa.gov/"
+  },
+  {
+    "id": "music-album-sales-thriller-back-in-black",
+    "first": {
+      "name": "Thriller (Michael Jackson)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 70000000
+    },
+    "second": {
+      "name": "Back in Black (AC/DC)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/AC-DC_-_Back_In_Black_%28original_1980_album_cover_with_embossed_lettering%29.jpg/960px-AC-DC_-_Back_In_Black_%28original_1980_album_cover_with_embossed_lettering%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 50000000
+    },
+    "topic": "Copias estimadas vendidas de álbumes",
+    "unit": "copias vendidas",
+    "question": "¿«Back in Black» de AC/DC vendió más o menos copias que «Thriller» de Michael Jackson?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
+    "asOf": "2025"
+  },
+  {
+    "id": "animal-weight-polar-bear-bengal-tiger",
+    "first": {
+      "name": "Oso polar macho",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/6/66/Polar_Bear_-_Alaska_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 450
+    },
+    "second": {
+      "name": "Tigre de Bengala macho",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/960px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 220
+    },
+    "topic": "Peso promedio adulto",
+    "unit": "kg promedio",
+    "question": "¿Un tigre de Bengala macho pesa más o menos que un oso polar macho?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "youtube-wwe-blackpink",
+    "first": {
+      "name": "WWE",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/WWE_official_logo.svg/960px-WWE_official_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 114000000
+    },
+    "second": {
+      "name": "BLACKPINK",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/20240809_Blackpink_Pink_Carpet_09.png/960px-20240809_Blackpink_Pink_Carpet_09.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 102000000
+    },
+    "topic": "Suscriptores en YouTube",
+    "unit": "suscriptores en YouTube",
+    "question": "¿BLACKPINK tiene más o menos suscriptores en YouTube que WWE?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "pokemon-weight-onix-mudsdale",
+    "first": {
+      "name": "Onix (serpiente de roca de 8.8 m)",
+      "imageKey": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+      "value": 210
+    },
+    "second": {
+      "name": "Mudsdale (caballo)",
+      "imageKey": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
+      "value": 920
+    },
+    "topic": "Peso según la Pokédex",
+    "unit": "kg según la Pokédex",
+    "question": "¿Mudsdale pesa más o menos que Onix?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0095/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0750/"
+  },
+  {
+    "id": "caffeine-black-tea-coca-cola",
+    "first": {
+      "name": "Taza de té negro (240 ml)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cup_of_black_tea.JPG/960px-Cup_of_black_tea.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 47
+    },
+    "second": {
+      "name": "Lata de Coca-Cola (355 ml)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Coca_Cola_Flasche_-_Original_Taste.jpg/960px-Coca_Cola_Flasche_-_Original_Taste.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 34
+    },
+    "topic": "Contenido de cafeína por porción",
+    "unit": "mg de cafeína",
+    "question": "¿Una lata de Coca-Cola (355 ml) tiene más o menos cafeína que una taza de té negro?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
   },
   {
     "id": "oscar-nominations-barbie-poor-things",
@@ -627,251 +1194,417 @@
     "asOf": "2024"
   },
   {
-    "id": "oscar-nominations-barbie-the-holdovers",
+    "id": "youtube-eminem-taylor-swift",
     "first": {
-      "name": "Barbie",
-      "imageKey": "barbie",
-      "value": 8
-    },
-    "second": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 5
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Los que se quedan» recibió más o menos nominaciones al Óscar que «Barbie»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-barbie-oppenheimer",
-    "first": {
-      "name": "Barbie",
-      "imageKey": "barbie",
-      "value": 8
-    },
-    "second": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 13
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Oppenheimer» recibió más o menos nominaciones al Óscar que «Barbie»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-barbie-the-zone-of-interest",
-    "first": {
-      "name": "Barbie",
-      "imageKey": "barbie",
-      "value": 8
-    },
-    "second": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 5
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Zona de interés» recibió más o menos nominaciones al Óscar que «Barbie»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-poor-things-the-holdovers",
-    "first": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
-      "value": 11
-    },
-    "second": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 5
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Los que se quedan» recibió más o menos nominaciones al Óscar que «Pobres criaturas»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-poor-things-oppenheimer",
-    "first": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
-      "value": 11
-    },
-    "second": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 13
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Oppenheimer» recibió más o menos nominaciones al Óscar que «Pobres criaturas»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-poor-things-the-zone-of-interest",
-    "first": {
-      "name": "Pobres criaturas",
-      "imageKey": "poor-things",
-      "value": 11
-    },
-    "second": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 5
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Zona de interés» recibió más o menos nominaciones al Óscar que «Pobres criaturas»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-the-holdovers-oppenheimer",
-    "first": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 5
-    },
-    "second": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 13
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Oppenheimer» recibió más o menos nominaciones al Óscar que «Los que se quedan»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-the-holdovers-the-zone-of-interest",
-    "first": {
-      "name": "Los que se quedan",
-      "imageKey": "the-holdovers",
-      "value": 5
-    },
-    "second": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 5
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Zona de interés» recibió más o menos nominaciones al Óscar que «Los que se quedan»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "oscar-nominations-oppenheimer-the-zone-of-interest",
-    "first": {
-      "name": "Oppenheimer",
-      "imageKey": "oppenheimer",
-      "value": 13
-    },
-    "second": {
-      "name": "Zona de interés",
-      "imageKey": "the-zone-of-interest",
-      "value": 5
-    },
-    "topic": "Nominaciones al Óscar en 2024",
-    "unit": "nominaciones al Óscar en 2024",
-    "question": "¿«Zona de interés» recibió más o menos nominaciones al Óscar que «Oppenheimer»?",
-    "source": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "secondSource": "https://press.oscars.org/news/96th-oscarsr-nominations-announced",
-    "asOf": "2024"
-  },
-  {
-    "id": "grammys-beyonce-taylor-swift",
-    "first": {
-      "name": "Beyoncé",
-      "imageKey": "beyonce",
-      "value": 35
-    },
-    "second": {
       "name": "Taylor Swift",
       "imageKey": "taylor-swift",
-      "value": 14
-    },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Taylor Swift ganó más o menos premios Grammy que Beyoncé?",
-    "source": "https://www.grammy.com/artists/beyonce-knowles/12474/",
-    "secondSource": "https://www.grammy.com/artists/taylor-swift/15450/",
-    "asOf": "2026-02-01"
-  },
-  {
-    "id": "grammys-beyonce-adele",
-    "first": {
-      "name": "Beyoncé",
-      "imageKey": "beyonce",
-      "value": 35
+      "value": 63600000
     },
     "second": {
-      "name": "Adele",
-      "imageKey": "adele",
-      "value": 16
+      "name": "Eminem",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eminem_2021_Color_Corrected.jpg/960px-Eminem_2021_Color_Corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 67700000
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Adele ganó más o menos premios Grammy que Beyoncé?",
-    "source": "https://www.grammy.com/artists/beyonce-knowles/12474/",
-    "secondSource": "https://www.grammy.com/artists/adele/528/",
-    "asOf": "2026-02-01"
+    "topic": "Suscriptores en YouTube",
+    "unit": "suscriptores en YouTube",
+    "question": "¿Eminem tiene más o menos suscriptores en YouTube que Taylor Swift?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "asOf": "2026-12"
   },
   {
-    "id": "grammys-beyonce-billie-eilish",
+    "id": "planet-diameter-planet-venus-planet-earth",
     "first": {
-      "name": "Beyoncé",
-      "imageKey": "beyonce",
-      "value": 35
+      "name": "Venus",
+      "imageKey": "planet-venus",
+      "value": 12104
     },
     "second": {
-      "name": "Billie Eilish",
-      "imageKey": "billie-eilish",
-      "value": 10
+      "name": "Tierra",
+      "imageKey": "planet-earth",
+      "value": 12756
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Billie Eilish ganó más o menos premios Grammy que Beyoncé?",
-    "source": "https://www.grammy.com/artists/beyonce-knowles/12474/",
-    "secondSource": "https://www.grammy.com/artists/billie-eilish/251741/",
-    "asOf": "2026-02-01"
+    "topic": "Diámetro ecuatorial de los planetas",
+    "unit": "km de diámetro ecuatorial",
+    "question": "¿La Tierra tiene un diámetro ecuatorial mayor o menor que Venus?",
+    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "asOf": "2025-04-22"
   },
   {
-    "id": "grammys-beyonce-bruno-mars",
+    "id": "box-office-joker-dark-knight-rises",
     "first": {
-      "name": "Beyoncé",
-      "imageKey": "beyonce",
-      "value": 35
+      "name": "Batman: El caballero de la noche asciende",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/8/83/Dark_knight_rises_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1081169825
     },
     "second": {
-      "name": "Bruno Mars",
-      "imageKey": "bruno-mars",
-      "value": 16
+      "name": "Joker (2019)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1074458282
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Bruno Mars ganó más o menos premios Grammy que Beyoncé?",
-    "source": "https://www.grammy.com/artists/beyonce-knowles/12474/",
-    "secondSource": "https://www.grammy.com/artists/bruno-mars/5082/",
-    "asOf": "2026-02-01"
+    "topic": "Recaudación mundial en taquilla",
+    "unit": "dólares en taquilla",
+    "question": "¿«Joker» recaudó más o menos en taquilla que «Batman: El caballero de la noche asciende»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "transport-speed-shinkansen-f1-car",
+    "first": {
+      "name": "Tren bala Shinkansen (velocidad comercial máx.)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Shinkansen_map_202405_en.png/960px-Shinkansen_map_202405_en.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 320
+    },
+    "second": {
+      "name": "Monoplaza de Fórmula 1 (velocidad punta en pista)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/960px-2010_Malaysian_GP_opening_lap.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 372
+    },
+    "topic": "Velocidad máxima en km/h",
+    "unit": "km/h",
+    "question": "¿Un auto de Fórmula 1 alcanza una velocidad punta mayor o menor que un tren bala Shinkansen?",
+    "source": "https://global.jr-central.co.jp/",
+    "secondSource": "https://www.formula1.com/"
+  },
+  {
+    "id": "instagram-selena-gomez-kylie-jenner",
+    "first": {
+      "name": "Selena Gomez",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg/960px-Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 399000000
+    },
+    "second": {
+      "name": "Kylie Jenner",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kylie_Jenner2_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 378000000
+    },
+    "topic": "Seguidores en Instagram",
+    "unit": "seguidores en Instagram",
+    "question": "¿Kylie Jenner tiene más o menos seguidores en Instagram que Selena Gomez?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-followed_Instagram_accounts",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-followed_Instagram_accounts",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "animal-speed-sailfish-mako-shark",
+    "first": {
+      "name": "Tiburón mako",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Shortfin_mako_%28Isurus_oxyrinchus%29.jpg/960px-Shortfin_mako_%28Isurus_oxyrinchus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 74
+    },
+    "second": {
+      "name": "Pez vela",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Naturalis_Biodiversity_Center_-_RMNH.ART.194_-_Istiophorus_platypterus_%28Shaw_and_Nodder%29_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_new_version.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.ART.194_-_Istiophorus_platypterus_%28Shaw_and_Nodder%29_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_new_version.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 110
+    },
+    "topic": "Velocidad máxima nadando",
+    "unit": "km/h",
+    "question": "¿Un pez vela nada más rápido o más lento que un tiburón mako?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "ucl-titles-nottingham-forest-man-city",
+    "first": {
+      "name": "Manchester City",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/eb/Manchester_City_FC_badge.svg/960px-Manchester_City_FC_badge.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1
+    },
+    "second": {
+      "name": "Nottingham Forest",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e5/Nottingham_Forest_F.C._logo.svg/960px-Nottingham_Forest_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2
+    },
+    "topic": "Títulos de UEFA Champions League",
+    "unit": "Champions League",
+    "question": "¿El Nottingham Forest ganó más o menos Champions League que el Manchester City?",
+    "source": "https://www.uefa.com/uefachampionsleague/history/winners/",
+    "secondSource": "https://www.uefa.com/uefachampionsleague/history/winners/",
+    "asOf": "2026-05-30"
+  },
+  {
+    "id": "science-bones-baby-adult",
+    "first": {
+      "name": "Ser humano recién nacido",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/The_newborn_baby_in_men.jpg/960px-The_newborn_baby_in_men.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 270
+    },
+    "second": {
+      "name": "Ser humano adulto",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/1/14/Human-Skeleton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 206
+    },
+    "topic": "Cantidad de huesos en el cuerpo",
+    "unit": "huesos",
+    "question": "¿Un ser humano adulto tiene más o menos huesos que un recién nacido?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "nba-rings-magic-johnson-lebron-james",
+    "first": {
+      "name": "LeBron James",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/960px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 4
+    },
+    "second": {
+      "name": "Magic Johnson",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg/960px-Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 5
+    },
+    "topic": "Anillos de campeonato de la NBA",
+    "unit": "anillos de NBA",
+    "question": "¿Magic Johnson ganó más o menos anillos de la NBA que LeBron James?",
+    "source": "https://www.nba.com/news/history-nba-champions",
+    "secondSource": "https://www.nba.com/news/history-nba-champions",
+    "asOf": "2026"
+  },
+  {
+    "id": "pokemon-weight-pikachu-eevee",
+    "first": {
+      "name": "Pikachu",
+      "imageKey": "pikachu",
+      "value": 6
+    },
+    "second": {
+      "name": "Eevee",
+      "imageKey": "eevee",
+      "value": 6.5
+    },
+    "topic": "Peso según la Pokédex",
+    "unit": "kg según la Pokédex",
+    "question": "¿Eevee pesa más o menos que Pikachu?",
+    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
+    "secondSource": "https://sg.portal-pokemon.com/pokedex/0133/"
+  },
+  {
+    "id": "space-moons-jupiter-saturn",
+    "first": {
+      "name": "Júpiter",
+      "imageKey": "planet-jupiter",
+      "value": 95
+    },
+    "second": {
+      "name": "Saturno",
+      "imageKey": "planet-saturn",
+      "value": 146
+    },
+    "topic": "Lunas confirmadas",
+    "unit": "lunas confirmadas",
+    "question": "¿Saturno tiene más o menos lunas confirmadas que Júpiter?",
+    "source": "https://science.nasa.gov/solar-system/moons/",
+    "secondSource": "https://science.nasa.gov/solar-system/moons/",
+    "asOf": "2025"
+  },
+  {
+    "id": "height-statue-of-liberty-great-pyramid",
+    "first": {
+      "name": "Gran Pirámide de Guiza",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 138
+    },
+    "second": {
+      "name": "Estatua de la Libertad (con pedestal)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/960px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 93
+    },
+    "topic": "Altura actual",
+    "unit": "metros de altura",
+    "question": "¿La Estatua de la Libertad mide más o menos que la Gran Pirámide de Guiza?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+    "asOf": "2025"
+  },
+  {
+    "id": "world-cup-titles-spain-england",
+    "first": {
+      "name": "Inglaterra",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/Flag_of_England.svg/960px-Flag_of_England.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1
+    },
+    "second": {
+      "name": "España",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2
+    },
+    "topic": "Copas Mundiales masculinas ganadas",
+    "unit": "Mundiales ganados",
+    "question": "¿España ganó más o menos Copas Mundiales masculinas que Inglaterra?",
+    "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies",
+    "secondSource": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies",
+    "asOf": "2026-07-19"
+  },
+  {
+    "id": "box-office-top-gun-maverick-frozen-2",
+    "first": {
+      "name": "Top Gun: Maverick",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/1/13/Top_Gun_Maverick_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1503260455
+    },
+    "second": {
+      "name": "Frozen II",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/8/89/Frozen_II_%282019_animated_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1450026933
+    },
+    "topic": "Recaudación mundial en taquilla",
+    "unit": "dólares en taquilla",
+    "question": "¿«Frozen II» recaudó más o menos en taquilla mundial que «Top Gun: Maverick»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "animal-gestation-giraffe-horse",
+    "first": {
+      "name": "Jirafa",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Giraffe_Mikumi_National_Park.jpg/960px-Giraffe_Mikumi_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 450
+    },
+    "second": {
+      "name": "Caballo",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nokota_Horses_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 340
+    },
+    "topic": "Periodo de gestación",
+    "unit": "días de gestación",
+    "question": "¿La gestación de un caballo dura más o menos días que la de una jirafa?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "languages-native-spanish-english",
+    "first": {
+      "name": "Inglés",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/960px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 390000000
+    },
+    "second": {
+      "name": "Español",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 485000000
+    },
+    "topic": "Hablantes nativos en el mundo",
+    "unit": "hablantes nativos",
+    "question": "¿El español tiene más o menos hablantes nativos en el mundo que el inglés?",
+    "source": "https://www.ethnologue.com/",
+    "secondSource": "https://www.ethnologue.com/",
+    "asOf": "2025"
+  },
+  {
+    "id": "console-sales-ps2-nintendo-switch",
+    "first": {
+      "name": "PlayStation 2",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sony_PlayStation_2.png/960px-Sony_PlayStation_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 160000000
+    },
+    "second": {
+      "name": "Nintendo Switch",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo_Switch_logo.svg/960px-Nintendo_Switch_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 157200000
+    },
+    "topic": "Unidades vendidas de consolas",
+    "unit": "consolas vendidas",
+    "question": "¿Nintendo Switch vendió más o menos consolas que PlayStation 2?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "asOf": "2026-09"
+  },
+  {
+    "id": "nba-rings-jordan-kobe",
+    "first": {
+      "name": "Michael Jordan",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 6
+    },
+    "second": {
+      "name": "Kobe Bryant",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/2/22/KBryant8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 5
+    },
+    "topic": "Anillos de campeonato de la NBA",
+    "unit": "anillos de NBA",
+    "question": "¿Kobe Bryant ganó más o menos anillos de la NBA que Michael Jordan?",
+    "source": "https://www.nba.com/news/history-nba-champions",
+    "secondSource": "https://www.nba.com/news/history-nba-champions",
+    "asOf": "2026"
+  },
+  {
+    "id": "world-cup-titles-brazil-germany",
+    "first": {
+      "name": "Brasil",
+      "imageKey": "brazil",
+      "value": 5
+    },
+    "second": {
+      "name": "Alemania",
+      "imageKey": "germany",
+      "value": 4
+    },
+    "topic": "Copas Mundiales masculinas ganadas",
+    "unit": "Mundiales ganados",
+    "question": "¿Alemania ganó más o menos Copas Mundiales masculinas que Brasil?",
+    "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies",
+    "secondSource": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies",
+    "asOf": "2026-07-19"
+  },
+  {
+    "id": "ballon-dor-cruyff-ronaldo-nazario",
+    "first": {
+      "name": "Johan Cruyff",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/960px-Johan_Cruijff_%281974%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 3
+    },
+    "second": {
+      "name": "Ronaldo Nazário",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg/960px-12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2
+    },
+    "topic": "Balones de Oro ganados",
+    "unit": "Balones de Oro",
+    "question": "¿Ronaldo Nazário ganó más o menos Balones de Oro que Johan Cruyff?",
+    "source": "https://www.francefootball.fr/ballon-d-or/",
+    "secondSource": "https://www.francefootball.fr/ballon-d-or/",
+    "asOf": "2026"
+  },
+  {
+    "id": "population-australia-tokyo",
+    "first": {
+      "name": "Australia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/960px-Flag_of_Australia_%28converted%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 27205000
+    },
+    "second": {
+      "name": "Área metropolitana de Tokio",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/960px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 37115000
+    },
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿El área metropolitana de Tokio tiene más o menos habitantes que toda Australia?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://population.un.org/wup/",
+    "asOf": "2024"
+  },
+  {
+    "id": "box-office-titanic-avatar-way-of-water",
+    "first": {
+      "name": "Avatar: El camino del agua",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/5/54/Avatar_The_Way_of_Water_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 2334484620
+    },
+    "second": {
+      "name": "Titanic",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 2257906828
+    },
+    "topic": "Recaudación mundial en taquilla",
+    "unit": "dólares en taquilla",
+    "question": "¿«Titanic» recaudó más o menos en taquilla mundial que «Avatar: El camino del agua»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "asOf": "2026-12"
   },
   {
     "id": "grammys-taylor-swift-adele",
@@ -893,1003 +1626,1028 @@
     "asOf": "2026-02-01"
   },
   {
-    "id": "grammys-taylor-swift-billie-eilish",
+    "id": "population-bolivia-belgium",
     "first": {
-      "name": "Taylor Swift",
-      "imageKey": "taylor-swift",
-      "value": 14
+      "name": "Bolivia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Flag_of_Bolivia_%28state%29.svg/960px-Flag_of_Bolivia_%28state%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 12413000
     },
     "second": {
-      "name": "Billie Eilish",
-      "imageKey": "billie-eilish",
-      "value": 10
+      "name": "Bélgica",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/960px-Flag_of_Belgium.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 11919000
+    },
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Bélgica tiene más o menos habitantes que Bolivia?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2025"
+  },
+  {
+    "id": "history-year-oxford-aztec-empire",
+    "first": {
+      "name": "Universidad de Oxford (inicio de enseñanza)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Arms_of_University_of_Oxford.svg/960px-Arms_of_University_of_Oxford.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1096
+    },
+    "second": {
+      "name": "Fundación de Tenochtitlán (Imperio azteca)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Vista_completa_de_Tenochtitl%C3%A1n.jpg/960px-Vista_completa_de_Tenochtitl%C3%A1n.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1325
+    },
+    "topic": "Año de origen o fundación",
+    "unit": "año",
+    "question": "¿Tenochtitlán se fundó en un año mayor (más reciente) o menor (más antiguo) que el inicio de Oxford?",
+    "source": "https://www.ox.ac.uk/about/organisation/history",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "game-sales-terraria-witcher-3",
+    "first": {
+      "name": "The Witcher 3: Wild Hunt",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 65000000
+    },
+    "second": {
+      "name": "Terraria",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/1/1a/Terraria_Steam_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 70000000
+    },
+    "topic": "Copias vendidas de videojuegos",
+    "unit": "copias vendidas",
+    "question": "¿Terraria vendió más o menos copias que The Witcher 3: Wild Hunt?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "asOf": "2026"
+  },
+  {
+    "id": "science-chromosomes-human-potato",
+    "first": {
+      "name": "Ser humano",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png/960px-DNA_Structure%2BKey%2BLabelled.pn_NoBB.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 46
+    },
+    "second": {
+      "name": "Planta de papa (patata)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/960px-Patates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 48
+    },
+    "topic": "Cantidad de cromosomas por célula",
+    "unit": "cromosomas",
+    "question": "¿Una papa tiene más o menos cromosomas que un ser humano?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "animal-speed-lion-ostrich",
+    "first": {
+      "name": "León",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/960px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 80
+    },
+    "second": {
+      "name": "Avestruz",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Struthio_camelus_-_Etosha_2014_%283%29.jpg/960px-Struthio_camelus_-_Etosha_2014_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 70
+    },
+    "topic": "Velocidad máxima corriendo",
+    "unit": "km/h",
+    "question": "¿Un avestruz corre más rápido o más lento que un león?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "console-sales-n64-atari-2600",
+    "first": {
+      "name": "Nintendo 64",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Nintendo_64_%28logo%29.svg/960px-Nintendo_64_%28logo%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 32930000
+    },
+    "second": {
+      "name": "Atari 2600",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Atari-2600-Wood-4Sw-Set.png/960px-Atari-2600-Wood-4Sw-Set.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 30000000
+    },
+    "topic": "Unidades vendidas de consolas",
+    "unit": "consolas vendidas",
+    "question": "¿Atari 2600 vendió más o menos consolas que Nintendo 64?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "asOf": "2026-09"
+  },
+  {
+    "id": "history-year-wikipedia-amazon",
+    "first": {
+      "name": "Lanzamiento de Wikipedia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/960px-Wikipedia-logo-v2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2001
+    },
+    "second": {
+      "name": "Fundación de Amazon",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Amazon_Tower_I_topped_out%2C_June_2015.jpg/960px-Amazon_Tower_I_topped_out%2C_June_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1994
+    },
+    "topic": "Año de origen",
+    "unit": "año",
+    "question": "¿Amazon se fundó en un año más reciente o más antiguo que Wikipedia?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "science-periodic-table-gold-mercury",
+    "first": {
+      "name": "Oro (Au)",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gold_bullion_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 79
+    },
+    "second": {
+      "name": "Mercurio (Hg)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pouring_liquid_mercury_bionerd.jpg/960px-Pouring_liquid_mercury_bionerd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 80
+    },
+    "topic": "Número atómico en la tabla periódica",
+    "unit": "protones (número atómico)",
+    "question": "¿El elemento mercurio tiene un número atómico mayor o menor que el oro?",
+    "source": "https://www.rsc.org/periodic-table/",
+    "secondSource": "https://www.rsc.org/periodic-table/"
+  },
+  {
+    "id": "grammys-kanye-west-jay-z",
+    "first": {
+      "name": "Kanye West",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/960px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 24
+    },
+    "second": {
+      "name": "Jay-Z",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 25
     },
     "topic": "Premios Grammy ganados",
     "unit": "premios Grammy",
-    "question": "¿Billie Eilish ganó más o menos premios Grammy que Taylor Swift?",
-    "source": "https://www.grammy.com/artists/taylor-swift/15450/",
-    "secondSource": "https://www.grammy.com/artists/billie-eilish/251741/",
+    "question": "¿Jay-Z ganó más o menos premios Grammy que Kanye West?",
+    "source": "https://www.grammy.com/artists/kanye-west/6900/",
+    "secondSource": "https://www.grammy.com/artists/jay-z/3399/",
     "asOf": "2026-02-01"
   },
   {
-    "id": "grammys-taylor-swift-bruno-mars",
+    "id": "population-france-thailand",
     "first": {
-      "name": "Taylor Swift",
-      "imageKey": "taylor-swift",
-      "value": 14
+      "name": "Francia",
+      "imageKey": "france",
+      "value": 68552000
     },
     "second": {
-      "name": "Bruno Mars",
-      "imageKey": "bruno-mars",
-      "value": 16
+      "name": "Tailandia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/960px-Flag_of_Thailand.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 71668000
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Bruno Mars ganó más o menos premios Grammy que Taylor Swift?",
-    "source": "https://www.grammy.com/artists/taylor-swift/15450/",
-    "secondSource": "https://www.grammy.com/artists/bruno-mars/5082/",
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Tailandia tiene más o menos habitantes que Francia?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2024"
+  },
+  {
+    "id": "calories-white-rice-boiled-potato",
+    "first": {
+      "name": "Arroz blanco cocido (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG/960px-Half_a_cup_of_rice._Brown_rice_is_the_best_choice.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 130
+    },
+    "second": {
+      "name": "Papa hervida (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/960px-Patates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 87
+    },
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de papa hervida tienen más o menos calorías que 100 g de arroz blanco cocido?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
+  },
+  {
+    "id": "history-year-samsung-ikea",
+    "first": {
+      "name": "Fundación de IKEA",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ikea_Hubhult.jpg/960px-Ikea_Hubhult.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1943
+    },
+    "second": {
+      "name": "Fundación de Samsung",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/960px-Samsung_headquarters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1938
+    },
+    "topic": "Año de fundación",
+    "unit": "año",
+    "question": "¿Samsung se fundó en un año más reciente o más antiguo que IKEA?",
+    "source": "https://about.ikea.com/",
+    "secondSource": "https://www.samsung.com/us/about-us/our-business/"
+  },
+  {
+    "id": "history-year-spotify-iphone",
+    "first": {
+      "name": "Lanzamiento del primer iPhone",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IPhone_1st_Gen.svg/960px-IPhone_1st_Gen.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2007
+    },
+    "second": {
+      "name": "Lanzamiento público de Spotify",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/960px-Spotify_HK_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2008
+    },
+    "topic": "Año de lanzamiento",
+    "unit": "año",
+    "question": "¿Spotify se lanzó al público en un año más reciente o más antiguo que el primer iPhone?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://newsroom.spotify.com/"
+  },
+  {
+    "id": "space-day-length-earth-mars",
+    "first": {
+      "name": "Tierra",
+      "imageKey": "planet-earth",
+      "value": 24.0
+    },
+    "second": {
+      "name": "Marte",
+      "imageKey": "planet-mars",
+      "value": 24.6
+    },
+    "topic": "Duración de un día solar",
+    "unit": "horas por día",
+    "question": "¿Un día en Marte dura más o menos horas que un día en la Tierra?",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "secondSource": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "asOf": "2025"
+  },
+  {
+    "id": "ucl-titles-milan-barcelona",
+    "first": {
+      "name": "AC Milan",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/960px-Logo_of_AC_Milan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 7
+    },
+    "second": {
+      "name": "FC Barcelona",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 5
+    },
+    "topic": "Títulos de UEFA Champions League",
+    "unit": "Champions League",
+    "question": "¿El FC Barcelona ganó más o menos Champions League que el AC Milan?",
+    "source": "https://www.uefa.com/uefachampionsleague/history/winners/",
+    "secondSource": "https://www.uefa.com/uefachampionsleague/history/winners/",
+    "asOf": "2026-05-30"
+  },
+  {
+    "id": "history-year-lego-disney",
+    "first": {
+      "name": "Fundación de The Walt Disney Company",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Walt_Disney_company_logo.svg/960px-The_Walt_Disney_company_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1923
+    },
+    "second": {
+      "name": "Fundación de LEGO",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/960px-LEGO_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1932
+    },
+    "topic": "Año de fundación",
+    "unit": "año",
+    "question": "¿LEGO se fundó en un año más reciente o más antiguo que Disney?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history"
+  },
+  {
+    "id": "animal-weight-giraffe-american-bison",
+    "first": {
+      "name": "Jirafa adulta",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Giraffe_Mikumi_National_Park.jpg/960px-Giraffe_Mikumi_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1200
+    },
+    "second": {
+      "name": "Bisonte americano",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/American_bison_k5680-1.jpg/960px-American_bison_k5680-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 900
+    },
+    "topic": "Peso promedio adulto",
+    "unit": "kg promedio",
+    "question": "¿Un bisonte americano pesa más o menos que una jirafa adulta?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
+  },
+  {
+    "id": "console-sales-ps1-wii",
+    "first": {
+      "name": "PlayStation (PS1)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Playstation_logo_colour.svg/960px-Playstation_logo_colour.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 102490000
+    },
+    "second": {
+      "name": "Nintendo Wii",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wii-Console.png/960px-Wii-Console.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 101630000
+    },
+    "topic": "Unidades vendidas de consolas",
+    "unit": "consolas vendidas",
+    "question": "¿Nintendo Wii vendió más o menos consolas que la primera PlayStation?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "asOf": "2026-09"
+  },
+  {
+    "id": "elevation-mount-fuji-mont-blanc",
+    "first": {
+      "name": "Monte Fuji",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 3776
+    },
+    "second": {
+      "name": "Mont Blanc",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mont_Blanc_Aiguille.jpg/960px-Mont_Blanc_Aiguille.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 4806
+    },
+    "topic": "Altitud de montañas",
+    "unit": "metros sobre el nivel del mar",
+    "question": "¿El Mont Blanc es más alto o más bajo que el Monte Fuji?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "grand-slams-agassi-alcaraz",
+    "first": {
+      "name": "Andre Agassi",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/9/93/Andre_Agassi_%282011%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 8
+    },
+    "second": {
+      "name": "Carlos Alcaraz",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 7
+    },
+    "topic": "Títulos de Grand Slam individuales",
+    "unit": "Grand Slams",
+    "question": "¿Carlos Alcaraz ganó más o menos Grand Slams individuales que Andre Agassi?",
+    "source": "https://www.atptour.com/es/news/grand-slams-tournaments-records-stats",
+    "secondSource": "https://www.atptour.com/es/news/grand-slams-tournaments-records-stats",
+    "asOf": "2026-09"
+  },
+  {
+    "id": "youtube-ur-cristiano-fede-vigevani",
+    "first": {
+      "name": "UR · Cristiano",
+      "imageKey": "cristiano-ronaldo",
+      "value": 83900000
+    },
+    "second": {
+      "name": "Fede Vigevani",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Fede_Vigevani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 85000000
+    },
+    "topic": "Suscriptores en YouTube",
+    "unit": "suscriptores en YouTube",
+    "question": "¿Fede Vigevani tiene más o menos suscriptores en YouTube que UR · Cristiano?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "instagram-cristiano-ronaldo-lionel-messi",
+    "first": {
+      "name": "Cristiano Ronaldo",
+      "imageKey": "cristiano-ronaldo",
+      "value": 681000000
+    },
+    "second": {
+      "name": "Lionel Messi",
+      "imageKey": "lionel-messi",
+      "value": 515000000
+    },
+    "topic": "Seguidores en Instagram",
+    "unit": "seguidores en Instagram",
+    "question": "¿Lionel Messi tiene más o menos seguidores en Instagram que Cristiano Ronaldo?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-followed_Instagram_accounts",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-followed_Instagram_accounts",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "f1-titles-verstappen-senna",
+    "first": {
+      "name": "Max Verstappen",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/960px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 4
+    },
+    "second": {
+      "name": "Ayrton Senna",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ayrton_Senna_Pesawat_RC_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 3
+    },
+    "topic": "Campeonatos Mundiales de Fórmula 1",
+    "unit": "títulos de F1",
+    "question": "¿Ayrton Senna ganó más o menos títulos de Fórmula 1 que Max Verstappen?",
+    "source": "https://racemate.io/records/most-f1-world-championships/",
+    "secondSource": "https://racemate.io/records/most-f1-world-championships/",
+    "asOf": "2026"
+  },
+  {
+    "id": "box-office-black-panther-deadpool-wolverine",
+    "first": {
+      "name": "Black Panther",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1347280838
+    },
+    "second": {
+      "name": "Deadpool y Wolverine",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1338073645
+    },
+    "topic": "Recaudación mundial en taquilla",
+    "unit": "dólares en taquilla",
+    "question": "¿«Deadpool y Wolverine» recaudó más o menos en taquilla que «Black Panther»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "asOf": "2026-12"
+  },
+  {
+    "id": "population-japan-mexico",
+    "first": {
+      "name": "Japón",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Flag_of_Japan.svg/960px-Flag_of_Japan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 123753000
+    },
+    "second": {
+      "name": "México",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/960px-Flag_of_Mexico.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 130861000
+    },
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿México tiene más o menos habitantes que Japón?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2024"
+  },
+  {
+    "id": "switch-sales-mario-wonder-switch-sports",
+    "first": {
+      "name": "Super Mario Bros. Wonder",
+      "imageKey": "mario-wonder",
+      "value": 16030000
+    },
+    "second": {
+      "name": "Nintendo Switch Sports",
+      "imageKey": "switch-sports",
+      "value": 16270000
+    },
+    "topic": "Copias vendidas en Nintendo Switch",
+    "unit": "copias vendidas",
+    "question": "¿Nintendo Switch Sports vendió más o menos copias en Nintendo Switch que Super Mario Bros. Wonder?",
+    "source": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
+    "secondSource": "https://www.nintendo.co.jp/ir/pdf/2025/250508_4e.pdf",
+    "asOf": "2025-03-31"
+  },
+  {
+    "id": "history-year-netflix-google",
+    "first": {
+      "name": "Fundación de Google",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1998
+    },
+    "second": {
+      "name": "Fundación de Netflix",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/3/3c/Netflix_UI_for_Web.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1997
+    },
+    "topic": "Año de fundación",
+    "unit": "año",
+    "question": "¿Netflix se fundó en un año más reciente o más antiguo que Google?",
+    "source": "https://about.google/",
+    "secondSource": "https://about.netflix.com/"
+  },
+  {
+    "id": "grammys-beatles-rolling-stones",
+    "first": {
+      "name": "The Beatles",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg/960px-The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 7
+    },
+    "second": {
+      "name": "The Rolling Stones",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/RStonesHydePark030722_%28125_of_125%29_%2852194125170%29_%28cropped%29.jpg/960px-RStonesHydePark030722_%28125_of_125%29_%2852194125170%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 4
+    },
+    "topic": "Premios Grammy competitivos ganados",
+    "unit": "premios Grammy competitivos",
+    "question": "¿The Rolling Stones ganaron más o menos premios Grammy competitivos que The Beatles?",
+    "source": "https://www.grammy.com/artists/beatles/16293/",
+    "secondSource": "https://www.grammy.com/artists/rolling-stones/6068/",
     "asOf": "2026-02-01"
   },
   {
-    "id": "grammys-adele-billie-eilish",
+    "id": "oscar-wins-oppenheimer-poor-things",
     "first": {
-      "name": "Adele",
-      "imageKey": "adele",
-      "value": 16
+      "name": "Oppenheimer",
+      "imageKey": "oppenheimer",
+      "value": 7
     },
     "second": {
-      "name": "Billie Eilish",
-      "imageKey": "billie-eilish",
-      "value": 10
+      "name": "Pobres criaturas",
+      "imageKey": "poor-things",
+      "value": 4
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Billie Eilish ganó más o menos premios Grammy que Adele?",
-    "source": "https://www.grammy.com/artists/adele/528/",
-    "secondSource": "https://www.grammy.com/artists/billie-eilish/251741/",
-    "asOf": "2026-02-01"
+    "topic": "Premios Óscar ganados en 2024",
+    "unit": "premios Óscar en 2024",
+    "question": "¿«Pobres criaturas» ganó más o menos premios Óscar que «Oppenheimer»?",
+    "source": "https://www.oscars.org/oscars/ceremonies/2024",
+    "secondSource": "https://www.oscars.org/oscars/ceremonies/2024",
+    "asOf": "2024"
   },
   {
-    "id": "grammys-adele-bruno-mars",
+    "id": "population-canada-poland",
     "first": {
-      "name": "Adele",
-      "imageKey": "adele",
-      "value": 16
+      "name": "Canadá",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/960px-Flag_of_Canada_%28Pantone%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 41289000
     },
     "second": {
-      "name": "Bruno Mars",
-      "imageKey": "bruno-mars",
-      "value": 16
+      "name": "Polonia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/960px-Flag_of_Poland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 36559000
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Bruno Mars ganó más o menos premios Grammy que Adele?",
-    "source": "https://www.grammy.com/artists/adele/528/",
-    "secondSource": "https://www.grammy.com/artists/bruno-mars/5082/",
-    "asOf": "2026-02-01"
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Polonia tiene más o menos habitantes que Canadá?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2024"
   },
   {
-    "id": "grammys-billie-eilish-bruno-mars",
+    "id": "youtube-pewdiepie-alejo-igoa",
     "first": {
-      "name": "Billie Eilish",
-      "imageKey": "billie-eilish",
-      "value": 10
+      "name": "PewDiePie",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pewdiepie_head_shot_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 109000000
     },
     "second": {
-      "name": "Bruno Mars",
-      "imageKey": "bruno-mars",
-      "value": 16
+      "name": "Alejo Igoa",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Alejo_Igoa_2024_Retrato.jpg/960px-Alejo_Igoa_2024_Retrato.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 127000000
     },
-    "topic": "Premios Grammy ganados",
-    "unit": "premios Grammy",
-    "question": "¿Bruno Mars ganó más o menos premios Grammy que Billie Eilish?",
-    "source": "https://www.grammy.com/artists/billie-eilish/251741/",
-    "secondSource": "https://www.grammy.com/artists/bruno-mars/5082/",
-    "asOf": "2026-02-01"
+    "topic": "Suscriptores en YouTube",
+    "unit": "suscriptores en YouTube",
+    "question": "¿Alejo Igoa tiene más o menos suscriptores en YouTube que PewDiePie?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "asOf": "2026-12"
   },
   {
-    "id": "pokemon-weight-pikachu-charizard",
+    "id": "game-sales-rdr2-wii-sports",
     "first": {
-      "name": "Pikachu",
-      "imageKey": "pikachu",
-      "value": 6
+      "name": "Wii Sports",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/5/54/Wii_Sports_Sleeve_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 82900000
     },
     "second": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 90.5
+      "name": "Red Dead Redemption 2",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 89000000
     },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Charizard pesa más o menos que Pikachu?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0006/"
+    "topic": "Copias vendidas de videojuegos",
+    "unit": "copias vendidas",
+    "question": "¿Red Dead Redemption 2 vendió más o menos copias que Wii Sports?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "asOf": "2026"
   },
   {
-    "id": "pokemon-weight-pikachu-gengar",
+    "id": "animal-speed-grizzly-bear-usain-bolt",
     "first": {
-      "name": "Pikachu",
-      "imageKey": "pikachu",
-      "value": 6
+      "name": "Usain Bolt (récord mundial)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 44.7
     },
     "second": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 40.5
+      "name": "Oso pardo",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/GrizzlyBearJeanBeaufort.jpg/960px-GrizzlyBearJeanBeaufort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 56
     },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Gengar pesa más o menos que Pikachu?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0094/"
+    "topic": "Velocidad máxima corriendo",
+    "unit": "km/h",
+    "question": "¿Un oso pardo corre más rápido o más lento que Usain Bolt en su pico?",
+    "source": "https://worldathletics.org/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
   },
   {
-    "id": "pokemon-weight-pikachu-dragonite",
+    "id": "ucl-titles-ajax-man-united",
     "first": {
-      "name": "Pikachu",
-      "imageKey": "pikachu",
-      "value": 6
+      "name": "Manchester United",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/960px-Manchester_United_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 3
     },
     "second": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 210
+      "name": "Ajax",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png/960px-Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 4
     },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Dragonite pesa más o menos que Pikachu?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0149/"
+    "topic": "Títulos de UEFA Champions League",
+    "unit": "Champions League",
+    "question": "¿El Ajax ganó más o menos Champions League que el Manchester United?",
+    "source": "https://www.uefa.com/uefachampionsleague/history/winners/",
+    "secondSource": "https://www.uefa.com/uefachampionsleague/history/winners/",
+    "asOf": "2026-05-30"
   },
   {
-    "id": "pokemon-weight-pikachu-snorlax",
+    "id": "vitamin-c-orange-red-bell-pepper",
     "first": {
-      "name": "Pikachu",
-      "imageKey": "pikachu",
-      "value": 6
+      "name": "Naranja cruda (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/960px-Oranges_-_whole-halved-segment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 53
     },
     "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 460
+      "name": "Pimiento rojo crudo (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Green-Yellow-Red-Pepper-2009.jpg/960px-Green-Yellow-Red-Pepper-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 128
     },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Snorlax pesa más o menos que Pikachu?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
-  },
-  {
-    "id": "pokemon-weight-pikachu-eevee",
-    "first": {
-      "name": "Pikachu",
-      "imageKey": "pikachu",
-      "value": 6
-    },
-    "second": {
-      "name": "Eevee",
-      "imageKey": "eevee",
-      "value": 6.5
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Eevee pesa más o menos que Pikachu?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0133/"
-  },
-  {
-    "id": "pokemon-weight-pikachu-mewtwo",
-    "first": {
-      "name": "Pikachu",
-      "imageKey": "pikachu",
-      "value": 6
-    },
-    "second": {
-      "name": "Mewtwo",
-      "imageKey": "mewtwo",
-      "value": 122
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Mewtwo pesa más o menos que Pikachu?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0025/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
-  },
-  {
-    "id": "pokemon-weight-charizard-gengar",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 90.5
-    },
-    "second": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 40.5
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Gengar pesa más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0094/"
-  },
-  {
-    "id": "pokemon-weight-charizard-dragonite",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 90.5
-    },
-    "second": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 210
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Dragonite pesa más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0149/"
-  },
-  {
-    "id": "pokemon-weight-charizard-snorlax",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 90.5
-    },
-    "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 460
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Snorlax pesa más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
-  },
-  {
-    "id": "pokemon-weight-charizard-eevee",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 90.5
-    },
-    "second": {
-      "name": "Eevee",
-      "imageKey": "eevee",
-      "value": 6.5
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Eevee pesa más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0133/"
-  },
-  {
-    "id": "pokemon-weight-charizard-mewtwo",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 90.5
-    },
-    "second": {
-      "name": "Mewtwo",
-      "imageKey": "mewtwo",
-      "value": 122
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Mewtwo pesa más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
-  },
-  {
-    "id": "pokemon-weight-gengar-dragonite",
-    "first": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 40.5
-    },
-    "second": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 210
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Dragonite pesa más o menos que Gengar?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0094/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0149/"
-  },
-  {
-    "id": "pokemon-weight-gengar-snorlax",
-    "first": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 40.5
-    },
-    "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 460
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Snorlax pesa más o menos que Gengar?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0094/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
-  },
-  {
-    "id": "pokemon-weight-gengar-eevee",
-    "first": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 40.5
-    },
-    "second": {
-      "name": "Eevee",
-      "imageKey": "eevee",
-      "value": 6.5
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Eevee pesa más o menos que Gengar?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0094/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0133/"
-  },
-  {
-    "id": "pokemon-weight-gengar-mewtwo",
-    "first": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 40.5
-    },
-    "second": {
-      "name": "Mewtwo",
-      "imageKey": "mewtwo",
-      "value": 122
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Mewtwo pesa más o menos que Gengar?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0094/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
-  },
-  {
-    "id": "pokemon-weight-dragonite-snorlax",
-    "first": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 210
-    },
-    "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 460
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Snorlax pesa más o menos que Dragonite?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0149/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
-  },
-  {
-    "id": "pokemon-weight-dragonite-eevee",
-    "first": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 210
-    },
-    "second": {
-      "name": "Eevee",
-      "imageKey": "eevee",
-      "value": 6.5
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Eevee pesa más o menos que Dragonite?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0149/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0133/"
-  },
-  {
-    "id": "pokemon-weight-dragonite-mewtwo",
-    "first": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 210
-    },
-    "second": {
-      "name": "Mewtwo",
-      "imageKey": "mewtwo",
-      "value": 122
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Mewtwo pesa más o menos que Dragonite?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0149/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
-  },
-  {
-    "id": "pokemon-weight-snorlax-eevee",
-    "first": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 460
-    },
-    "second": {
-      "name": "Eevee",
-      "imageKey": "eevee",
-      "value": 6.5
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Eevee pesa más o menos que Snorlax?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0143/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0133/"
-  },
-  {
-    "id": "pokemon-weight-snorlax-mewtwo",
-    "first": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 460
-    },
-    "second": {
-      "name": "Mewtwo",
-      "imageKey": "mewtwo",
-      "value": 122
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Mewtwo pesa más o menos que Snorlax?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0143/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
-  },
-  {
-    "id": "pokemon-weight-eevee-mewtwo",
-    "first": {
-      "name": "Eevee",
-      "imageKey": "eevee",
-      "value": 6.5
-    },
-    "second": {
-      "name": "Mewtwo",
-      "imageKey": "mewtwo",
-      "value": 122
-    },
-    "topic": "Peso según la Pokédex",
-    "unit": "kg según la Pokédex",
-    "question": "¿Mewtwo pesa más o menos que Eevee?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0133/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0150/"
-  },
-  {
-    "id": "pokemon-height-charizard-gengar",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 170
-    },
-    "second": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 150
-    },
-    "topic": "Altura según la Pokédex",
-    "unit": "cm según la Pokédex",
-    "question": "¿Gengar mide más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0094/"
-  },
-  {
-    "id": "pokemon-height-charizard-dragonite",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 170
-    },
-    "second": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 220
-    },
-    "topic": "Altura según la Pokédex",
-    "unit": "cm según la Pokédex",
-    "question": "¿Dragonite mide más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0149/"
-  },
-  {
-    "id": "pokemon-height-charizard-snorlax",
-    "first": {
-      "name": "Charizard",
-      "imageKey": "charizard",
-      "value": 170
-    },
-    "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 210
-    },
-    "topic": "Altura según la Pokédex",
-    "unit": "cm según la Pokédex",
-    "question": "¿Snorlax mide más o menos que Charizard?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0006/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
-  },
-  {
-    "id": "pokemon-height-gengar-dragonite",
-    "first": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 150
-    },
-    "second": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 220
-    },
-    "topic": "Altura según la Pokédex",
-    "unit": "cm según la Pokédex",
-    "question": "¿Dragonite mide más o menos que Gengar?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0094/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0149/"
-  },
-  {
-    "id": "pokemon-height-gengar-snorlax",
-    "first": {
-      "name": "Gengar",
-      "imageKey": "gengar",
-      "value": 150
-    },
-    "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 210
-    },
-    "topic": "Altura según la Pokédex",
-    "unit": "cm según la Pokédex",
-    "question": "¿Snorlax mide más o menos que Gengar?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0094/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
-  },
-  {
-    "id": "pokemon-height-dragonite-snorlax",
-    "first": {
-      "name": "Dragonite",
-      "imageKey": "dragonite",
-      "value": 220
-    },
-    "second": {
-      "name": "Snorlax",
-      "imageKey": "snorlax",
-      "value": 210
-    },
-    "topic": "Altura según la Pokédex",
-    "unit": "cm según la Pokédex",
-    "question": "¿Snorlax mide más o menos que Dragonite?",
-    "source": "https://sg.portal-pokemon.com/pokedex/0149/",
-    "secondSource": "https://sg.portal-pokemon.com/pokedex/0143/"
+    "topic": "Vitamina C por cada 100 gramos",
+    "unit": "mg de vitamina C",
+    "question": "¿100 g de pimiento rojo tienen más o menos vitamina C que 100 g de naranja?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
   },
   {
     "id": "planet-diameter-planet-mercury-planet-mars",
     "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Marte",
-      "imageKey": "planet-mars",
-      "value": 6792
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Marte tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mercury-planet-venus",
-    "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Venus tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mercury-planet-earth",
-    "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Tierra tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mercury-planet-neptune",
-    "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Neptuno",
-      "imageKey": "planet-neptune",
-      "value": 49528
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Neptuno tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mercury-planet-uranus",
-    "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Urano",
-      "imageKey": "planet-uranus",
-      "value": 51118
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Urano tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mercury-planet-saturn",
-    "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mercury-planet-jupiter",
-    "first": {
-      "name": "Mercurio",
-      "imageKey": "planet-mercury",
-      "value": 4880
-    },
-    "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Mercurio?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-mars-planet-venus",
-    "first": {
       "name": "Marte",
       "imageKey": "planet-mars",
       "value": 6792
     },
     "second": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
+      "name": "Mercurio",
+      "imageKey": "planet-mercury",
+      "value": 4880
     },
     "topic": "Diámetro ecuatorial de los planetas",
     "unit": "km de diámetro ecuatorial",
-    "question": "¿Venus tiene un diámetro ecuatorial mayor o menor que Marte?",
+    "question": "¿Mercurio tiene un diámetro ecuatorial mayor o menor que Marte?",
     "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
     "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
     "asOf": "2025-04-22"
   },
   {
-    "id": "planet-diameter-planet-mars-planet-earth",
+    "id": "height-leaning-tower-pisa-arc-de-triomphe",
+    "first": {
+      "name": "Torre de Pisa",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/960px-Italy_-_Pisa_-_Leaning_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 56
+    },
+    "second": {
+      "name": "Arco del Triunfo de París",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 50
+    },
+    "topic": "Altura",
+    "unit": "metros de altura",
+    "question": "¿El Arco del Triunfo de París mide más o menos que la Torre de Pisa?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
+  },
+  {
+    "id": "grammys-queen-coldplay",
+    "first": {
+      "name": "Coldplay",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ColdplayWembley120925_%28cropped%29.jpg/960px-ColdplayWembley120925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 7
+    },
+    "second": {
+      "name": "Queen",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/960px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 0
+    },
+    "topic": "Premios Grammy competitivos ganados",
+    "unit": "premios Grammy competitivos",
+    "question": "¿Queen ganó más o menos premios Grammy competitivos que Coldplay?",
+    "source": "https://www.grammy.com/artists/coldplay/1250/",
+    "secondSource": "https://www.grammy.com/artists/queen/5636/",
+    "asOf": "2026-02-01"
+  },
+  {
+    "id": "grammys-beyonce-stevie-wonder",
+    "first": {
+      "name": "Beyoncé",
+      "imageKey": "beyonce",
+      "value": 35
+    },
+    "second": {
+      "name": "Stevie Wonder",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/SWonderBSTHyde060719-72_%28cropped%29.jpg/960px-SWonderBSTHyde060719-72_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 25
+    },
+    "topic": "Premios Grammy ganados",
+    "unit": "premios Grammy",
+    "question": "¿Stevie Wonder ganó más o menos premios Grammy que Beyoncé?",
+    "source": "https://www.grammy.com/artists/beyonce-knowles/12474/",
+    "secondSource": "https://www.grammy.com/artists/stevie-wonder/8375/",
+    "asOf": "2026-02-01"
+  },
+  {
+    "id": "science-melting-point-gold-silver",
+    "first": {
+      "name": "Oro",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gold_bullion_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 1064
+    },
+    "second": {
+      "name": "Plata",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Silver_crystal.jpg/960px-Silver_crystal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 962
+    },
+    "topic": "Punto de fusión de metales",
+    "unit": "°C",
+    "question": "¿La plata se funde a una temperatura mayor o menor que el oro?",
+    "source": "https://www.rsc.org/periodic-table/",
+    "secondSource": "https://www.rsc.org/periodic-table/"
+  },
+  {
+    "id": "science-gravity-mars-mercury",
     "first": {
       "name": "Marte",
       "imageKey": "planet-mars",
-      "value": 6792
+      "value": 3.71
     },
     "second": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
+      "name": "Mercurio",
+      "imageKey": "planet-mercury",
+      "value": 3.7
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Tierra tiene un diámetro ecuatorial mayor o menor que Marte?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Gravedad superficial",
+    "unit": "m/s²",
+    "question": "¿Mercurio tiene más o menos gravedad superficial que Marte?",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "secondSource": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "asOf": "2025"
   },
   {
-    "id": "planet-diameter-planet-mars-planet-neptune",
+    "id": "console-sales-ps3-xbox-360",
     "first": {
-      "name": "Marte",
-      "imageKey": "planet-mars",
-      "value": 6792
+      "name": "Xbox 360",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Xbox-360-S-and-E.png/960px-Xbox-360-S-and-E.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 84000000
     },
     "second": {
-      "name": "Neptuno",
-      "imageKey": "planet-neptune",
-      "value": 49528
+      "name": "PlayStation 3",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/PS3_consoles_montage_HQ.png/960px-PS3_consoles_montage_HQ.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 87400000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Neptuno tiene un diámetro ecuatorial mayor o menor que Marte?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Unidades vendidas de consolas",
+    "unit": "consolas vendidas",
+    "question": "¿PlayStation 3 vendió más o menos consolas que Xbox 360?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "asOf": "2026-09"
   },
   {
-    "id": "planet-diameter-planet-mars-planet-uranus",
+    "id": "population-russia-bangladesh",
     "first": {
-      "name": "Marte",
-      "imageKey": "planet-mars",
-      "value": 6792
+      "name": "Rusia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/960px-Flag_of_Russia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 143800000
     },
     "second": {
-      "name": "Urano",
-      "imageKey": "planet-uranus",
-      "value": 51118
+      "name": "Bangladés",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/960px-Flag_of_Bangladesh.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 175687000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Urano tiene un diámetro ecuatorial mayor o menor que Marte?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Bangladés tiene más o menos habitantes que Rusia?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2025"
   },
   {
-    "id": "planet-diameter-planet-mars-planet-saturn",
+    "id": "calories-peanut-butter-nutella",
     "first": {
-      "name": "Marte",
-      "imageKey": "planet-mars",
-      "value": 6792
+      "name": "Crema de avellanas y cacao (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg/960px-Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 539
     },
     "second": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
+      "name": "Mantequilla de maní (100 g)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg/960px-2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 588
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Marte?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Calorías por cada 100 gramos",
+    "unit": "kcal por 100 g",
+    "question": "¿100 g de mantequilla de maní tienen más o menos calorías que 100 g de crema de avellanas?",
+    "source": "https://fdc.nal.usda.gov/",
+    "secondSource": "https://fdc.nal.usda.gov/"
   },
   {
-    "id": "planet-diameter-planet-mars-planet-jupiter",
+    "id": "area-bolivia-spain",
     "first": {
-      "name": "Marte",
-      "imageKey": "planet-mars",
-      "value": 6792
+      "name": "España",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 505990
     },
     "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
+      "name": "Bolivia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Flag_of_Bolivia_%28state%29.svg/960px-Flag_of_Bolivia_%28state%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1098581
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Marte?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Superficie territorial",
+    "unit": "km²",
+    "question": "¿Bolivia tiene más o menos superficie territorial que España?",
+    "source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+    "secondSource": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+    "asOf": "2024"
   },
   {
-    "id": "planet-diameter-planet-venus-planet-earth",
+    "id": "population-spain-colombia",
     "first": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
+      "name": "España",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 48807000
     },
     "second": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
+      "name": "Colombia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/960px-Flag_of_Colombia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 52886000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Tierra tiene un diámetro ecuatorial mayor o menor que Venus?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Colombia tiene más o menos habitantes que España?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2024"
   },
   {
-    "id": "planet-diameter-planet-venus-planet-neptune",
+    "id": "science-teeth-human-dog",
     "first": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
+      "name": "Ser humano adulto",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/06-10-06smile.jpg/960px-06-10-06smile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 32
     },
     "second": {
-      "name": "Neptuno",
-      "imageKey": "planet-neptune",
-      "value": 49528
+      "name": "Perro adulto",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lengthy_body_Kanni.jpg/960px-Lengthy_body_Kanni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 42
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Neptuno tiene un diámetro ecuatorial mayor o menor que Venus?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Cantidad de dientes adultos",
+    "unit": "dientes",
+    "question": "¿Un perro adulto tiene más o menos dientes que un ser humano adulto?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "planet-diameter-planet-venus-planet-uranus",
+    "id": "box-office-avatar-avengers-endgame",
     "first": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
+      "name": "Avatar",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 2923710708
     },
     "second": {
-      "name": "Urano",
-      "imageKey": "planet-uranus",
-      "value": 51118
+      "name": "Avengers: Endgame",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 2942779953
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Urano tiene un diámetro ecuatorial mayor o menor que Venus?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Recaudación mundial en taquilla",
+    "unit": "dólares en taquilla",
+    "question": "¿«Avengers: Endgame» recaudó más o menos en taquilla mundial que «Avatar»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "asOf": "2026-12"
   },
   {
-    "id": "planet-diameter-planet-venus-planet-saturn",
+    "id": "population-south-korea-argentina",
     "first": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
+      "name": "Corea del Sur",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/960px-Flag_of_South_Korea.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 51717000
     },
     "second": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
+      "name": "Argentina",
+      "imageKey": "argentina",
+      "value": 45696000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Venus?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Población",
+    "unit": "habitantes",
+    "question": "¿Argentina tiene más o menos habitantes que Corea del Sur?",
+    "source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "secondSource": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "asOf": "2024"
   },
   {
-    "id": "planet-diameter-planet-venus-planet-jupiter",
+    "id": "movie-runtime-godfather-interstellar",
     "first": {
-      "name": "Venus",
-      "imageKey": "planet-venus",
-      "value": 12104
+      "name": "El Padrino",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 175
     },
     "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
+      "name": "Interestelar",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 169
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Venus?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Duración de películas",
+    "unit": "minutos de duración",
+    "question": "¿«Interestelar» dura más o menos minutos que «El Padrino»?",
+    "source": "https://www.imdb.com/",
+    "secondSource": "https://www.imdb.com/"
   },
   {
-    "id": "planet-diameter-planet-earth-planet-neptune",
+    "id": "youtube-cocomelon-set-india",
     "first": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
+      "name": "Cocomelon",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Moonbug2ndLogo.png/960px-Moonbug2ndLogo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 204000000
     },
     "second": {
-      "name": "Neptuno",
-      "imageKey": "planet-neptune",
-      "value": 49528
+      "name": "SET India",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/d/de/Sony_TV_new.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 190000000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Neptuno tiene un diámetro ecuatorial mayor o menor que Tierra?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Suscriptores en YouTube",
+    "unit": "suscriptores en YouTube",
+    "question": "¿SET India tiene más o menos suscriptores en YouTube que Cocomelon?",
+    "source": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_most-subscribed_YouTube_channels",
+    "asOf": "2026-12"
   },
   {
-    "id": "planet-diameter-planet-earth-planet-uranus",
+    "id": "science-teeth-cat-human",
     "first": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
+      "name": "Ser humano adulto",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/06-10-06smile.jpg/960px-06-10-06smile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 32
     },
     "second": {
-      "name": "Urano",
-      "imageKey": "planet-uranus",
-      "value": 51118
+      "name": "Gato adulto",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Siam_lilacpoint.jpg/960px-Siam_lilacpoint.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 30
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Urano tiene un diámetro ecuatorial mayor o menor que Tierra?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Cantidad de dientes adultos",
+    "unit": "dientes",
+    "question": "¿Un gato adulto tiene más o menos dientes que un ser humano adulto?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "planet-diameter-planet-earth-planet-saturn",
+    "id": "game-sales-breath-of-the-wild-fallout-4",
     "first": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 35980000
     },
     "second": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
+      "name": "Fallout 4",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/7/70/Fallout_4_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 35000000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Tierra?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Copias vendidas de videojuegos",
+    "unit": "copias vendidas",
+    "question": "¿Fallout 4 vendió más o menos copias que Zelda: Breath of the Wild?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+    "asOf": "2026"
   },
   {
-    "id": "planet-diameter-planet-earth-planet-jupiter",
+    "id": "books-sales-harry-potter-1-little-prince",
     "first": {
-      "name": "Tierra",
-      "imageKey": "planet-earth",
-      "value": 12756
+      "name": "El Principito",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/0/05/Littleprince.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 140000000
     },
     "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
+      "name": "Harry Potter y la piedra filosofal",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/6/6b/Harry_Potter_and_the_Philosopher%27s_Stone_Book_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 120000000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Tierra?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Copias estimadas vendidas de libros",
+    "unit": "copias vendidas",
+    "question": "¿«Harry Potter y la piedra filosofal» vendió más o menos copias que «El Principito»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_books",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_books",
+    "asOf": "2025"
+  },
+  {
+    "id": "animal-weight-gorilla-lion",
+    "first": {
+      "name": "León macho",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/960px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 190
+    },
+    "second": {
+      "name": "Gorila de espalda plateada",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Susa_group%2C_mountain_gorilla.jpg/960px-Susa_group%2C_mountain_gorilla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 180
+    },
+    "topic": "Peso promedio adulto",
+    "unit": "kg promedio",
+    "question": "¿Un gorila de espalda plateada pesa más o menos en promedio que un león macho?",
+    "source": "https://www.nationalgeographic.com/animals/",
+    "secondSource": "https://www.nationalgeographic.com/animals/"
   },
   {
     "id": "planet-diameter-planet-neptune-planet-uranus",
@@ -1911,212 +2669,113 @@
     "asOf": "2025-04-22"
   },
   {
-    "id": "planet-diameter-planet-neptune-planet-saturn",
+    "id": "elevation-everest-k2",
     "first": {
-      "name": "Neptuno",
-      "imageKey": "planet-neptune",
-      "value": 49528
+      "name": "Monte Everest",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg/960px-Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 8849
     },
     "second": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
+      "name": "K2",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chogori.jpg/960px-Chogori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 8611
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Neptuno?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Altitud de montañas",
+    "unit": "metros sobre el nivel del mar",
+    "question": "¿El monte K2 tiene más o menos altitud que el Monte Everest?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "planet-diameter-planet-neptune-planet-jupiter",
+    "id": "books-sales-lord-of-the-rings-hobbit",
     "first": {
-      "name": "Neptuno",
-      "imageKey": "planet-neptune",
-      "value": 49528
+      "name": "El Señor de los Anillos",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/e/e9/First_Single_Volume_Edition_of_The_Lord_of_the_Rings.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 150000000
     },
     "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
+      "name": "El Hobbit",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/en/4/4a/TheHobbit_FirstEdition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 100000000
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Neptuno?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Copias estimadas vendidas de libros",
+    "unit": "copias vendidas",
+    "question": "¿«El Hobbit» vendió más o menos copias que «El Señor de los Anillos»?",
+    "source": "https://en.wikipedia.org/wiki/List_of_best-selling_books",
+    "secondSource": "https://en.wikipedia.org/wiki/List_of_best-selling_books",
+    "asOf": "2025"
   },
   {
-    "id": "planet-diameter-planet-uranus-planet-saturn",
+    "id": "elevation-sajama-denali",
     "first": {
-      "name": "Urano",
-      "imageKey": "planet-uranus",
-      "value": 51118
+      "name": "Monte Denali (Alaska)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wonder_Lake_and_Denali.jpg/960px-Wonder_Lake_and_Denali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 6190
     },
     "second": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
+      "name": "Nevado Sajama (Bolivia)",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sajama_National_Park.jpg/960px-Sajama_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 6542
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Saturno tiene un diámetro ecuatorial mayor o menor que Urano?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
+    "topic": "Altitud de montañas",
+    "unit": "metros sobre el nivel del mar",
+    "question": "¿El Nevado Sajama es más alto o más bajo que el Monte Denali?",
+    "source": "https://www.usgs.gov/",
+    "secondSource": "https://www.britannica.com/"
   },
   {
-    "id": "planet-diameter-planet-uranus-planet-jupiter",
+    "id": "area-greenland-mexico",
     "first": {
-      "name": "Urano",
-      "imageKey": "planet-uranus",
-      "value": 51118
+      "name": "Groenlandia",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_Greenland.svg/960px-Flag_of_Greenland.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 2166086
     },
     "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
+      "name": "México",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/960px-Flag_of_Mexico.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 1964375
     },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Urano?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "planet-diameter-planet-saturn-planet-jupiter",
-    "first": {
-      "name": "Saturno",
-      "imageKey": "planet-saturn",
-      "value": 120536
-    },
-    "second": {
-      "name": "Júpiter",
-      "imageKey": "planet-jupiter",
-      "value": 142984
-    },
-    "topic": "Diámetro ecuatorial de los planetas",
-    "unit": "km de diámetro ecuatorial",
-    "question": "¿Júpiter tiene un diámetro ecuatorial mayor o menor que Saturno?",
-    "source": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "secondSource": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
-    "asOf": "2025-04-22"
-  },
-  {
-    "id": "population-argentina-brazil",
-    "first": {
-      "name": "Argentina",
-      "imageKey": "argentina",
-      "value": 45696000
-    },
-    "second": {
-      "name": "Brasil",
-      "imageKey": "brazil",
-      "value": 211999000
-    },
-    "topic": "Población",
-    "unit": "habitantes",
-    "question": "¿Brasil tiene más o menos habitantes que Argentina?",
-    "source": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "secondSource": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
+    "topic": "Superficie territorial",
+    "unit": "km²",
+    "question": "¿México tiene más o menos superficie territorial que Groenlandia?",
+    "source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+    "secondSource": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
     "asOf": "2024"
   },
   {
-    "id": "population-argentina-france",
+    "id": "science-depth-mariana-trench-everest",
     "first": {
-      "name": "Argentina",
-      "imageKey": "argentina",
-      "value": 45696000
+      "name": "Altura del Monte Everest",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg/960px-Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 8849
     },
     "second": {
-      "name": "Francia",
-      "imageKey": "france",
-      "value": 68552000
+      "name": "Profundidad de la Fosa de las Marianas",
+      "imageKey": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marianatrenchmap.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "value": 10984
     },
-    "topic": "Población",
-    "unit": "habitantes",
-    "question": "¿Francia tiene más o menos habitantes que Argentina?",
-    "source": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "secondSource": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "asOf": "2024"
+    "topic": "Dimensión vertical extrema",
+    "unit": "metros",
+    "question": "¿La Fosa de las Marianas es más profunda o menos profunda que la altura del Monte Everest?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.noaa.gov/"
   },
   {
-    "id": "population-argentina-germany",
+    "id": "science-desert-area-sahara-antarctica",
     "first": {
-      "name": "Argentina",
-      "imageKey": "argentina",
-      "value": 45696000
+      "name": "Desierto del Sahara",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sahara_real_color.jpg/960px-Sahara_real_color.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 9200000
     },
     "second": {
-      "name": "Alemania",
-      "imageKey": "germany",
-      "value": 83517000
+      "name": "Desierto de la Antártida",
+      "imageKey": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Antarctica_%28orthographic_projection%29.svg/960px-Antarctica_%28orthographic_projection%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "value": 14200000
     },
-    "topic": "Población",
-    "unit": "habitantes",
-    "question": "¿Alemania tiene más o menos habitantes que Argentina?",
-    "source": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "secondSource": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "asOf": "2024"
-  },
-  {
-    "id": "population-brazil-france",
-    "first": {
-      "name": "Brasil",
-      "imageKey": "brazil",
-      "value": 211999000
-    },
-    "second": {
-      "name": "Francia",
-      "imageKey": "france",
-      "value": 68552000
-    },
-    "topic": "Población",
-    "unit": "habitantes",
-    "question": "¿Francia tiene más o menos habitantes que Brasil?",
-    "source": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "secondSource": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "asOf": "2024"
-  },
-  {
-    "id": "population-brazil-germany",
-    "first": {
-      "name": "Brasil",
-      "imageKey": "brazil",
-      "value": 211999000
-    },
-    "second": {
-      "name": "Alemania",
-      "imageKey": "germany",
-      "value": 83517000
-    },
-    "topic": "Población",
-    "unit": "habitantes",
-    "question": "¿Alemania tiene más o menos habitantes que Brasil?",
-    "source": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "secondSource": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "asOf": "2024"
-  },
-  {
-    "id": "population-france-germany",
-    "first": {
-      "name": "Francia",
-      "imageKey": "france",
-      "value": 68552000
-    },
-    "second": {
-      "name": "Alemania",
-      "imageKey": "germany",
-      "value": 83517000
-    },
-    "topic": "Población",
-    "unit": "habitantes",
-    "question": "¿Alemania tiene más o menos habitantes que Francia?",
-    "source": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "secondSource": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
-    "asOf": "2024"
+    "topic": "Superficie de desiertos",
+    "unit": "km²",
+    "question": "¿La Antártida (desierto polar) tiene más o menos superficie que el Sahara?",
+    "source": "https://www.britannica.com/",
+    "secondSource": "https://www.britannica.com/"
   }
 ]

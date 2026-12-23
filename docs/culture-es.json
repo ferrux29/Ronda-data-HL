@@ -1,1445 +1,2602 @@
 [
   {
     "kind": "general",
-    "id": "general-marte",
+    "id": "general-extra-001",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué planeta es conocido como el planeta rojo?",
-    "answer": "Marte"
+    "prompt": "¿Qué civilización levantó Machu Picchu?",
+    "answer": "Los incas"
   },
   {
     "kind": "challenge",
-    "id": "challenge-tema",
-    "eyebrow": "TEMA",
-    "prompt": "Nombrá un tema. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-001",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren dioses de la mitología griega. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-pacifico",
+    "id": "general-extra-002",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el océano más grande del mundo?",
-    "answer": "El océano Pacífico"
+    "prompt": "¿En qué país nació la imprenta de tipos móviles asociada a Gutenberg?",
+    "answer": "Alemania"
   },
   {
     "kind": "challenge",
-    "id": "challenge-animales",
-    "eyebrow": "MIGI",
-    "prompt": "Nombrá un MIGI. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-002",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren criaturas de la mitología nórdica. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-triangulo",
+    "id": "general-extra-003",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos lados tiene un triángulo?",
-    "answer": "Tres"
+    "prompt": "¿Qué imperio tuvo su capital en Tenochtitlan?",
+    "answer": "El imperio mexica"
   },
   {
     "kind": "challenge",
-    "id": "challenge-frutas",
-    "eyebrow": "FRUTAS",
-    "prompt": "Nombrá una fruta. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-003",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren héroes de leyendas antiguas. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-tokio",
+    "id": "general-extra-004",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Japón?",
-    "answer": "Tokio"
+    "prompt": "¿Qué ciudad fue sepultada por la erupción del Vesubio junto con Pompeya?",
+    "answer": "Herculano"
   },
   {
     "kind": "challenge",
-    "id": "challenge-paises",
-    "eyebrow": "PAISES",
-    "prompt": "Nombrá un país. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-004",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren dioses del antiguo Egipto. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-luna",
+    "id": "general-extra-005",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama el satélite natural de la Tierra?",
-    "answer": "La Luna"
+    "prompt": "¿Qué acuerdo de 1919 impuso condiciones de paz a Alemania tras la Primera Guerra Mundial?",
+    "answer": "El Tratado de Versalles"
   },
   {
     "kind": "challenge",
-    "id": "challenge-ciudades",
-    "eyebrow": "CIUDADES",
-    "prompt": "Nombrá una ciudad. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-005",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren seres de la mitología japonesa. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-minutos",
+    "id": "general-extra-006",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos minutos tiene una hora?",
-    "answer": "Sesenta"
+    "prompt": "¿Qué dinastía china inició la construcción del Gran Canal en gran escala?",
+    "answer": "La dinastía Sui"
   },
   {
     "kind": "challenge",
-    "id": "challenge-deportes",
-    "eyebrow": "DEPORTES",
-    "prompt": "Nombrá un deporte. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-006",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren personajes de la mitología andina. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-agua",
+    "id": "general-extra-007",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la fórmula química del agua?",
-    "answer": "H₂O"
+    "prompt": "¿Qué navegante encabezó la primera expedición que completó una vuelta al mundo?",
+    "answer": "Fernando de Magallanes, iniciada por él y completada por Juan Sebastián Elcano"
   },
   {
     "kind": "challenge",
-    "id": "challenge-instrumentos",
-    "eyebrow": "INSTRUMENTOS",
-    "prompt": "Nombrá un instrumento musical. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-007",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren criaturas de la mitología celta. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-jupiter",
+    "id": "general-extra-008",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el planeta más grande del sistema solar?",
-    "answer": "Júpiter"
+    "prompt": "¿Qué reino africano gobernó Mansa Musa?",
+    "answer": "El imperio de Malí"
   },
   {
     "kind": "challenge",
-    "id": "challenge-profesiones",
-    "eyebrow": "PROFESIONES",
-    "prompt": "Nombrá una profesión. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-008",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren dioses romanos y sus equivalentes griegos. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-fotosintesis",
+    "id": "general-extra-009",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama el proceso por el que las plantas usan la luz para producir su alimento?",
-    "answer": "Fotosíntesis"
+    "prompt": "¿Qué civilización antigua usó la escritura cuneiforme por primera vez?",
+    "answer": "La sumeria"
   },
   {
     "kind": "challenge",
-    "id": "challenge-colores",
-    "eyebrow": "COLORES",
-    "prompt": "Nombrá un color. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-009",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren personajes de la Odisea. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-hexagono",
+    "id": "general-extra-010",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos lados tiene un hexágono?",
-    "answer": "Seis"
+    "prompt": "¿Qué muro cayó en 1989 como símbolo del fin de la división de una capital europea?",
+    "answer": "El muro de Berlín"
   },
   {
     "kind": "challenge",
-    "id": "challenge-peliculas",
-    "eyebrow": "PELICULAS",
-    "prompt": "Nombrá una película. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-010",
+    "eyebrow": "MITOLOGÍA",
+    "prompt": "Nombren criaturas fantásticas con alas. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-bisiesto",
+    "id": "general-extra-011",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos días tiene un año bisiesto?",
-    "answer": "366 días"
+    "prompt": "¿Cómo se llama la dimensión paralela de Stranger Things?",
+    "answer": "El Otro Lado"
   },
   {
     "kind": "challenge",
-    "id": "challenge-comidas",
-    "eyebrow": "COMIDAS",
-    "prompt": "Nombrá una comida. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-011",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de The Last of Us, la serie. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-mercurio",
+    "id": "general-extra-012",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué planeta está más cerca del Sol?",
-    "answer": "Mercurio"
+    "prompt": "¿Qué estrecho separa la península ibérica de Marruecos?",
+    "answer": "Gibraltar"
   },
   {
     "kind": "challenge",
-    "id": "challenge-ropa",
-    "eyebrow": "ROPA",
-    "prompt": "Nombrá una prenda de vestir. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-012",
+    "eyebrow": "GEOGRAFÍA",
+    "prompt": "Nombren países que tengan costa en el mar Mediterráneo. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-ballena-azul",
+    "id": "general-extra-013",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el animal más grande que vive en la Tierra?",
-    "answer": "La ballena azul"
+    "prompt": "¿Qué país rodea por completo a Lesoto?",
+    "answer": "Sudáfrica"
   },
   {
     "kind": "challenge",
-    "id": "challenge-transporte",
-    "eyebrow": "TRANSPORTE",
-    "prompt": "Nombrá un medio de transporte. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-013",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas dirigidas por Greta Gerwig. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-corazon",
+    "id": "general-extra-014",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué órgano bombea la sangre por el cuerpo?",
-    "answer": "El corazón"
+    "prompt": "¿Qué río atraviesa Budapest?",
+    "answer": "El Danubio"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cocina",
-    "eyebrow": "COCINA",
-    "prompt": "Nombrá un objeto de cocina. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-014",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de Wednesday. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-nueve-por-nueve",
+    "id": "general-extra-015",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuánto es nueve por nueve?",
-    "answer": "81"
+    "prompt": "¿En qué país se encuentra el salar de Uyuni?",
+    "answer": "Bolivia"
   },
   {
     "kind": "challenge",
-    "id": "challenge-personajes",
-    "eyebrow": "PERSONAJES",
-    "prompt": "Nombrá un personaje de ficción. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-015",
+    "eyebrow": "GEOGRAFÍA",
+    "prompt": "Nombren países que compartan frontera con Brasil. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-capital-bolivia",
+    "id": "general-extra-016",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital constitucional de Bolivia?",
-    "answer": "Sucre"
+    "prompt": "¿Qué cantante interpreta el papel principal en la película A Star Is Born de 2018?",
+    "answer": "Lady Gaga"
   },
   {
     "kind": "challenge",
-    "id": "challenge-lugares-scz",
-    "eyebrow": "LUGARES SCZ",
-    "prompt": "Nombrá un lugar conocido de Santa Cruz de la Sierra. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-016",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren canciones de The Weeknd publicadas desde 2012. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-sede-gobierno-bolivia",
+    "id": "general-extra-017",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué ciudad está la sede del gobierno de Bolivia?",
-    "answer": "La Paz"
+    "prompt": "¿Qué grupo de K-pop lanzó la canción Dynamite?",
+    "answer": "BTS"
   },
   {
     "kind": "challenge",
-    "id": "challenge-barrios-scz",
-    "eyebrow": "BARRIOS SCZ",
-    "prompt": "Nombrá un barrio o zona de Santa Cruz. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-017",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren videojuegos lanzados desde 2012 que tengan modo multijugador. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-departamentos-bolivia",
+    "id": "general-extra-018",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos departamentos tiene Bolivia?",
-    "answer": "Nueve"
+    "prompt": "¿Qué dos países comparten la isla de La Española?",
+    "answer": "Haití y República Dominicana"
   },
   {
     "kind": "challenge",
-    "id": "challenge-municipios-scz",
-    "eyebrow": "MUNICIPIOS SCZ",
-    "prompt": "Nombrá un municipio del departamento de Santa Cruz. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-018",
+    "eyebrow": "CINE",
+    "prompt": "Nombren personajes del universo cinematográfico de Marvel. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-moneda-bolivia",
+    "id": "general-extra-019",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama la moneda oficial de Bolivia?",
-    "answer": "El boliviano"
+    "prompt": "¿Cómo se llama el reino ficticio donde se desarrolla gran parte de Black Panther?",
+    "answer": "Wakanda"
   },
   {
     "kind": "challenge",
-    "id": "challenge-comida-cruceña",
-    "eyebrow": "COMIDA CRUCEÑA",
-    "prompt": "Nombrá una comida típica cruceña. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-019",
+    "eyebrow": "GEOGRAFÍA",
+    "prompt": "Nombren islas del Caribe. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-capital-santa-cruz",
+    "id": "general-extra-020",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital del departamento de Santa Cruz?",
-    "answer": "Santa Cruz de la Sierra"
+    "prompt": "¿Qué lago se encuentra entre Perú y Bolivia?",
+    "answer": "El Titicaca"
   },
   {
     "kind": "challenge",
-    "id": "challenge-frutas-oriente",
-    "eyebrow": "FRUTAS ORIENTE",
-    "prompt": "Nombrá una fruta que se consiga en el oriente boliviano. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-020",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series estrenadas desde 2012 que estén basadas en videojuegos. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-samaipata",
+    "id": "general-extra-021",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué sitio arqueológico de Santa Cruz es Patrimonio Mundial de la UNESCO?",
-    "answer": "El Fuerte de Samaipata"
+    "prompt": "¿Qué planeta tarda más en girar sobre sí mismo que en orbitar el Sol?",
+    "answer": "Venus"
   },
   {
     "kind": "challenge",
-    "id": "challenge-rios-bolivia",
-    "eyebrow": "RIOS BOLIVIA",
-    "prompt": "Nombrá un río de Bolivia. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-021",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren civilizaciones anteriores al imperio romano. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-misiones-chiquitos",
+    "id": "general-extra-022",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué conjunto patrimonial del oriente boliviano conserva templos de madera y música barroca?",
-    "answer": "Las Misiones Jesuíticas de Chiquitos"
+    "prompt": "¿Qué elemento químico tiene el símbolo W?",
+    "answer": "El wolframio o tungsteno"
   },
   {
     "kind": "challenge",
-    "id": "challenge-departamentos-bo",
-    "eyebrow": "DEPARTAMENTOS BO",
-    "prompt": "Nombrá uno de los departamentos de Bolivia. Quien repita o falle toma 1 sorbo."
+    "id": "challenge-extra-022",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren inventos de la Revolución Industrial. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-parque-noel-kempff",
+    "id": "general-extra-023",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué parque nacional cruceño fue declarado Patrimonio Mundial natural?",
-    "answer": "El Parque Nacional Noel Kempff Mercado"
+    "prompt": "¿Qué partícula del núcleo atómico tiene carga positiva?",
+    "answer": "El protón"
   },
   {
     "kind": "challenge",
-    "id": "challenge-capitales-bo",
-    "eyebrow": "CAPITALES BO",
-    "prompt": "Nombrá una capital de departamento de Bolivia."
+    "id": "challenge-extra-023",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren ciudades que fueron capitales imperiales. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-rio-pirai",
+    "id": "general-extra-024",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué río pasa junto a Santa Cruz de la Sierra?",
-    "answer": "El río Piraí"
+    "prompt": "¿Qué gas noble se usa habitualmente en letreros luminosos rojizos?",
+    "answer": "Neón"
   },
   {
     "kind": "challenge",
-    "id": "challenge-fiestas-bolivia",
-    "eyebrow": "FIESTAS BOLIVIA",
-    "prompt": "Nombrá una fiesta o celebración tradicional de Bolivia."
+    "id": "challenge-extra-024",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren personajes del Renacimiento europeo. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-plaza-24-septiembre",
+    "id": "general-extra-025",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama la plaza principal del centro de Santa Cruz de la Sierra?",
-    "answer": "Plaza 24 de Septiembre"
+    "prompt": "¿Qué órgano produce la insulina?",
+    "answer": "El páncreas"
   },
   {
     "kind": "challenge",
-    "id": "challenge-musica-bolivia",
-    "eyebrow": "MUSICA BOLIVIA",
-    "prompt": "Nombrá un ritmo o género musical boliviano."
+    "id": "challenge-extra-025",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren acontecimientos históricos del siglo veinte. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-camba",
+    "id": "general-extra-026",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué palabra se usa comúnmente para referirse a una persona del oriente boliviano?",
-    "answer": "Camba"
+    "prompt": "¿Qué escala se usa para comparar la dureza de los minerales mediante rayado?",
+    "answer": "La escala de Mohs"
   },
   {
     "kind": "challenge",
-    "id": "challenge-animales-pantanal",
-    "eyebrow": "ANIMALES PANTANAL",
-    "prompt": "Nombrá un animal que viva en el Pantanal boliviano."
+    "id": "challenge-extra-026",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren inventoras o científicas anteriores al siglo veinte. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-majao",
+    "id": "general-extra-027",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama el plato cruceño de arroz con charque, acompañado a menudo con huevo y plátano?",
-    "answer": "Majao"
+    "prompt": "¿Qué pigmento da a muchas plantas su color verde?",
+    "answer": "La clorofila"
   },
   {
     "kind": "challenge",
-    "id": "challenge-parques-bo",
-    "eyebrow": "PARQUES BO",
-    "prompt": "Nombrá un parque nacional o área protegida de Bolivia."
+    "id": "challenge-extra-027",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren rutas comerciales históricas. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-sonso",
+    "id": "general-extra-028",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué comida típica cruceña se prepara con yuca y queso?",
-    "answer": "Sonso"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-palabras-cambas",
-    "eyebrow": "PALABRAS CAMBAS",
-    "prompt": "Digan palabras o expresiones que se escuchan en Santa Cruz, sin repetir."
-  },
-  {
-    "kind": "general",
-    "id": "general-cuñape",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama el panecillo oriental boliviano hecho principalmente con almidón de yuca y queso?",
-    "answer": "Cuñapé"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-mercados-scz",
-    "eyebrow": "MERCADOS SCZ",
-    "prompt": "Nombrá algo que podrías comprar en un mercado cruceño."
-  },
-  {
-    "kind": "general",
-    "id": "general-tajibo",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué árbol de flores vistosas es uno de los símbolos naturales más conocidos de Santa Cruz?",
-    "answer": "El tajibo"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-lugares-turismo-bo",
-    "eyebrow": "LUGARES TURISMO BO",
-    "prompt": "Nombrá un destino turístico de Bolivia."
-  },
-  {
-    "kind": "general",
-    "id": "general-salar-uyuni",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué departamento boliviano se encuentra el mayor salar del mundo?",
-    "answer": "Potosí"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-platos-bolivia",
-    "eyebrow": "PLATOS BOLIVIA",
-    "prompt": "Nombrá un plato típico boliviano, sin repetir."
-  },
-  {
-    "kind": "general",
-    "id": "general-lago-titicaca",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué lago comparten Bolivia y Perú?",
-    "answer": "El lago Titicaca"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-paises-sudamerica",
-    "eyebrow": "PAISES SUDAMERICA",
-    "prompt": "Nombrá un país de Sudamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-carnaval-oruro",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué celebración boliviana es famosa por la Diablada y está reconocida por la UNESCO?",
-    "answer": "El Carnaval de Oruro"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-capitales-sudamerica",
-    "eyebrow": "CAPITALES SUDAMERICA",
-    "prompt": "Nombrá una capital sudamericana."
-  },
-  {
-    "kind": "general",
-    "id": "general-alasita",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué fiesta boliviana se compran miniaturas para pedir prosperidad?",
-    "answer": "La Alasita"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-banderas-latam",
-    "eyebrow": "BANDERAS LATAM",
-    "prompt": "Nombrá un país latinoamericano y describí un color de su bandera."
-  },
-  {
-    "kind": "general",
-    "id": "general-tiwanaku",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué antiguo centro arqueológico está cerca del lago Titicaca, en Bolivia?",
-    "answer": "Tiwanaku"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-comidas-latam",
-    "eyebrow": "COMIDAS LATAM",
-    "prompt": "Nombrá un plato típico de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-salteña",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama la empanada boliviana jugosa que suele comerse a media mañana?",
-    "answer": "Salteña"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-bebidas-latam",
-    "eyebrow": "BEBIDAS LATAM",
-    "prompt": "Nombrá una bebida tradicional de algún país latinoamericano."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-argentina",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Argentina?",
-    "answer": "Buenos Aires"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-cantantes-latam",
-    "eyebrow": "CANTANTES LATAM",
-    "prompt": "Nombrá un cantante o una cantante latinoamericana."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-brasil",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Brasil?",
-    "answer": "Brasilia"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-escritores-latam",
-    "eyebrow": "ESCRITORES LATAM",
-    "prompt": "Nombrá un escritor o escritora de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-idioma-brasil",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el idioma oficial de Brasil?",
-    "answer": "Portugués"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-bailes-latam",
-    "eyebrow": "BAILES LATAM",
-    "prompt": "Nombrá un baile o ritmo latinoamericano."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-chile",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Chile?",
-    "answer": "Santiago"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-monumentos-latam",
-    "eyebrow": "MONUMENTOS LATAM",
-    "prompt": "Nombrá un sitio arqueológico o monumento de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-peru",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Perú?",
-    "answer": "Lima"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-rios-latam",
-    "eyebrow": "RIOS LATAM",
-    "prompt": "Nombrá un río de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-machu-picchu",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué país se encuentra Machu Picchu?",
-    "answer": "Perú"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-animales-latam",
-    "eyebrow": "ANIMALES LATAM",
-    "prompt": "Nombrá un animal nativo de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-iguazu",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué famosas cataratas se encuentran entre Argentina y Brasil?",
-    "answer": "Las cataratas del Iguazú"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-equipos-futbol-latam",
-    "eyebrow": "EQUIPOS FUTBOL LATAM",
-    "prompt": "Nombrá un club de fútbol de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-galapagos",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿A qué país pertenecen las islas Galápagos?",
-    "answer": "Ecuador"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-mundiales",
-    "eyebrow": "MUNDIALES",
-    "prompt": "Nombrá un país que haya ganado una Copa Mundial masculina de fútbol."
-  },
-  {
-    "kind": "general",
-    "id": "general-atacama",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué país se encuentra el desierto de Atacama?",
-    "answer": "Chile"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-frutas-latam",
-    "eyebrow": "FRUTAS LATAM",
-    "prompt": "Nombrá una fruta originaria o muy popular en Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-canal-panama",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué canal conecta el océano Atlántico con el Pacífico a través de Centroamérica?",
-    "answer": "El canal de Panamá"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-palabras-prestadas",
-    "eyebrow": "PALABRAS PRESTADAS",
-    "prompt": "Digan palabras del español que vienen de lenguas indígenas americanas."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-colombia",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Colombia?",
-    "answer": "Bogotá"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-islas-latam",
-    "eyebrow": "ISLAS LATAM",
-    "prompt": "Nombrá una isla del Caribe o de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-mexico",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de México?",
-    "answer": "Ciudad de México"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-volcanes-latam",
-    "eyebrow": "VOLCANES LATAM",
-    "prompt": "Nombrá un volcán de Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-uruguay",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Uruguay?",
-    "answer": "Montevideo"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-artistas-latam",
-    "eyebrow": "ARTISTAS LATAM",
-    "prompt": "Nombrá una artista visual latinoamericana."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-paraguay",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Paraguay?",
-    "answer": "Asunción"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-literatura-latam",
-    "eyebrow": "LITERATURA LATAM",
-    "prompt": "Nombrá una novela latinoamericana conocida."
-  },
-  {
-    "kind": "general",
-    "id": "general-tango",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué género musical y baile rioplatense se asocia especialmente con Argentina y Uruguay?",
-    "answer": "El tango"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-inventos-latam",
-    "eyebrow": "INVENTOS LATAM",
-    "prompt": "Nombrá un invento o aporte científico originado en Latinoamérica."
-  },
-  {
-    "kind": "general",
-    "id": "general-cumbia",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué país nació la cumbia?",
-    "answer": "Colombia"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-paises-europa",
-    "eyebrow": "PAISES EUROPA",
-    "prompt": "Nombrá un país de Europa."
-  },
-  {
-    "kind": "general",
-    "id": "general-frida-kahlo",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿De qué país era la pintora Frida Kahlo?",
-    "answer": "México"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-capitales-europa",
-    "eyebrow": "CAPITALES EUROPA",
-    "prompt": "Nombrá una capital europea."
-  },
-  {
-    "kind": "general",
-    "id": "general-garcia-marquez",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Quién escribió Cien años de soledad?",
-    "answer": "Gabriel García Márquez"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-idiomas",
-    "eyebrow": "IDIOMAS",
-    "prompt": "Nombrá un idioma que se hable en más de un país."
-  },
-  {
-    "kind": "general",
-    "id": "general-pablo-neruda",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué poeta chileno recibió el Nobel de Literatura en 1971?",
-    "answer": "Pablo Neruda"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-mares",
-    "eyebrow": "MARES",
-    "prompt": "Nombrá un mar del mundo."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-costa-rica",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Costa Rica?",
-    "answer": "San José"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-montanas",
-    "eyebrow": "MONTANAS",
-    "prompt": "Nombrá una montaña famosa del mundo."
-  },
-  {
-    "kind": "general",
-    "id": "general-isla-pascua",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿A qué país pertenece la isla de Rapa Nui, famosa por sus moáis?",
-    "answer": "Chile"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-desiertos",
-    "eyebrow": "DESIERTOS",
-    "prompt": "Nombrá un desierto del mundo."
-  },
-  {
-    "kind": "general",
-    "id": "general-amazonas",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué río sudamericano tiene el mayor caudal del mundo?",
-    "answer": "El río Amazonas"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-islas-mundo",
-    "eyebrow": "ISLAS MUNDO",
-    "prompt": "Nombrá una isla del mundo."
-  },
-  {
-    "kind": "general",
-    "id": "general-andes",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama la gran cordillera que recorre el oeste de Sudamérica?",
-    "answer": "La cordillera de los Andes"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-monumentos-mundo",
-    "eyebrow": "MONUMENTOS MUNDO",
-    "prompt": "Nombrá un monumento famoso del mundo."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-espana",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de España?",
-    "answer": "Madrid"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-maravillas",
-    "eyebrow": "MARAVILLAS",
-    "prompt": "Nombrá una de las siete maravillas del mundo moderno."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-francia",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Francia?",
-    "answer": "París"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-museos",
-    "eyebrow": "MUSEOS",
-    "prompt": "Nombrá un museo famoso y el país donde está."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-italia",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Italia?",
-    "answer": "Roma"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-pintores",
-    "eyebrow": "PINTORES",
-    "prompt": "Nombrá un pintor o pintora de cualquier época."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-egipto",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Egipto?",
-    "answer": "El Cairo"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-obras-arte",
-    "eyebrow": "OBRAS ARTE",
-    "prompt": "Nombrá una obra de arte famosa."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-australia",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Australia?",
-    "answer": "Canberra"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-compositores",
-    "eyebrow": "COMPOSITORES",
-    "prompt": "Nombrá un compositor o compositora de música clásica."
-  },
-  {
-    "kind": "general",
-    "id": "general-capital-canada",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Canadá?",
-    "answer": "Ottawa"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-instrumentos-mundo",
-    "eyebrow": "INSTRUMENTOS MUNDO",
-    "prompt": "Nombrá un instrumento musical de cualquier región del mundo."
-  },
-  {
-    "kind": "general",
-    "id": "general-muralla-china",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué país se encuentra la Gran Muralla?",
-    "answer": "China"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-deportes-olimpicos",
-    "eyebrow": "DEPORTES OLIMPICOS",
-    "prompt": "Nombrá un deporte olímpico."
-  },
-  {
-    "kind": "general",
-    "id": "general-taj-mahal",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué país está el Taj Mahal?",
-    "answer": "India"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-deportistas",
-    "eyebrow": "DEPORTISTAS",
-    "prompt": "Nombrá un deportista o una deportista histórica."
-  },
-  {
-    "kind": "general",
-    "id": "general-torre-pisa",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué país está la famosa torre inclinada de Pisa?",
-    "answer": "Italia"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-inventos",
-    "eyebrow": "INVENTOS",
-    "prompt": "Nombrá un invento que haya cambiado la vida cotidiana."
-  },
-  {
-    "kind": "general",
-    "id": "general-nilo",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué río atraviesa Egipto y desemboca en el mar Mediterráneo?",
-    "answer": "El Nilo"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-cientificos",
-    "eyebrow": "CIENTIFICOS",
-    "prompt": "Nombrá una científica o un científico famoso."
-  },
-  {
-    "kind": "general",
-    "id": "general-sahara",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama el desierto cálido más grande del mundo?",
-    "answer": "El Sahara"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-elementos",
-    "eyebrow": "ELEMENTOS",
-    "prompt": "Nombrá un elemento químico de la tabla periódica."
-  },
-  {
-    "kind": "general",
-    "id": "general-everest",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
-    "answer": "El Everest"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-planetas",
-    "eyebrow": "PLANETAS",
-    "prompt": "Nombrá un planeta del sistema solar."
-  },
-  {
-    "kind": "general",
-    "id": "general-oceano-atlantico",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué océano separa principalmente América de Europa y África?",
-    "answer": "El océano Atlántico"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-lunas",
-    "eyebrow": "LUNAS",
-    "prompt": "Nombrá una luna de algún planeta del sistema solar."
-  },
-  {
-    "kind": "general",
-    "id": "general-antartida",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿En qué continente está el Polo Sur?",
-    "answer": "La Antártida"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-constelaciones",
-    "eyebrow": "CONSTELACIONES",
-    "prompt": "Nombrá una constelación."
-  },
-  {
-    "kind": "general",
-    "id": "general-idioma-mandarin",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la lengua con más hablantes nativos del mundo?",
-    "answer": "El chino mandarín"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-animales-marinos",
-    "eyebrow": "ANIMALES MARINOS",
-    "prompt": "Nombrá un animal marino."
-  },
-  {
-    "kind": "general",
-    "id": "general-monalisa",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Quién pintó La Mona Lisa?",
-    "answer": "Leonardo da Vinci"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-aves",
-    "eyebrow": "AVES",
-    "prompt": "Nombrá un ave que no sea una gallina."
-  },
-  {
-    "kind": "general",
-    "id": "general-noche-estrellada",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Quién pintó La noche estrellada?",
-    "answer": "Vincent van Gogh"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-mamiferos",
-    "eyebrow": "MAMIFEROS",
-    "prompt": "Nombrá un mamífero que no viva en tu casa."
-  },
-  {
-    "kind": "general",
-    "id": "general-hamlet",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Quién escribió la tragedia Hamlet?",
-    "answer": "William Shakespeare"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-insectos",
-    "eyebrow": "INSECTOS",
-    "prompt": "Nombrá un insecto."
-  },
-  {
-    "kind": "general",
-    "id": "general-don-quijote",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Quién escribió Don Quijote de la Mancha?",
-    "answer": "Miguel de Cervantes"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-arboles",
-    "eyebrow": "ARBOLES",
-    "prompt": "Nombrá una especie de árbol."
-  },
-  {
-    "kind": "general",
-    "id": "general-nobel-marie-curie",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué científica fue la primera mujer en ganar un Premio Nobel?",
-    "answer": "Marie Curie"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-flores",
-    "eyebrow": "FLORES",
-    "prompt": "Nombrá una flor."
-  },
-  {
-    "kind": "general",
-    "id": "general-gravedad-newton",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿A qué científico se asocia la ley de gravitación universal?",
+    "prompt": "¿Qué científico formuló las tres leyes del movimiento?",
     "answer": "Isaac Newton"
   },
   {
     "kind": "challenge",
-    "id": "challenge-fenomenos-naturales",
-    "eyebrow": "FENOMENOS NATURALES",
-    "prompt": "Nombrá un fenómeno natural."
+    "id": "challenge-extra-028",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren idiomas antiguos que se escribían con signos propios. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-tabla-periodica",
+    "id": "general-extra-029",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué elemento químico tiene el símbolo O?",
-    "answer": "Oxígeno"
+    "prompt": "¿Qué parte del ojo regula la cantidad de luz que entra mediante cambios en la pupila?",
+    "answer": "El iris"
   },
   {
     "kind": "challenge",
-    "id": "challenge-partes-cuerpo",
-    "eyebrow": "PARTES CUERPO",
-    "prompt": "Nombrá una parte del cuerpo humano."
+    "id": "challenge-extra-029",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren exploradores de distintas épocas. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-simbolo-oro",
+    "id": "general-extra-030",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el símbolo químico del oro?",
-    "answer": "Au"
+    "prompt": "¿Qué tipo de roca se forma al enfriarse el magma o la lava?",
+    "answer": "Ígnea"
   },
   {
     "kind": "challenge",
-    "id": "challenge-sabores",
-    "eyebrow": "SABORES",
-    "prompt": "Nombrá un sabor o gusto que podamos percibir."
+    "id": "challenge-extra-030",
+    "eyebrow": "HISTORIA",
+    "prompt": "Nombren revoluciones latinoamericanas. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-pH-neutro",
+    "id": "general-extra-031",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué valor de pH se considera neutro en una solución acuosa a temperatura ambiente?",
-    "answer": "7"
+    "prompt": "¿Qué pintor realizó La noche estrellada?",
+    "answer": "Vincent van Gogh"
   },
   {
     "kind": "challenge",
-    "id": "challenge-palabras-ingles",
-    "eyebrow": "PALABRAS INGLES",
-    "prompt": "Digan palabras en inglés que se usan también al hablar español."
+    "id": "challenge-extra-031",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren elementos químicos con símbolo de una letra. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-continentes",
+    "id": "general-extra-032",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos continentes se suelen contar en el modelo escolar usado en Latinoamérica?",
-    "answer": "Seis"
+    "prompt": "¿Qué artista pintó Las dos Fridas?",
+    "answer": "Frida Kahlo"
   },
   {
     "kind": "challenge",
-    "id": "challenge-marcas-autos",
-    "eyebrow": "MARCAS AUTOS",
-    "prompt": "Nombrá una marca de autos."
+    "id": "challenge-extra-032",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren planetas y planetas enanos sin repetir. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-arcoiris",
+    "id": "general-extra-033",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos colores se suelen distinguir tradicionalmente en el arcoíris?",
-    "answer": "Siete"
+    "prompt": "¿En qué museo de París se exhibe La Gioconda?",
+    "answer": "El Louvre"
   },
   {
     "kind": "challenge",
-    "id": "challenge-marcas-tecnologia",
-    "eyebrow": "MARCAS TECNOLOGIA",
-    "prompt": "Nombrá una marca de tecnología."
+    "id": "challenge-extra-033",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren constelaciones visibles desde el hemisferio sur. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-abejas",
+    "id": "general-extra-034",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué insecto produce miel?",
-    "answer": "La abeja"
+    "prompt": "¿Qué director dirigió Dune: Part Two?",
+    "answer": "Denis Villeneuve"
   },
   {
     "kind": "challenge",
-    "id": "challenge-superheroes",
-    "eyebrow": "SUPERHEROES",
-    "prompt": "Nombrá un superhéroe o una superheroína."
+    "id": "challenge-extra-034",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren científicas que hayan ganado un Nobel. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-pulpo-corazones",
+    "id": "general-extra-035",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos corazones tiene un pulpo?",
-    "answer": "Tres"
+    "prompt": "¿Qué pintor español creó el Guernica?",
+    "answer": "Pablo Picasso"
   },
   {
     "kind": "challenge",
-    "id": "challenge-villanos",
-    "eyebrow": "VILLANOS",
-    "prompt": "Nombrá un villano famoso de una película o serie."
+    "id": "challenge-extra-035",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren tipos de energía renovable. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-jirafa",
+    "id": "general-extra-036",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el animal terrestre más alto?",
-    "answer": "La jirafa"
+    "prompt": "¿Qué movimiento artístico se asocia con los relojes blandos de Salvador Dalí?",
+    "answer": "El surrealismo"
   },
   {
     "kind": "challenge",
-    "id": "challenge-series",
+    "id": "challenge-extra-036",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren órganos del sistema digestivo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-037",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cantante lanzó el álbum Future Nostalgia?",
+    "answer": "Dua Lipa"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-037",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren animales que sean mamíferos marinos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-038",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué estudio de animación produjo la película Spider-Man: Into the Spider-Verse?",
+    "answer": "Sony Pictures Animation"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-038",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren minerales usados en joyería. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-039",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué artista puertorriqueño lanzó el álbum Un verano sin ti?",
+    "answer": "Bad Bunny"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-039",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren fenómenos meteorológicos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-040",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué videojuego de 2022 está ambientado en las Tierras Intermedias?",
+    "answer": "Elden Ring"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-040",
+    "eyebrow": "CIENCIA",
+    "prompt": "Nombren formas de vida que produzcan bioluminiscencia. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-041",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué premio literario lleva el apellido de un inventor sueco?",
+    "answer": "El Nobel de Literatura"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-041",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren artistas que hayan colaborado con Bad Bunny desde 2016. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-042",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué autora creó a la detective Miss Marple?",
+    "answer": "Agatha Christie"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-042",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas de animación estrenadas desde 2012. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-043",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué novela aparece el personaje Winston Smith?",
+    "answer": "1984"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-043",
     "eyebrow": "SERIES",
-    "prompt": "Nombrá una serie de televisión o streaming."
+    "prompt": "Nombren personajes de La casa de papel. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-murcielago",
+    "id": "general-extra-044",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué único grupo de mamíferos puede volar de manera sostenida?",
-    "answer": "Los murciélagos"
+    "prompt": "¿Qué poeta chilena escribió Sonetos de la muerte?",
+    "answer": "Gabriela Mistral"
   },
   {
     "kind": "challenge",
-    "id": "challenge-libros",
-    "eyebrow": "LIBROS",
-    "prompt": "Nombrá un libro que hayas leído o escuchado nombrar."
+    "id": "challenge-extra-044",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren canciones de Shakira publicadas desde 2012. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-olimpiadas-anillos",
+    "id": "general-extra-045",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos anillos tiene el símbolo olímpico?",
-    "answer": "Cinco"
+    "prompt": "¿Qué escritor japonés escribió Tokio blues?",
+    "answer": "Haruki Murakami"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cuentos",
-    "eyebrow": "CUENTOS",
-    "prompt": "Nombrá un personaje de un cuento clásico."
-  },
-  {
-    "kind": "general",
-    "id": "general-ajedrez-casillas",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántas casillas tiene un tablero de ajedrez?",
-    "answer": "64"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-videojuegos",
+    "id": "challenge-extra-045",
     "eyebrow": "VIDEOJUEGOS",
-    "prompt": "Nombrá un videojuego."
+    "prompt": "Nombren videojuegos de mundo abierto lanzados desde 2012. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-futbol-jugadores",
+    "id": "general-extra-046",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántos jugadores por equipo hay en cancha al inicio de un partido de fútbol tradicional?",
-    "answer": "Once"
+    "prompt": "¿Qué le ocurre a Gregor Samsa al despertar en La metamorfosis?",
+    "answer": "Se transforma en una criatura monstruosa"
   },
   {
     "kind": "challenge",
-    "id": "challenge-consolas",
-    "eyebrow": "CONSOLAS",
-    "prompt": "Nombrá una consola de videojuegos."
+    "id": "challenge-extra-046",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas protagonizadas por Zendaya. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-tenis-grand-slam",
+    "id": "general-extra-047",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué torneo de tenis sobre césped se juega en Londres?",
-    "answer": "Wimbledon"
+    "prompt": "¿Qué escritor creó a Ebenezer Scrooge?",
+    "answer": "Charles Dickens"
   },
   {
     "kind": "challenge",
-    "id": "challenge-juegos-mesa",
-    "eyebrow": "JUEGOS MESA",
-    "prompt": "Nombrá un juego de mesa."
+    "id": "challenge-extra-047",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren artistas que hayan ganado el Grammy a mejor artista nuevo desde 2012. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-primer-hombre-luna",
+    "id": "general-extra-048",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Quién fue la primera persona en caminar sobre la Luna?",
-    "answer": "Neil Armstrong"
+    "prompt": "¿Qué novela de Mary Shelley presenta al científico Victor Frankenstein?",
+    "answer": "Frankenstein"
   },
   {
     "kind": "challenge",
-    "id": "challenge-apps",
-    "eyebrow": "APPS",
-    "prompt": "Nombrá una aplicación que uses seguido."
+    "id": "challenge-extra-048",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de The Boys. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-primer-satelite",
+    "id": "general-extra-049",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llamó el primer satélite artificial puesto en órbita?",
-    "answer": "Sputnik 1"
+    "prompt": "¿Qué escritor peruano escribió La ciudad y los perros?",
+    "answer": "Mario Vargas Llosa"
   },
   {
     "kind": "challenge",
-    "id": "challenge-objetos-viaje",
-    "eyebrow": "OBJETOS VIAJE",
-    "prompt": "Nombrá algo que llevarías en una valija de viaje."
+    "id": "challenge-extra-049",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas estrenadas desde 2012 que tengan viajes en el tiempo. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-celula",
+    "id": "general-extra-050",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la unidad básica de los seres vivos?",
-    "answer": "La célula"
+    "prompt": "¿Qué autora escribió El cuento de la criada?",
+    "answer": "Margaret Atwood"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-aeropuerto",
-    "eyebrow": "COSAS AEROPUERTO",
-    "prompt": "Nombrá algo que encontrarías en un aeropuerto."
+    "id": "challenge-extra-050",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren canciones de Taylor Swift publicadas desde 2012. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-adn",
+    "id": "general-extra-051",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué molécula contiene gran parte de la información genética de los seres vivos?",
-    "answer": "El ADN"
+    "prompt": "¿Qué grupo lanzó el álbum Rumours?",
+    "answer": "Fleetwood Mac"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-playa",
-    "eyebrow": "COSAS PLAYA",
-    "prompt": "Nombrá algo que llevarías a la playa."
+    "id": "challenge-extra-051",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren novelas latinoamericanas adaptadas al cine. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-dinosaurios-extincion",
+    "id": "general-extra-052",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué grupo de animales desapareció hace unos 66 millones de años?",
-    "answer": "Los dinosaurios no avianos"
+    "prompt": "¿Qué pianista de jazz compuso Round Midnight junto a Cootie Williams y Bernie Hanighen?",
+    "answer": "Thelonious Monk"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-cumple",
-    "eyebrow": "COSAS CUMPLE",
-    "prompt": "Nombrá algo que suele haber en un cumpleaños."
+    "id": "challenge-extra-052",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren autoras de novelas de misterio. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-temperatura-agua",
+    "id": "general-extra-053",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿A cuántos grados Celsius hierve el agua pura al nivel del mar?",
-    "answer": "100 °C"
+    "prompt": "¿Qué cantante brasileña popularizó Garota de Ipanema junto a Stan Getz y João Gilberto?",
+    "answer": "Astrud Gilberto"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-lluvia",
-    "eyebrow": "COSAS LLUVIA",
-    "prompt": "Nombrá algo que usarías en un día lluvioso."
+    "id": "challenge-extra-053",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren personajes de novelas de ciencia ficción. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-planeta-anillos",
+    "id": "general-extra-054",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué planeta es famoso por sus grandes anillos visibles?",
-    "answer": "Saturno"
+    "prompt": "¿Qué banda publicó el álbum OK Computer?",
+    "answer": "Radiohead"
   },
   {
     "kind": "challenge",
-    "id": "challenge-sabores-helado",
-    "eyebrow": "SABORES HELADO",
-    "prompt": "Nombrá un sabor de helado."
+    "id": "challenge-extra-054",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren libros escritos originalmente en japonés. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-via-lactea",
+    "id": "general-extra-055",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cómo se llama la galaxia donde está nuestro sistema solar?",
-    "answer": "La Vía Láctea"
+    "prompt": "¿Qué compositor creó Las cuatro estaciones?",
+    "answer": "Antonio Vivaldi"
   },
   {
     "kind": "challenge",
-    "id": "challenge-desayuno",
-    "eyebrow": "DESAYUNO",
-    "prompt": "Nombrá algo que podrías desayunar."
+    "id": "challenge-extra-055",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren obras de Shakespeare. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-vocales",
+    "id": "general-extra-056",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuántas vocales tiene el alfabeto español?",
-    "answer": "Cinco"
+    "prompt": "¿Qué cantante francesa popularizó La vie en rose?",
+    "answer": "Édith Piaf"
   },
   {
     "kind": "challenge",
-    "id": "challenge-palabras-r",
-    "eyebrow": "PALABRAS R",
-    "prompt": "Digan palabras que empiecen con R. No valen nombres propios."
+    "id": "challenge-extra-056",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren novelas ambientadas en París. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-forma-italia",
+    "id": "general-extra-057",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿A qué país europeo suelen comparar con una bota por la forma de su territorio?",
-    "answer": "Italia"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-palabras-tres-silabas",
-    "eyebrow": "PALABRAS TRES SILABAS",
-    "prompt": "Digan una palabra de tres sílabas. Quien repita o falle toma 1 sorbo."
-  },
-  {
-    "kind": "general",
-    "id": "general-cero-romanos",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué número no tenía un símbolo propio en la numeración romana clásica?",
-    "answer": "El cero"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-canciones",
-    "eyebrow": "CANCIONES",
-    "prompt": "Nombrá una canción y quien sigue dice otra del mismo artista."
-  },
-  {
-    "kind": "general",
-    "id": "general-diamante",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es el material natural más duro en la escala de Mohs?",
-    "answer": "El diamante"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-frases-cine",
-    "eyebrow": "FRASES CINE",
-    "prompt": "Digan una frase famosa de una película, sin decir el título."
-  },
-  {
-    "kind": "general",
-    "id": "general-fotosintesis-gas",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué gas absorben principalmente las plantas durante la fotosíntesis?",
-    "answer": "Dióxido de carbono"
-  },
-  {
-    "kind": "challenge",
-    "id": "challenge-comidas-domingo",
-    "eyebrow": "COMIDAS DOMINGO",
-    "prompt": "Nombrá algo que suele servirse en un almuerzo familiar de domingo."
-  },
-  {
-    "kind": "general",
-    "id": "general-instrumento-bandoneon",
-    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué instrumento de fuelle se asocia fuertemente con el tango?",
+    "prompt": "¿Qué instrumento de fuelle es característico del tango rioplatense?",
     "answer": "El bandoneón"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-heladera",
-    "eyebrow": "COSAS HELADERA",
-    "prompt": "Nombrá algo que podrías encontrar en una heladera."
+    "id": "challenge-extra-057",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren escritores ganadores del Nobel de Literatura. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-capital-portugal",
+    "id": "general-extra-058",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Portugal?",
-    "answer": "Lisboa"
+    "prompt": "¿Qué cantante española publicó el álbum El mal querer?",
+    "answer": "Rosalía"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-mochila",
-    "eyebrow": "COSAS MOCHILA",
-    "prompt": "Nombrá algo que alguien podría llevar en su mochila."
+    "id": "challenge-extra-058",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren personajes de novelas de Agatha Christie. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-capital-corea-sur",
+    "id": "general-extra-059",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Corea del Sur?",
-    "answer": "Seúl"
+    "prompt": "¿Qué género musical nació en Nueva Orleans a partir de tradiciones afroamericanas?",
+    "answer": "El jazz"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-cine",
-    "eyebrow": "COSAS CINE",
-    "prompt": "Nombrá algo que encontrás en una sala de cine."
+    "id": "challenge-extra-059",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren libros que tengan una ciudad en el título. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-capital-grecia",
+    "id": "general-extra-060",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Cuál es la capital de Grecia?",
-    "answer": "Atenas"
+    "prompt": "¿Qué cantante publicó el álbum Back to Black?",
+    "answer": "Amy Winehouse"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-plaza",
-    "eyebrow": "COSAS PLAZA",
-    "prompt": "Nombrá algo que podrías ver en una plaza de Santa Cruz."
+    "id": "challenge-extra-060",
+    "eyebrow": "LITERATURA",
+    "prompt": "Nombren poetas latinoamericanos. Quien repita o falle toma 1 sorbo."
   },
   {
     "kind": "general",
-    "id": "general-bateria-organismo",
+    "id": "general-extra-061",
     "eyebrow": "LO SABÉS, O LO INVENTÁS.",
-    "prompt": "¿Qué órgano del cuerpo humano filtra la sangre y produce orina?",
-    "answer": "Los riñones"
+    "prompt": "¿Quién dirigió El laberinto del fauno?",
+    "answer": "Guillermo del Toro"
   },
   {
     "kind": "challenge",
-    "id": "challenge-cosas-futbol",
-    "eyebrow": "COSAS FUTBOL",
-    "prompt": "Nombrá algo que se usa o aparece en un partido de fútbol."
+    "id": "challenge-extra-061",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas de Christopher Nolan. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-062",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película surcoreana ganó el Óscar a mejor película en la ceremonia de 2020?",
+    "answer": "Parásitos"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-062",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas que hayan ganado el Óscar a mejor película. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-063",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué director japonés fundó Studio Ghibli junto a otros cineastas?",
+    "answer": "Hayao Miyazaki"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-063",
+    "eyebrow": "CINE",
+    "prompt": "Nombren actores que hayan interpretado a Batman en cine. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-064",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película transcurre principalmente en el hotel Overlook?",
+    "answer": "El resplandor"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-064",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas de animación fuera de Disney. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-065",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué actor interpreta a Neo en Matrix?",
+    "answer": "Keanu Reeves"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-065",
+    "eyebrow": "CINE",
+    "prompt": "Nombren directoras de cine latinoamericanas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-066",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué director argentino realizó El secreto de sus ojos?",
+    "answer": "Juan José Campanella"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-066",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas ambientadas en hoteles. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-067",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película de Christopher Nolan presenta un sueño dentro de otro?",
+    "answer": "Inception o El origen"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-067",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas de terror sin mencionar el título dos veces. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-068",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué actriz interpreta a Miranda Priestly en El diablo viste a la moda?",
+    "answer": "Meryl Streep"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-068",
+    "eyebrow": "CINE",
+    "prompt": "Nombren actores que hayan interpretado a Sherlock Holmes. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-069",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué película aparece la frase «Hasta la vista, baby»?",
+    "answer": "Terminator 2: el juicio final"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-069",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas cuyo título sea el nombre de una persona. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-070",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película de Wong Kar-wai sigue a dos vecinos en el Hong Kong de los años sesenta?",
+    "answer": "Deseando amar o In the Mood for Love"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-070",
+    "eyebrow": "CINE",
+    "prompt": "Nombren películas ganadoras de la Palma de Oro. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-071",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿De qué país es típico el bibimbap?",
+    "answer": "Corea"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-071",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de Stranger Things. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-072",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué destilado de agave es originario de una región mexicana que incluye Oaxaca?",
+    "answer": "El mezcal"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-072",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series ambientadas en hospitales. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-073",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué ingrediente da su color característico a la paella tradicionalmente teñida con él?",
+    "answer": "El azafrán"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-073",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series que transcurran en oficinas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-074",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cóctel combina tradicionalmente ginebra, vermut rojo y Campari?",
+    "answer": "Negroni"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-074",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de Breaking Bad o Better Call Saul. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-075",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué bebida japonesa se elabora fermentando arroz?",
+    "answer": "Sake"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-075",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series basadas en novelas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-076",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué licor de anís es típico de Grecia?",
+    "answer": "Ouzo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-076",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series animadas que se hayan emitido en los años noventa. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-077",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cóctel cubano combina ron, lima, hierbabuena, azúcar y soda?",
+    "answer": "Mojito"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-077",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de Friends. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-078",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué vino fortificado se asocia con la ciudad portuguesa de Oporto?",
+    "answer": "Oporto"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-078",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series con protagonistas detectives. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-079",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué queso italiano es tradicional en la carbonara romana junto con el huevo y la panceta curada?",
+    "answer": "Pecorino romano"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-079",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren series ambientadas en otra época. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-080",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cóctel lleva tequila, licor de naranja y jugo de lima?",
+    "answer": "Margarita"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-080",
+    "eyebrow": "SERIES",
+    "prompt": "Nombren personajes de Game of Thrones. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-081",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué deporte se disputa la Copa Davis?",
+    "answer": "Tenis"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-081",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren álbumes de rock argentino. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-082",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué país ganó el primer Mundial masculino de fútbol en 1930?",
+    "answer": "Uruguay"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-082",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren cantantes que hayan actuado en un festival de Glastonbury. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-083",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué selección ganó la Eurocopa masculina de 2004?",
+    "answer": "Grecia"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-083",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren instrumentos musicales de cuerda poco habituales. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-084",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué deporte compite una tripulación en una embarcación de ocho con timonel?",
+    "answer": "Remo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-084",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren canciones de Shakira anteriores a 2010. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-085",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué piloto brasileño ganó tres campeonatos de Fórmula 1 entre 1988 y 1991?",
+    "answer": "Ayrton Senna"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-085",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren bandas de rock con una mujer como vocalista. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-086",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué modalidad de esquí alpino consiste en pasar por puertas en un trazado de curvas cerradas?",
+    "answer": "Eslalon"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-086",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren géneros musicales nacidos en el Caribe. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-087",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué país es sede del torneo de tenis de Wimbledon?",
+    "answer": "Reino Unido"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-087",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren artistas que hayan cantado en dos idiomas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-088",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué deportista apodado Pelé jugó para el Santos antes de ir al New York Cosmos?",
+    "answer": "Edson Arantes do Nascimento"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-088",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren álbumes de The Beatles. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-089",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué selección ganó el Mundial masculino de fútbol de 2010?",
+    "answer": "España"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-089",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren canciones que mencionen una ciudad en el título. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-090",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué nadador estadounidense consiguió ocho oros en Pekín 2008?",
+    "answer": "Michael Phelps"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-090",
+    "eyebrow": "MÚSICA",
+    "prompt": "Nombren artistas asociados al trip hop. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-091",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué consola lanzó Nintendo después de la GameCube?",
+    "answer": "Wii"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-091",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren sagas de videojuegos con protagonistas femeninas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-092",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué saga aparece la ciudad ficticia de Rapture bajo el mar?",
+    "answer": "BioShock"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-092",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren juegos de la familia Zelda. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-093",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué estudio japonés creó la saga Dark Souls?",
+    "answer": "FromSoftware"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-093",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren videojuegos ambientados en el espacio. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-094",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Cómo se llama el reino ficticio más asociado con The Legend of Zelda?",
+    "answer": "Hyrule"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-094",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren personajes jugables de Mario Kart. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-095",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué videojuego se construye una nave llamada Normandy y se viaja con Shepard?",
+    "answer": "Mass Effect"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-095",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren juegos independientes reconocidos en premios. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-096",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué compañía creó la consola Dreamcast?",
+    "answer": "Sega"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-096",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren consolas portátiles de Nintendo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-097",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué juego de 2017 sigue a Aloy en un mundo de máquinas con forma animal?",
+    "answer": "Horizon Zero Dawn"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-097",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren videojuegos que se puedan jugar en cooperativo local. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-098",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué saga tiene como protagonista al cazador de monstruos Geralt de Rivia?",
+    "answer": "The Witcher"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-098",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren criaturas de tipo fantasma de Pokémon. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-099",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué videojuego independiente transcurre en el reino subterráneo de Hallownest?",
+    "answer": "Hollow Knight"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-099",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren juegos de rol japoneses. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-100",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué personaje de Street Fighter es conocido por el Hadouken junto con Ryu?",
+    "answer": "Ken"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-100",
+    "eyebrow": "VIDEOJUEGOS",
+    "prompt": "Nombren estudios japoneses de videojuegos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-101",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué protocolo cifra habitualmente la comunicación de una web mediante HTTPS?",
+    "answer": "TLS"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-101",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren deportes olímpicos que usen una pelota. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-102",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué significan las siglas CPU en inglés?",
+    "answer": "Central Processing Unit"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-102",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren clubes que hayan ganado la Copa Libertadores. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-103",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué empresa creó el lenguaje de programación Swift para sus plataformas?",
+    "answer": "Apple"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-103",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren tenistas que hayan ganado Wimbledon. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-104",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué estructura de datos funciona con el principio de último en entrar, primero en salir?",
+    "answer": "Una pila"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-104",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren selecciones que hayan ganado el Mundial femenino de fútbol. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-105",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué sistema de control de versiones usa comandos como commit y rebase?",
+    "answer": "Git"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-105",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren deportes de invierno. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-106",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué investigadora es conocida por su trabajo pionero en compiladores y COBOL?",
+    "answer": "Grace Hopper"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-106",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren pilotos que hayan ganado el campeonato de Fórmula 1. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-107",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué tecnología inalámbrica se usa normalmente para conectar auriculares a corta distancia?",
+    "answer": "Bluetooth"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-107",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren jugadores que hayan ganado el Balón de Oro. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-108",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué formato de imagen vectorial suele tener la extensión .svg?",
+    "answer": "SVG"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-108",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren equipos históricos de la NBA. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-109",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué lenguaje de hojas de estilo se usa para diseñar páginas web?",
+    "answer": "CSS"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-109",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren disciplinas que se practiquen en piscina. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-110",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué sigla nombra al sistema que traduce dominios a direcciones IP?",
+    "answer": "DNS"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-110",
+    "eyebrow": "DEPORTES",
+    "prompt": "Nombren deportes con un marcador que pueda terminar en empate. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-111",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué grupo de mamíferos es capaz de volar de forma sostenida?",
+    "answer": "Los murciélagos"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-111",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren platos tradicionales de la cocina peruana. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-112",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué ave no voladora es originaria de Nueva Zelanda y pone huevos muy grandes en relación con su cuerpo?",
+    "answer": "El kiwi"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-112",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren postres italianos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-113",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué marsupial australiano construye túneles y produce excrementos cúbicos?",
+    "answer": "El wombat"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-113",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren ingredientes de un ramen. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-114",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué animal marino tiene tres corazones y sangre azul?",
+    "answer": "El pulpo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-114",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren tipos de queso europeos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-115",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué grupo de animales incluye a las ranas y los sapos?",
+    "answer": "Los anfibios"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-115",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren platos que incluyan berenjena. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-116",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué mamífero africano es el pariente vivo más cercano de la jirafa?",
+    "answer": "El okapi"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-116",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren frutas tropicales que se usen en postres. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-117",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué ave rapaz es famosa por su velocidad en picada?",
+    "answer": "El halcón peregrino"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-117",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren panes tradicionales de distintos países. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-118",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué reptil cambia de color mediante células especializadas de la piel?",
+    "answer": "El camaleón"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-118",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren platos típicos del sudeste asiático. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-119",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué árbol produce las bellotas?",
+    "answer": "El roble"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-119",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren especias usadas en la cocina india. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-120",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué animal es el mayor de los mamíferos terrestres actuales?",
+    "answer": "El elefante africano de sabana"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-120",
+    "eyebrow": "COMIDA",
+    "prompt": "Nombren comidas callejeras de América Latina. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-121",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué palabra japonesa describe el arte de reparar cerámica con laca y polvo metálico?",
+    "answer": "Kintsugi"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-121",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren cócteles clásicos preparados con ginebra. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-122",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué idioma se habla principalmente en Irán?",
+    "answer": "Persa o farsi"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-122",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren cócteles clásicos preparados con ron. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-123",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué festividad mexicana honra a los difuntos a comienzos de noviembre?",
+    "answer": "Día de Muertos"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-123",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren bebidas fermentadas distintas del vino. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-124",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué lengua romance se habla en la región española de Galicia?",
+    "answer": "Gallego"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-124",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren cócteles sin alcohol que lleven cítricos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-125",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué palabra francesa designa un desayuno ligero que suele incluir pan o bollería?",
+    "answer": "Petit déjeuner"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-125",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren regiones vitivinícolas de Europa. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-126",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Cómo se llama el festival hindú de las luces?",
+    "answer": "Diwali"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-126",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren aperitivos italianos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-127",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué escritura se usa para escribir el árabe estándar?",
+    "answer": "El alfabeto árabe"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-127",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren bebidas tradicionales calientes de distintos países. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-128",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué instrumento tradicional japonés tiene tres cuerdas y se toca con una púa grande?",
+    "answer": "Shamisen"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-128",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren cócteles cuyo nombre incluya un lugar. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-129",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué palabra portuguesa se usa para expresar añoranza o nostalgia?",
+    "answer": "Saudade"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-129",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren tipos de cerveza según su estilo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-130",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué celebración judía conmemora el éxodo de Egipto?",
+    "answer": "Pésaj"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-130",
+    "eyebrow": "BEBIDAS",
+    "prompt": "Nombren bebidas que se sirvan tradicionalmente con hielo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-131",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué astrónomo dio nombre a las leyes sobre órbitas planetarias elípticas?",
+    "answer": "Johannes Kepler"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-131",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren películas románticas dirigidas a un público adulto. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-132",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué elemento es líquido a temperatura ambiente además del mercurio?",
+    "answer": "Bromo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-132",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren series que traten relaciones de pareja entre adultos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-133",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué unidad mide la frecuencia y equivale a ciclos por segundo?",
+    "answer": "Hercio"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-133",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren canciones que hablen de deseo sin decir «amor» en el título. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-134",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué físico propuso la relatividad general?",
+    "answer": "Albert Einstein"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-134",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren cócteles que suenen a una invitación a una cita. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-135",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué estructura celular contiene la mayor parte del ADN de una célula animal típica?",
+    "answer": "El núcleo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-135",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren actores que hayan protagonizado comedias románticas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-136",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué vitamina se sintetiza en la piel al exponerse a radiación UVB?",
+    "answer": "Vitamina D"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-136",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren formas respetuosas de invitar a alguien a una cita. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-137",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué ciencia estudia los hongos?",
+    "answer": "Micología"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-137",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren señales de que alguien comunica sus límites con claridad. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-138",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol?",
+    "answer": "La gravedad"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-138",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren preguntas respetuosas para conocer las preferencias de una pareja adulta. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-139",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué tipo de eclipse ocurre cuando la Luna pasa entre la Tierra y el Sol?",
+    "answer": "Solar"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-139",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren películas que traten infidelidades entre adultos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-140",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué metal es el principal componente metálico del bronce tradicional junto al estaño?",
+    "answer": "Cobre"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-140",
+    "eyebrow": "RELACIONES",
+    "prompt": "Nombren términos de educación sexual que se puedan explicar sin bromear sobre nadie. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-141",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué texto clásico de la India se asocia popularmente con el erotismo y las relaciones amorosas?",
+    "answer": "El Kamasutra"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-141",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren festivales de música fuera de América. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-142",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué significa la sigla DIU en salud sexual?",
+    "answer": "Dispositivo intrauterino"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-142",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren celebraciones tradicionales del este de Asia. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-143",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué término describe la atracción sexual hacia personas de más de un género?",
+    "answer": "Bisexualidad"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-143",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren idiomas que utilicen alfabetos distintos del latino. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-144",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué significa la sigla ITS?",
+    "answer": "Infección de transmisión sexual"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-144",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren platos cuyo nombre provenga de una ciudad. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-145",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué autora escribió la novela erótica Delta de Venus?",
+    "answer": "Anaïs Nin"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-145",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren instrumentos tradicionales africanos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-146",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película de 1986 protagonizan Kim Basinger y Mickey Rourke como amantes?",
+    "answer": "Nueve semanas y media"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-146",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren festivales de cine europeos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-147",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué palabra francesa se usa en inglés para una aventura amorosa?",
+    "answer": "Liaison"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-147",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren tradiciones del Día de Muertos en México. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-148",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué significa la expresión latina in vino veritas?",
+    "answer": "En el vino está la verdad"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-148",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren palabras del español de origen árabe. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-149",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué novela de D. H. Lawrence fue censurada durante décadas por su contenido sexual?",
+    "answer": "El amante de Lady Chatterley"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-149",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren patrimonios culturales de América del Sur. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-150",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué tipo de consentimiento debe existir para una interacción sexual respetuosa?",
+    "answer": "Libre, informado, específico y reversible"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-150",
+    "eyebrow": "CULTURA",
+    "prompt": "Nombren danzas tradicionales de Latinoamérica. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-151",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué país ganó el Mundial femenino de fútbol de 2019?",
+    "answer": "Estados Unidos"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-151",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren lenguajes de programación. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-152",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué deporte utiliza un volante en vez de una pelota?",
+    "answer": "Bádminton"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-152",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren sistemas operativos de escritorio. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-153",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué trofeo se entrega al campeón de la NBA?",
+    "answer": "El trofeo Larry O'Brien"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-153",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren formatos de imagen digital. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-154",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué circuito urbano da nombre al Gran Premio de Fórmula 1 celebrado en Montecarlo?",
+    "answer": "Circuito de Mónaco"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-154",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren empresas que fabriquen procesadores. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-155",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué país organizó los Juegos Olímpicos de verano de 2000 en Sídney?",
+    "answer": "Australia"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-155",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren dispositivos que usen Bluetooth. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-156",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué deporte usa términos como birdie y bogey?",
+    "answer": "Golf"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-156",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren servicios de almacenamiento en la nube. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-157",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué jugador argentino ganó el Balón de Oro del Mundial masculino de 1986?",
+    "answer": "Diego Maradona"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-157",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren protocolos o estándares de internet. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-158",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿En qué disciplina del atletismo se corre una distancia de 42,195 kilómetros en carretera?",
+    "answer": "Maratón"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-158",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren marcas de teléfonos inteligentes. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-159",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué deporte se juega en el torneo de Roland Garros?",
+    "answer": "Tenis"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-159",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren productos tecnológicos lanzados antes de 2010 que sigan siendo reconocibles. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-160",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué selección ganó el primer Mundial femenino de fútbol en 1991?",
+    "answer": "Estados Unidos"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-160",
+    "eyebrow": "TECNOLOGÍA",
+    "prompt": "Nombren interfaces que se usen para conectar pantallas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-161",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué bebida se prepara con vodka, jugo de tomate y especias en su versión clásica?",
+    "answer": "Bloody Mary"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-161",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren aves rapaces. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-162",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué destilado es la base tradicional de un gin tonic?",
+    "answer": "Ginebra"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-162",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren mamíferos del Amazonas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-163",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué licor japonés se destila habitualmente a partir de batata, cebada o arroz?",
+    "answer": "Shōchū"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-163",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren animales que usen ecolocalización. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-164",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué licor italiano amargo da su color rojo al Negroni clásico?",
+    "answer": "Campari"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-164",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren especies de pingüinos. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-165",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué vino espumoso francés protegido por denominación da nombre a su región de origen?",
+    "answer": "Champagne"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-165",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren árboles que produzcan frutos comestibles. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-166",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cóctel mezcla bourbon o centeno, azúcar y bitters aromáticos?",
+    "answer": "Old fashioned"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-166",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren animales propios de Australia. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-167",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué bebida fermentada se obtiene normalmente de manzanas?",
+    "answer": "Sidra"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-167",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren especies de primates. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-168",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué licor de hierbas italiano se conoce como digestivo amargo?",
+    "answer": "Amaro"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-168",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren animales que tengan caparazón. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-169",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cóctel mezcla ron, lima y azúcar sin hierbabuena en su versión clásica?",
+    "answer": "Daiquiri"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-169",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren tipos de ecosistemas terrestres. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-170",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué aguardiente de vino toma su nombre de una ciudad francesa cercana a Burdeos?",
+    "answer": "Cognac"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-170",
+    "eyebrow": "NATURALEZA",
+    "prompt": "Nombren animales que migren grandes distancias. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-171",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué término inglés se usa en redes para expresar vergüenza ajena?",
+    "answer": "Cringe"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-171",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren temas que puedan abrir una conversación en una primera cita. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-172",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué actor interpreta a Fletcher Reede en Mentiroso, mentiroso?",
+    "answer": "Jim Carrey"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-172",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren excusas ficticias para llegar tarde a una fiesta. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-173",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué serie sigue a la familia Roy y su imperio mediático?",
+    "answer": "Succession"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-173",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren regalos originales para una pareja adulta. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-174",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué personaje de Friends trabaja como paleontólogo?",
+    "answer": "Ross Geller"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-174",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren ideas de citas fuera de casa. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-175",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué cantante interpreta Toxic?",
+    "answer": "Britney Spears"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-175",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren cosas que hacen incómodo un silencio en una cita. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-176",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película está ambientada en un resort donde Baby aprende a bailar con Johnny?",
+    "answer": "Dirty Dancing"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-176",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren formas de decir que no con respeto. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-177",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué personaje de The Office dirige la sucursal de Scranton durante gran parte de la serie?",
+    "answer": "Michael Scott"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-177",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren cosas que no deberían compartirse sin permiso en un grupo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-178",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué actriz interpreta a Blair Waldorf en Gossip Girl?",
+    "answer": "Leighton Meester"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-178",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren planes para una noche de lluvia en pareja. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-179",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué película ganó el Óscar a mejor película en la ceremonia de 2023?",
+    "answer": "Todo a la vez en todas partes"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-179",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren frases de coqueteo que se puedan decir con respeto. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-180",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué actriz interpreta a Villanelle en Killing Eve?",
+    "answer": "Jodie Comer"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-180",
+    "eyebrow": "SOCIAL",
+    "prompt": "Nombren preguntas divertidas para romper el hielo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-181",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué filósofo escribió El contrato social?",
+    "answer": "Jean-Jacques Rousseau"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-181",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren juegos de mesa que duren más de una hora. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-182",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué pensador escribió La riqueza de las naciones?",
+    "answer": "Adam Smith"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-182",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren actividades para una fiesta en casa. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-183",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué filósofa escribió El segundo sexo?",
+    "answer": "Simone de Beauvoir"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-183",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren objetos que se encuentren en una discoteca. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-184",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué pensador desarrolló la idea del imperativo categórico?",
+    "answer": "Immanuel Kant"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-184",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren canciones que funcionen para un karaoke en grupo. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-185",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué filósofo griego fundó la Academia en Atenas?",
+    "answer": "Platón"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-185",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren juegos de cartas con reglas diferentes al póker. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-186",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué economista escribió Teoría general del empleo, el interés y el dinero?",
+    "answer": "John Maynard Keynes"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-186",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren lugares poco habituales para celebrar un cumpleaños. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-187",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué autora defendió la habitación propia en un ensayo de 1929?",
+    "answer": "Virginia Woolf"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-187",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren temas para una fiesta de disfraces. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-188",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué filósofo formuló «Pienso, luego existo» como cogito ergo sum?",
+    "answer": "René Descartes"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-188",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren objetos útiles para organizar una reunión. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-189",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué disciplina estudia la distribución de recursos y las decisiones de producción y consumo?",
+    "answer": "Economía"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-189",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren planes de fin de semana que no requieran gastar mucho. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-190",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué filósofo escribió Así habló Zaratustra?",
+    "answer": "Friedrich Nietzsche"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-190",
+    "eyebrow": "OCIO",
+    "prompt": "Nombren actividades que suelen hacerse en un festival. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-191",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué instrumento meteorológico mide la presión atmosférica?",
+    "answer": "Barómetro"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-191",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras esdrújulas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-192",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué corriente oceánica cálida influye en el clima del Atlántico norte?",
+    "answer": "La corriente del Golfo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-192",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras que empiecen con «trans». Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-193",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué gas de efecto invernadero tiene fórmula CO₂?",
+    "answer": "Dióxido de carbono"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-193",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras en español de origen italiano. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-194",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué capa de la atmósfera contiene la mayor concentración de ozono que absorbe radiación ultravioleta?",
+    "answer": "La estratosfera"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-194",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palíndromos de una sola palabra. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-195",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué fenómeno del Pacífico ecuatorial se asocia a un calentamiento anómalo de sus aguas superficiales?",
+    "answer": "El Niño"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-195",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras que tengan dos vocales seguidas. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-196",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué científico propuso la deriva continental a comienzos del siglo XX?",
+    "answer": "Alfred Wegener"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-196",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras que rimen con «canción». Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-197",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué energía aprovecha el calor interno de la Tierra?",
+    "answer": "Geotérmica"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-197",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren gentilicios que terminen en «ense». Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-198",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué tipo de nube suele producir tormentas eléctricas intensas?",
+    "answer": "Cumulonimbo"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-198",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras que contengan la letra ñ. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-199",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué escala mide la magnitud de muchos terremotos actuales usando el momento sísmico?",
+    "answer": "Escala de magnitud de momento"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-199",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras de cinco letras sin repetir vocales. Quien repita o falle toma 1 sorbo."
+  },
+  {
+    "kind": "general",
+    "id": "general-extra-200",
+    "eyebrow": "LO SABÉS, O LO INVENTÁS.",
+    "prompt": "¿Qué nombre recibe el paso directo de sólido a gas?",
+    "answer": "Sublimación"
+  },
+  {
+    "kind": "challenge",
+    "id": "challenge-extra-200",
+    "eyebrow": "PALABRAS",
+    "prompt": "Nombren palabras que tengan significados distintos según el país hispanohablante. Quien repita o falle toma 1 sorbo."
   }
 ]
